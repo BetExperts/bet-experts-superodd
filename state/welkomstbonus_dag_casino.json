@@ -1,14 +1,15 @@
 {
-  "datum": "2026-11-28",
+  "datum": "2026-11-29",
   "gehad": [
     "64ff0fbd5a8f205b05d5465c",
     "64ff0fbd5a8f205b05d54687",
     "66bb685ec057aa8c4337ceea",
     "669ab9f5aceb8b717cea24c3",
     "6aad0c21a14e9435daf42e79",
-    "67974cf05b546fe28ef78cdc"
+    "67974cf05b546fe28ef78cdc",
+    "6adf238ccbe229030cf45818"
   ],
-  "laatste_book": "67974cf05b546fe28ef78cdc",
+  "laatste_book": "6adf238ccbe229030cf45818",
   "laatste_slug": {
     "682b116bb82996896cb52d5d": "tonybet-casino-welkomstbonus-50-tot-260-26-gratis-spins",
     "67c9acaf7db0b29e5b03370d": "vbet-welkomstbonus-casino-pak-250-free-spins-op-5-top-slots",
@@ -324,6 +325,11 @@
       "datum": "2026-11-28",
       "book": "One Casino",
       "slug": "one-casino-casino-welkomstbonus-50-bonus-tot-100"
+    },
+    {
+      "datum": "2026-11-29",
+      "book": "Winz",
+      "slug": "winz-casino-welkomstbonus-200-gratis-spins"
     }
   ]
 }
