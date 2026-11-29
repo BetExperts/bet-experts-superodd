@@ -886,7 +886,7 @@
  "starcasino|wow-wheel": {
   "status": "bron-handmatig",
   "item_id": "6ab541d49a43a1d53046a7ea",
-  "hash": "256b5f383795da353a0a494b2aaae6bc"
+  "hash": "eef8684c06a5c083926de23849abb585"
  },
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
@@ -4335,13 +4335,15 @@
   "datum": "2026-11-24"
  },
  "one|scoor-een-15-free-bet-bij-one-casino|alleen-24-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b056a925814dcaf2136e711",
   "hash": null,
   "slug": "one-casino-scoor-een-15-free-bet",
   "check": "0/2 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-24"
+  "datum": "2026-11-24",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-29"
  },
  "unibet|unibet-autumn-raffle-4-500-aan-bingo-prijzen|altijd-geldig": {
   "status": "live",
