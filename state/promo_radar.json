@@ -1049,11 +1049,6 @@
    "name": "Starcasino: Black Friday Missie",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
-  "6b06b742a263928eec99d4b1": {
-   "slug": "toto-december-mania",
-   "name": "TOTO December Mania Warm Up: elke dag een gratis spin en kans op €2.500",
-   "geldig_tot": "2026-11-28"
-  },
   "6b02ac05fb24e1c7b1ef1024": {
    "slug": "oranje-palace-free-bet-per-doelpunt-liverpool-manchester-united",
    "name": "Oranje Palace: €2 Free Bet per doelpunt | Liverpool – Manchester United",
@@ -4293,13 +4288,15 @@
   "datum": "2026-11-23"
  },
  "hard-rock|stortingsbonus-tot-150-free-spins|23-november-t-m-28-november": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b0480d08d41629e8d827649",
   "hash": null,
   "slug": "hard-rock-casino-stortingsbonus-tot-150-free-spins",
   "check": "2/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-29"
  },
  "oranje-palace|toernooi-win-een-deel-van-de-prijzenpot-van-2-000|20-november-t-m-26-november": {
   "status": "verwijderd",
