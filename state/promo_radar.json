@@ -886,7 +886,7 @@
  "starcasino|wow-wheel": {
   "status": "bron-handmatig",
   "item_id": "6ab541d49a43a1d53046a7ea",
-  "hash": "eef8684c06a5c083926de23849abb585"
+  "hash": "256b5f383795da353a0a494b2aaae6bc"
  },
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
@@ -1368,7 +1368,7 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.69,
-  "hash": "5b49dde112efd8699595446366f1f13b",
+  "hash": "75ace505c6ae8ac28a4c2a4de1f8b575",
   "datum": "2026-09-28"
  },
  "toto-acties|verdien-een-5-gratis-weddenschap": {
@@ -3409,13 +3409,15 @@
   "datum": "2026-11-05"
  },
  "bet365|prijzenregen-bij-bet365|2-november-t-m-29-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6aec832dc719922fab54eb83",
   "hash": null,
   "slug": "bet365-prijzenregen",
   "check": "geen officiële promopagina bekend",
   "bron": null,
-  "datum": "2026-11-05"
+  "datum": "2026-11-05",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "vbet|10-free-spins-zonder-storting|iedere-vr-za-zo": {
   "status": "bestond al",
@@ -4154,22 +4156,26 @@
   "datum": "2026-11-22"
  },
  "starcasino-toernooi|pragmatic-play-toernooi|2026-11-23": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b03f1b0697f85b187fac181",
   "hash": "ca26eb0db33e5844aae59a5d26d790ca",
   "slug": "starcasino-5-000-pragmatic-play-toernooi",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "starcasino-toernooi|sport-toernooi|2026-11-23": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b03f2062f4c53815209d418",
   "hash": "223231d37e3ea4ceb7462cec52f6049f",
   "slug": "starcasino-1-000-sport-toernooi-3a49b",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|22-november-t-m-28-november": {
   "status": "bestond al",
@@ -4188,31 +4194,37 @@
   "datum": "2026-11-23"
  },
  "vbet|vbet-spinofest-12-000-free-spins-voor-de-top-250|23-november-t-m-29-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0418a1737b21dcca550c20",
   "hash": null,
   "slug": "vbet-spinofest-12-000-free-spins-voor-de-top-250",
   "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "toto|speel-monopoly-roulette-live-en-win-een-deel-van-10-000|23-november-t-m-29-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0418a2adeca520e297c37c",
   "hash": null,
   "slug": "toto-speel-monopoly-roulette-live-en-win-een-deel-van-10-000",
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "oranje-palace|luckys-quest-bij-oranje-palace|23-november-t-m-29-november": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b0418a5ceb86ef034cee083",
   "hash": null,
   "slug": "oranje-palace-luckys-quest",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-48",
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "comeon|400-free-spins-80-aan-evolution-vouchers-of-50-aan-free-bets|23-november-t-m-3-december": {
   "status": "overgeslagen",
@@ -4265,7 +4277,7 @@
  "toto-acties|maak-kans-op-2500-cash": {
   "status": "live",
   "item_id": "6b04491abc660b9b0ccfa00a",
-  "hash": "901d3668291d542e4bba7870477a014d",
+  "hash": "1de75392a282391309569adf449e8ba5",
   "slug": "toto-maak-kans-op-2500-cash",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -4475,22 +4487,26 @@
   "datum": "2026-11-27"
  },
  "starcasino|black-friday-missie": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b095e7a9704f8b99072c434",
   "hash": "93fa0fa91db5579023ae95776de32f50",
   "slug": "starcasino-black-friday-missie",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/black-friday-missie",
-  "datum": "2026-11-27"
+  "datum": "2026-11-27",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "unibet|black-friday-stort-en-krijg-100-free-spins|27-november-t-m-29-november": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b0988bc70572da1eedf3443",
   "hash": null,
   "slug": "unibet-black-friday-stort-en-krijg-100-free-spins",
   "check": "3/3 kerngetallen gevonden",
   "bron": "https://www.unibet.nl/promotions/casino-promotions/black-friday-dep-get?lobby=promotions&promo=black-friday-dep-get",
-  "datum": "2026-11-27"
+  "datum": "2026-11-27",
+  "reden": "verlopen",
+  "verwijderd": "2026-11-30"
  },
  "oranje-palace|stel-je-eredivisie-team-samen-en-win-free-bets-bij-oranje-palace|altijd-geldig": {
   "status": "live",
@@ -4500,5 +4516,50 @@
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-five",
   "datum": "2026-11-27"
+ },
+ "circus|krijg-tot-100-free-spins-bij-circus-nl-met-missies|23-november-t-m-2-december": {
+  "status": "bestond al",
+  "cms": "Circus: Krijg tot 100 free spins met Missies (van 16 november t/m 18 november)",
+  "score": 0.84,
+  "datum": "2026-11-30"
+ },
+ "oranje-palace|luckys-quest-bij-oranje-palace|30-november-t-m-6-december": {
+  "status": "bestond al",
+  "cms": "Oranje Palace: Lucky’s Quest (van 23 november t/m 29 november)",
+  "score": 1.0,
+  "datum": "2026-11-30"
+ },
+ "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|29-november-t-m-5-december": {
+  "status": "bestond al",
+  "cms": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 15 november t/m 21 november)",
+  "score": 1.0,
+  "datum": "2026-11-30"
+ },
+ "starcasino-toernooi|hacksaw-gaming-toernooi|2026-11-30": {
+  "status": "live",
+  "item_id": "6b0d50a3eb5d6846a3d6aec8",
+  "hash": "b4b1a940e00c53472c89a811f6f3e5ab",
+  "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-11-30"
+ },
+ "starcasino-toernooi|sport-toernooi|2026-11-30": {
+  "status": "live",
+  "item_id": "6b0d5102c192c4c562bf6f75",
+  "hash": "c4eb018db9cdb6431a44b3836838b94a",
+  "slug": "starcasino-1-000-sport-toernooi-b0206",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-11-30"
+ },
+ "toto|speel-crazy-time-en-win-een-deel-van-10-000|30-november-t-m-6-december": {
+  "status": "draft",
+  "item_id": "6b0d52e1667e915911955dce",
+  "hash": null,
+  "slug": "toto-speel-crazy-time-en-win-een-deel-van-10-000",
+  "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-11-30"
  }
 }
