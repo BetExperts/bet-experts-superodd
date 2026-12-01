@@ -901,7 +901,7 @@
  "starcasino|party-wheel": {
   "status": "bron-handmatig",
   "item_id": "6ab541d93d653e3c3ce112dc",
-  "hash": "7f345a98e3c26d59b5b02d479d86c82f"
+  "hash": "89de1828e66577543b47e2f16e5d5fbc"
  },
  "starcasino|geldkluis": {
   "status": "bron-handmatig",
@@ -4689,6 +4689,37 @@
   "slug": "toto-maak-kans-op-100-000-cash",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
+  "datum": "2026-12-01"
+ },
+ "toto|elke-dag-een-nieuwe-bonus-en-kans-op-100-000|1-december-t-m-31-december": {
+  "status": "overgeslagen",
+  "reden": "TOTO komt via de directe bron toto.nl/acties"
+ },
+ "toto|verdien-tot-wel-100-free-spins-met-totos-missies|1-december-t-m-3-december": {
+  "status": "draft",
+  "item_id": "6b0ecea0f6ed8cd6b4714546",
+  "hash": null,
+  "slug": "toto-verdien-tot-wel-100-free-spins-met-totos-missies",
+  "check": "1/2 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-01"
+ },
+ "vbet|draai-aan-het-wonder-wheel-xmas-bij-vbet|1-december-t-m-16-januari": {
+  "status": "draft",
+  "item_id": "6b0ecea186d6250edbafbd5a",
+  "hash": null,
+  "slug": "vbet-draai-aan-het-wonder-wheel-xmas",
+  "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-01"
+ },
+ "starcasino|mega-2027-aftelkalender": {
+  "status": "live",
+  "item_id": "6b0ecea22b19be43218c4b71",
+  "hash": "50f943c066b318b2ee9fac3fa0b22c9f",
+  "slug": "starcasino-mega-2027-aftelkalender",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/mega-2027-aftelkalender",
   "datum": "2026-12-01"
  }
 }
