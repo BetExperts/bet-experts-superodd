@@ -4721,5 +4721,23 @@
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/mega-2027-aftelkalender",
   "datum": "2026-12-01"
+ },
+ "hard-rock|hard-rock-casino-christmas-countdown-toernooi-3-500-aan-prijzen|1-december-t-m-6-december": {
+  "status": "draft",
+  "item_id": "6b0f06dfc976793f823c909b",
+  "hash": null,
+  "slug": "hard-rock-casino-christmas-countdown-toernooi-3-500-aan-prijzen",
+  "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-01"
+ },
+ "jacks.nl|pragmatic-play-toernooi-win-de-hoofdprijs-van-500|1-december-t-m-7-december": {
+  "status": "draft",
+  "item_id": "6b0f06e04c301f2346c1c066",
+  "hash": null,
+  "slug": "jacks-nl-pragmatic-play-toernooi-win-de-hoofdprijs-van-500",
+  "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-01"
  }
 }
