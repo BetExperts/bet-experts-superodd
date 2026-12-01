@@ -1054,6 +1054,11 @@
    "name": "TOTO: €10 Gratis Weddenschap en 5 Gratis Spins per doelpunt bij Feyenoord – Ajax",
    "geldig_tot": "2026-11-29"
   },
+  "6b06c38e19f4351a514950f2": {
+   "slug": "bingoal-dagelijkse-deals",
+   "name": "Bingoal: Dagelijkse Deals | 25 dagen lang elke dag een nieuwe actie",
+   "geldig_tot": "2026-11-30"
+  },
   "6b02ac05fb24e1c7b1ef1024": {
    "slug": "oranje-palace-free-bet-per-doelpunt-liverpool-manchester-united",
    "name": "Oranje Palace: €2 Free Bet per doelpunt | Liverpool – Manchester United",
@@ -1093,6 +1098,11 @@
    "slug": "comeon-toernooien-b1ae1",
    "name": "ComeOn!: Toernooien (van 8 november t/m 20 november)",
    "geldig_tot": "2026-11-20"
+  },
+  "6af6ea2634a4cf41943c377c": {
+   "slug": "comeon-toernooien-ecece",
+   "name": "ComeOn!: Toernooien (van 18 november t/m 30 november)",
+   "geldig_tot": "2026-11-30"
   },
   "6aeafa5997f9509065f09dd3": {
    "slug": "bet365-cashverdeler",
@@ -3237,13 +3247,15 @@
   "verwijderd": "2026-11-09"
  },
  "vbet|draai-aan-het-wonder-wheel-bij-vbet|30-oktober-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6ae854c82c2b0a4918eee4a2",
   "hash": null,
   "slug": "vbet-draai-aan-het-wonder-wheel",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-02"
+  "datum": "2026-11-02",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "circus|circus-nl-roulette-toernooi-win-een-deel-van-10-000|1-november-t-m-8-november": {
   "status": "verwijderd",
@@ -3735,13 +3747,15 @@
   "reden": "welkomstbonus (beheert de gebruiker zelf)"
  },
  "bet365|verdien-tot-45-gratis-spins-per-weekend|13-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6af6e9d3fc3791de91b3865c",
   "hash": null,
   "slug": "bet365-verdien-tot-45-gratis-spins-per-weekend",
   "check": "geen officiële promopagina bekend",
   "bron": null,
-  "datum": "2026-11-13"
+  "datum": "2026-11-13",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "oranje-palace|pak-5-free-bet-bij-twee-keer-10-inzet|13-november-t-m-15-november": {
   "status": "verwijderd",
@@ -4266,18 +4280,20 @@
   "verwijderd": "2026-11-25"
  },
  "hard-rock|hard-rock-black-friday-toernooi|23-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b04491924259881cfa41851",
   "hash": null,
   "slug": "hard-rock-casino-rock-black-friday-toernooi",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "toto-acties|maak-kans-op-2500-cash": {
   "status": "live",
   "item_id": "6b04491abc660b9b0ccfa00a",
-  "hash": "1de75392a282391309569adf449e8ba5",
+  "hash": "4e4e9a31b01d4e74881c58a08459294e",
   "slug": "toto-maak-kans-op-2500-cash",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -4296,13 +4312,15 @@
   "datum": "2026-11-23"
  },
  "toto|elke-dag-een-gratis-spin-en-kans-op-2-500|23-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0480cfa5113ef7e160986d",
   "hash": null,
   "slug": "toto-elke-dag-een-gratis-spin-en-kans-op-2-500",
   "check": "1/2 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "hard-rock|stortingsbonus-tot-150-free-spins|23-november-t-m-28-november": {
   "status": "verwijderd",
@@ -4327,13 +4345,15 @@
   "verwijderd": "2026-11-27"
  },
  "bet365|bet365-100-000-spins-verdeler|23-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b04812c0ceeaf429569f19c",
   "hash": null,
   "slug": "bet365-100-000-spins-verdeler",
   "check": "geen officiële promopagina bekend",
   "bron": null,
-  "datum": "2026-11-23"
+  "datum": "2026-11-23",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "circus|tien-black-friday-acties-bij-circus-nl|23-november-t-m-30-november": {
   "status": "live",
@@ -4381,13 +4401,15 @@
   "datum": "2026-11-24"
  },
  "jacks.nl|games-global-toernooi-met-10-000-aan-prijzen|24-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b056afc48d6e20dd43894ad",
   "hash": null,
   "slug": "jacks-nl-games-global-toernooi-met-10-000-aan-prijzen",
   "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-24"
+  "datum": "2026-11-24",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "leovegas|pak-100-procent-extra-winst-bij-leovegas|6-maart-t-m-31-december": {
   "status": "draft",
@@ -4405,13 +4427,15 @@
   "datum": "2026-11-25"
  },
  "vbet|krijg-6-dagen-lang-50-free-spins-per-dag-bij-vbet|25-november-t-m-30-november": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b06e5a5e982cccc3ff3120f",
   "hash": null,
   "slug": "vbet-krijg-6-dagen-lang-50-free-spins-per-dag",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-25"
+  "datum": "2026-11-25",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-01"
  },
  "888|toernooien-bij-888|23-november-t-m-2-december": {
   "status": "draft",
