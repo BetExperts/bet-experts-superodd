@@ -853,7 +853,7 @@
  "_recurring": {
   "6ab53f21ed7e65c979c56788": {
    "start": "2026-12-02",
-   "slot": null
+   "slot": "Gold Blitz Infinite"
   }
  },
  "handmatig|starcasino-win-en-get-nations-league-10-live-free-bet": {
@@ -1058,6 +1058,11 @@
    "slug": "bingoal-dagelijkse-deals",
    "name": "Bingoal: Dagelijkse Deals | 25 dagen lang elke dag een nieuwe actie",
    "geldig_tot": "2026-11-30"
+  },
+  "6b06b742a263928eec99d4b1": {
+   "slug": "toto-december-mania",
+   "name": "TOTO December Mania: elke dag een actie en kans op €100.000",
+   "geldig_tot": "2026-12-01"
   },
   "6b02ac05fb24e1c7b1ef1024": {
    "slug": "oranje-palace-free-bet-per-doelpunt-liverpool-manchester-united",
@@ -4739,5 +4744,12 @@
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
   "datum": "2026-12-01"
+ },
+ "toto-acties|toto-december-mania-speel-25-en-krijg-20-gratis-spins": {
+  "status": "bestond al",
+  "cms": "TOTO December Mania: elke dag een actie en kans op €100.000",
+  "score": 0.82,
+  "hash": "482c6bc44817f43de857f698060b3541",
+  "datum": "2026-12-02"
  }
 }
