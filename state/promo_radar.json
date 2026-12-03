@@ -1049,6 +1049,11 @@
    "name": "Starcasino: Black Friday Missie",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
+  "6b0d51912fd9cd78d04f00ac": {
+   "slug": "oranje-palace-free-bet-barcelona-atletico-madrid",
+   "name": "Oranje Palace: 25% van je inzet als Free Bet tot €10 | FC Barcelona – Atlético Madrid",
+   "geldig_tot": "2026-12-02"
+  },
   "6b097a0e56d8e928670f9cec": {
    "slug": "toto-feyenoord-ajax-gratis-weddenschap-en-gratis-spins",
    "name": "TOTO: €10 Gratis Weddenschap en 5 Gratis Spins per doelpunt bij Feyenoord – Ajax",
@@ -1063,6 +1068,11 @@
    "slug": "toto-december-mania",
    "name": "TOTO December Mania: elke dag een actie en kans op €100.000",
    "geldig_tot": "2026-12-01"
+  },
+  "6b0418a3344ffd733ac15951": {
+   "slug": "comeon-toernooien-543f5",
+   "name": "ComeOn!: Toernooien (van 23 november t/m 2 december)",
+   "geldig_tot": "2026-12-02"
   },
   "6b02ac05fb24e1c7b1ef1024": {
    "slug": "oranje-palace-free-bet-per-doelpunt-liverpool-manchester-united",
@@ -4634,22 +4644,26 @@
   "datum": "2026-12-01"
  },
  "comeon|toernooien-bij-comeon|25-november-t-m-2-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b080d0e868448ab7b1deadd",
   "hash": null,
   "slug": "comeon-toernooien-b91f1",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-26"
+  "datum": "2026-11-26",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-03"
  },
  "888|toernooien-bij-888|25-november-t-m-2-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b000183e08cb6d94ef9738b",
   "hash": null,
   "slug": "888-toernooien-8b6f0",
   "check": "0/1 kerngetallen gevonden",
   "bron": "https://promo.888.nl/klassieker-strijd-toernooi/?int_medium=Banner&int_source=Casino%20page&int_campaign=Klassieker%20Strijd",
-  "datum": "2026-11-20"
+  "datum": "2026-11-20",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-03"
  },
  "circus|house-of-wonders-bij-circus-nl-met-elke-dag-een-bonus|1-december-t-m-10-januari": {
   "status": "live",
@@ -4755,5 +4769,14 @@
  "888|888-odds-boosts-60x-je-inleg|2-december-t-m-5-december": {
   "status": "overgeslagen",
   "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "hard-rock|rockin-december-bij-hard-rock-casino-iedere-dag-een-nieuwe-bonus|1-december-t-m-31-december": {
+  "status": "draft",
+  "item_id": "6b1122fc4670db2c523995fe",
+  "hash": null,
+  "slug": "hard-rock-casino-rockin-december-iedere-dag-een-nieuwe-bonus-ef069",
+  "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-03"
  }
 }
