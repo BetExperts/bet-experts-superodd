@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-03",
+  "datum": "2026-12-04",
   "gehad": [
     "64ff0fbd5a8f205b05d54670",
     "6a7afdaa4a7453c17d31cab5",
@@ -11,9 +11,10 @@
     "64ff0fbd5a8f205b05d54687",
     "669ab9f5aceb8b717cea24c3",
     "64ff0fbd5a8f205b05d5465c",
-    "66bb685ec057aa8c4337ceea"
+    "66bb685ec057aa8c4337ceea",
+    "6909dcf78e3c22a32d06e2ad"
   ],
-  "laatste_book": "66bb685ec057aa8c4337ceea",
+  "laatste_book": "6909dcf78e3c22a32d06e2ad",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -31,11 +32,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-100-match-op-je-eerste-weddenschap"
   },
   "historie": [
-    {
-      "datum": "2026-10-02",
-      "book": "Unibet",
-      "slug": "unibet-welkomstbonus"
-    },
     {
       "datum": "2026-10-03",
       "book": "Oranje Palace",
@@ -330,6 +326,11 @@
       "datum": "2026-12-03",
       "book": "BetMGM",
       "slug": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart"
+    },
+    {
+      "datum": "2026-12-04",
+      "book": "888",
+      "slug": "888-sport-welkomstbonus-ontvang-eu50-aan-free-bets"
     }
   ]
 }
