@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-05",
+  "datum": "2026-12-06",
   "gehad": [
     "64ff0fbd5a8f205b05d54670",
     "6a7afdaa4a7453c17d31cab5",
@@ -13,9 +13,10 @@
     "64ff0fbd5a8f205b05d5465c",
     "66bb685ec057aa8c4337ceea",
     "6909dcf78e3c22a32d06e2ad",
-    "68dd287867de5cd59d44dc39"
+    "68dd287867de5cd59d44dc39",
+    "651bd6728c40de720bd8072a"
   ],
-  "laatste_book": "68dd287867de5cd59d44dc39",
+  "laatste_book": "651bd6728c40de720bd8072a",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -33,11 +34,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-100-match-op-je-eerste-weddenschap"
   },
   "historie": [
-    {
-      "datum": "2026-10-04",
-      "book": "LeoVegas",
-      "slug": "welkomstbonus-leovegas-sport"
-    },
     {
       "datum": "2026-10-05",
       "book": "888",
@@ -332,6 +328,11 @@
       "datum": "2026-12-05",
       "book": "Bingoal",
       "slug": "welkomstbonus-bingoal-sportsbook-zet-eu10-in-ontvang-5-profit-boosts"
+    },
+    {
+      "datum": "2026-12-06",
+      "book": "Bet365",
+      "slug": "bet365-sport-welkomstbonus-tot-50-wedtegoed"
     }
   ]
 }
