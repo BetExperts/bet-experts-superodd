@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-05",
+  "datum": "2026-12-06",
   "gehad": [
     "64ff0fbd5a8f205b05d5465c",
     "64ff0fbd5a8f205b05d54687",
@@ -10,9 +10,10 @@
     "6adf238ccbe229030cf45818",
     "6909dcf78e3c22a32d06e2ad",
     "66a24463b6de25483eec85e9",
-    "67c9acaf7db0b29e5b03370d"
+    "67c9acaf7db0b29e5b03370d",
+    "682b116bb82996896cb52d5d"
   ],
-  "laatste_book": "67c9acaf7db0b29e5b03370d",
+  "laatste_book": "682b116bb82996896cb52d5d",
   "laatste_slug": {
     "682b116bb82996896cb52d5d": "tonybet-casino-welkomstbonus-50-tot-260-26-gratis-spins",
     "67c9acaf7db0b29e5b03370d": "vbet-welkomstbonus-casino-150-free-spins",
@@ -34,11 +35,6 @@
     "6adf238ccbe229030cf45818": "winz-casino-welkomstbonus-200-gratis-spins"
   },
   "historie": [
-    {
-      "datum": "2026-10-03",
-      "book": "JACKS.NL",
-      "slug": "jacks-nl-casino-welkomstbonus-50-aan-free-spins"
-    },
     {
       "datum": "2026-10-04",
       "book": "ComeOn!",
@@ -333,6 +329,11 @@
       "datum": "2026-12-05",
       "book": "Vbet",
       "slug": "vbet-welkomstbonus-casino-150-free-spins"
+    },
+    {
+      "datum": "2026-12-06",
+      "book": "Tonybet",
+      "slug": "tonybet-casino-welkomstbonus-50-tot-260-26-gratis-spins"
     }
   ]
 }
