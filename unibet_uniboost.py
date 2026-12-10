@@ -91,6 +91,15 @@ def caption(b):
     return "\n".join(["🟢 <b>Unibet Uniboost LIVE!</b> 🚀", "", f"⚽ <b>{b['event']}</b>",
                       f"📈 Quotering geboost: <s>{fmt(b['old'])}</s> → <b>{fmt(b['new'])}</b>", "", f"<i>{DISCLAIMER}</i>"])
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true"); ap.add_argument("--publish", action="store_true")
@@ -113,7 +122,8 @@ def main():
         except Exception as e:
             print(f"FOUT bij crawlen: {e}"); sys.exit(2)
     if not b:
-        print("Geen Uniboost op de promotiepagina. Niets gedaan."); return
+        print("Geen Uniboost op de promotiepagina. Niets gedaan.")
+        _leeg(SLUG, a.dry); return
     try:
         k = API.kickoff_for([b["home"], b["away"]])
         b["kickoff"] = datetime.fromisoformat(k).astimezone(NL) if k else None

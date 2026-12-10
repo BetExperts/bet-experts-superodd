@@ -25,6 +25,15 @@ from so_config import PROMO_BASE, WEBFLOW_TOKEN, SUPERODD_SLUG, STATE_KEY
 
 NL = ZoneInfo("Europe/Amsterdam")
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true", help="alleen crawlen, niets schrijven")
@@ -45,6 +54,7 @@ def main():
 
     if not data:
         print("Geen Super Boost gevonden (of pagina geblokkeerd). Niets gedaan.")
+        _leeg(SUPERODD_SLUG)
         sys.exit(0)
 
     sig = B.signature(data)

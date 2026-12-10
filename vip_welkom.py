@@ -19,15 +19,33 @@ PLAN = {
     "plink_1NkNKeEbH2EIpuOZKbF6C14E": "abonnement van 3 maanden",
     "plink_1NkNPgEbH2EIpuOZZw12KYaQ": "jaarabonnement",
 }
-LINKS = {"Prebet VIP": "https://t.me/+CTu6YgGT3k9mNTc0", "Livebet": "https://t.me/+AkQ-BPaJOvFmMTZk"}
+LINKS = {"Prebet VIP": "https://t.me/+CTu6YgGT3k9mNTc0", "Livebet": "https://t.me/+AkQ-BPaJOvFmMTZk",
+         "Praat": "https://t.me/betexpertspraat",
+         "Portaal": "https://t.me/Betexpertsagentbot/portaal"}   # VIP-portaal (Mini App)   # openbare praatgroep (optioneel)
+# Persoonlijk welkom (27-10-2026). Sluit aan op de welkomstpagina (/vip/welkom) en het korte botbericht bij toelating
+# (Worker stripe-vip-melding): hier staat het hele verhaal, de bot bevestigt alleen. HTML-opmaak (Telethon parse_mode).
 TEKST = ("Hoi{naam}! 👋\n\n"
-         "Bedankt voor je {plan} bij Bet Experts VIP, welkom bij de club! 🎉\n\n"
-         "Je krijgt toegang tot onze twee VIP-kanalen:\n"
+         "Welkom bij <b>Bet Experts VIP</b> en bedankt voor je {plan}! 🎉 In vier stappen ben je helemaal klaar:\n\n"
+         "<b>1. Kom binnen in beide kanalen</b>\n"
          "🆕 Prebet VIP: {prebet}\n"
-         "⚡ Livebet: {livebet}\n\n"
-         "Tik op beide links en vraag toegang aan, dan laat onze bot je direct toe. "
-         "Lukt er iets niet of heb je een vraag? Stuur me hier gerust een berichtje.\n\n"
-         "Veel succes en speel bewust! 💪")
+         "⚡ Livebet: {livebet}\n"
+         "Tik op een link en kies <i>Verzoek om lid te worden</i>. Onze bot herkent je abonnement en laat je direct toe.\n\n"
+         "<b>2. Open je VIP-portaal</b>\n"
+         "📊 {portaal}\n"
+         "Al je picks overzichtelijk per dag (vandaag, morgen, overmorgen), met de odd waarop we ze vastzetten én de odd van nu. "
+         "Je vindt er ook onze topkeuzes ⭐, de lage odds voor combi's, een combi-builder en alle resultaten met ROI en hit rate. "
+         "Het portaal opent zodra je in het Prebet VIP-kanaal zit, en staat ook altijd onder de menuknop in de chat met @Betexpertsagentbot.\n\n"
+         "<b>3. Dit krijg je</b>\n"
+         "🎯 Elke dag de VIP-lijst: beste tips, meeste value, sterke trends en lage odds (1.30–1.45)\n"
+         "🔔 Staat er een nieuwe pick in het portaal, dan krijg je een seintje in het VIP-kanaal\n"
+         "⚡ In Livebet: tips tijdens de wedstrijden\n\n"
+         "<b>4. Zo haal je er het meeste uit</b>\n"
+         "🔔 Zet je meldingen aan voor beide kanalen: live-tips zijn vaak maar kort speelbaar\n"
+         "💶 Speel met een vaste inzet per tip en jaag verlies nooit na\n\n"
+         "💬 <b>Optioneel:</b> praat mee met onze community in de praatgroep: {praat}\n\n"
+         "Vragen of lukt er iets niet? Stuur me hier gewoon een berichtje. Je abonnement beheren of opzeggen kan via de link in je bevestigingsmail van Stripe.\n\n"
+         "Veel succes! 💪\nJasper\n\n"
+         "<i>Wat kost gokken jou? Stop op tijd. 18+</i>")
 
 
 def env():
@@ -60,6 +78,34 @@ def nieuwe_abonnees():
     return out
 
 
+def kv_tg_ids(sub_id):
+    """Telegram-ID's die de bot (Worker stripe-vip-melding) aan dit abonnement koppelde, o.a. via naam-matching."""
+    try:
+        h = {"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"]}
+        acc = requests.get("https://api.cloudflare.com/client/v4/accounts", headers=h, timeout=30).json()["result"][0]["id"]
+        r = requests.get(f"https://api.cloudflare.com/client/v4/accounts/{acc}/storage/kv/namespaces/"
+                         f"e60e4b46dfee41c984a67d2bdedfc66c/values/sub:{sub_id}", headers=h, timeout=30)
+        return (r.json().get("tg_ids") or []) if r.status_code == 200 else []
+    except Exception:
+        return []
+
+
+async def vind_via_id(c, uid):
+    """Iemand zonder gebruikersnaam: entity via de VIP-kanalen opzoeken (Jasper is daar beheerder)."""
+    try:
+        return await c.get_entity(uid)
+    except Exception:
+        pass
+    for kanaal in (-1003300794018, -1003613655782):
+        try:
+            async for p in c.iter_participants(kanaal):
+                if p.id == uid:
+                    return p
+        except Exception:
+            continue
+    return None
+
+
 async def main(dry):
     env()
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
@@ -71,23 +117,28 @@ async def main(dry):
     if not await c.is_user_authorized():
         print("niet ingelogd"); return
     for n, a in enumerate(todo[:5]):
-        if not a["handle"]:
-            log[a["sub"]] = {"status": "geen geldige gebruikersnaam", "raw": a["raw"], "tijd": time.strftime("%Y-%m-%d %H:%M")}
-            print(f"overgeslagen, geen gebruikersnaam: {a['raw']!r}"); continue
-        try:
-            u = await c.get_entity(a["handle"])
-        except Exception as e:
-            log[a["sub"]] = {"status": f"gebruikersnaam niet gevonden: {a['handle']}", "tijd": time.strftime("%Y-%m-%d %H:%M")}
-            print(f"niet gevonden: @{a['handle']} ({type(e).__name__})"); continue
+        u = None
+        if a["handle"]:
+            try:
+                u = await c.get_entity(a["handle"])
+            except Exception as e:
+                print(f"niet gevonden: @{a['handle']} ({type(e).__name__})")
+        if u is None:
+            # Geen (bruikbare) gebruikersnaam: wacht tot de bot dit abonnement aan een Telegram-account koppelt
+            # (gebruikersnaam of naam-matching bij het toegangsverzoek) en stuur dan via het Telegram-ID.
+            ids = kv_tg_ids(a["sub"])
+            u = await vind_via_id(c, ids[0]) if ids else None
+            if u is None:
+                print(f"nog niet gekoppeld, volgende run opnieuw: {a['raw']!r}"); continue
         voornaam = (getattr(u, "first_name", None) or (a["naam"].split() or [""])[0]).strip()
         if not re.fullmatch(r"[^\W\d_][\w'-]{1,20}", voornaam):    # emoji/rare tekens -> zonder naam
             voornaam = ""
-        tekst = TEKST.format(naam=f" {voornaam}" if voornaam else "", plan=a["plan"], prebet=LINKS["Prebet VIP"], livebet=LINKS["Livebet"])
+        tekst = TEKST.format(naam=f" {voornaam}" if voornaam else "", plan=a["plan"], prebet=LINKS["Prebet VIP"], livebet=LINKS["Livebet"], praat=LINKS["Praat"], portaal=LINKS["Portaal"])
         if dry:
             print(f"--- naar @{a['handle']}\n{tekst}\n"); continue
         try:
-            await c.send_message(u, tekst, link_preview=False)
-            log[a["sub"]] = {"status": "verstuurd", "handle": a["handle"], "tijd": time.strftime("%Y-%m-%d %H:%M")}
+            await c.send_message(u, tekst, link_preview=False, parse_mode="html")
+            log[a["sub"]] = {"status": "verstuurd", "handle": a["handle"], "tg_id": u.id, "tijd": time.strftime("%Y-%m-%d %H:%M")}
             print(f"verstuurd: @{a['handle']}")
         except errors.FloodWaitError as e:
             print(f"FloodWait {e.seconds}s, volgende run verder"); break
@@ -101,4 +152,5 @@ async def main(dry):
     json.dump(log, open(LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     await c.disconnect()
 
-asyncio.run(main("--dry" in sys.argv))
+if __name__ == "__main__":
+    asyncio.run(main("--dry" in sys.argv))

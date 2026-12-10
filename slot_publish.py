@@ -11,7 +11,9 @@ rtp_versies, volatiliteit, max_winst, raster, winlijnen, inzet, releasedatum, re
 pluspunten, minpunten, faq[5], vergelijkbare_slots, deelregel, nl_casinos, rank (populariteit, 1-50).
 """
 import datetime as dt, html, json, os, re, sys, urllib.parse, urllib.request
+import slot_seo  # noqa: E402
 from slot_og import PROVIDERS, SLOTS, _all_items, _env, _wf
+from sl_api import sl_get
 
 BOOKMAKERS = "64ff0fbd5a8f205b05d54686"
 CASINO_ALIAS = {"toto": "Toto", "jacks": "JACKS.NL", "jacks.nl": "JACKS.NL", "711": "711", "betmgm": "BetMGM",
@@ -74,20 +76,15 @@ _SL_CACHE = {}
 
 def sl_game(game_id, sl_provider_id):
     """Game-info (thumb) via de SlotsLaunch-lijst van de provider (er is geen endpoint per game).
-    API vereist Origin/Referer bet-experts.nl."""
+    Ondertekend via sl_api (key + secret uit .env)."""
     key = os.environ.get("SLOTSLAUNCH_API_KEY")
     if not key or not game_id or not sl_provider_id:
         return None
     if sl_provider_id not in _SL_CACHE:
         games, page = {}, 1
         while True:
-            u = "https://slotslaunch.com/api/games?" + urllib.parse.urlencode(
-                {"token": key, "provider[]": sl_provider_id, "per_page": 100, "page": page})
-            req = urllib.request.Request(u, headers={"Origin": "https://www.bet-experts.nl",
-                                                     "Referer": "https://www.bet-experts.nl/", "User-Agent": "Mozilla/5.0"})
             try:
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    d = json.load(r)
+                d = sl_get("/api/games", {"provider[]": sl_provider_id, "per_page": 100, "page": page})
             except Exception as ex:
                 print(f"   ! SlotsLaunch provider {sl_provider_id}: {ex}")
                 break
@@ -185,11 +182,14 @@ def field_data(r, provider_id, casino_ids, thumb):
           "review": r.get("review_html"), "bonusfuncties": r.get("bonusfuncties_html"),
           "pluspunten": _ul(r.get("pluspunten")), "minpunten": _ul(r.get("minpunten")),
           "casino-s": casino_ids, "deelregel": r.get("deelregel"),
+          "thema": ",".join(r.get("thema") or []) if isinstance(r.get("thema"), list) else (r.get("thema") or None),   # filter /slots (5-11-2026)
           "laatst-bijgewerkt": dt.date.today().isoformat() + "T00:00:00.000Z"}
     if r.get("releasedatum") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["releasedatum"]):
         fd["releasedatum"] = r["releasedatum"] + "T00:00:00.000Z"
     for i, q in enumerate((r.get("faq") or [])[:5], 1):
         fd[f"faq-{i}-vraag"], fd[f"faq-{i}-antwoord"] = q.get("vraag"), q.get("antwoord")
+    # SEO-regels (3-11-2026, slot_seo.py): titel max. 60 tekens met 'gratis demo', meta 'RTP tot', geen dubbele koppen
+    fd.update({k: v for k, v in slot_seo.nieuwe_velden(fd).items() if v})
     if thumb:
         fd["afbeelding"] = {"url": thumb, "alt": r["naam"]}
     fd.update(score(r))

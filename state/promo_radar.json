@@ -426,14 +426,6 @@
   "bron": null,
   "datum": "2026-09-24"
  },
- "888|weekknaller-bij-888|altijd-geldig": {
-  "status": "live",
-  "item_id": "6ab50f2f31aaff63b5f87418",
-  "slug": "888-weekknaller",
-  "check": "1/1 kerngetallen gevonden",
-  "bron": "https://promo.888.nl/weekknaller/?int_medium=Banner&int_source=Casino%20page&int_campaign=Weekknaller",
-  "datum": "2026-09-24"
- },
  "circus|spaar-punten-en-coins-voor-extra-beloningen|altijd-geldig": {
   "status": "live",
   "item_id": "6ab50f339fed9cbeaf6cb15d",
@@ -738,12 +730,14 @@
   "datum": "2026-09-24"
  },
  "jacks.nl|pak-elke-f1-grand-prix-een-free-bet-bij-jacks-nl|12-maart-t-m-6-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6ab50f6cedf5b0ae658487a7",
   "slug": "jacks-nl-pak-elke-f1-grand-prix-een-free-bet",
   "check": "1/2 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-09-24"
+  "datum": "2026-09-24",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "leovegas|elke-maand-85-free-spins-op-henry-the-ape|altijd-geldig": {
   "status": "verwijderd",
@@ -852,7 +846,7 @@
  },
  "_recurring": {
   "6ab53f21ed7e65c979c56788": {
-   "start": "2026-12-02",
+   "start": "2026-12-09",
    "slot": "Gold Blitz Infinite"
   }
  },
@@ -1049,10 +1043,40 @@
    "name": "Starcasino: Black Friday Missie",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
+  "6b0ecea22b19be43218c4b71": {
+   "slug": "starcasino-mega-2027-aftelkalender",
+   "name": "Starcasino: Mega 2027 Aftelkalender",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b0d50a3eb5d6846a3d6aec8": {
+   "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
+   "name": "Starcasino: €5.000 Hacksaw Gaming Toernooi (van 30 november t/m 6 december)",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b16f5709403043cfd2bf955": {
+   "slug": "888-weekknaller-54e67",
+   "name": "888: Weekknaller",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b16f9cb1142e926603e7738": {
+   "slug": "toto-111226toto-december-mania-5-gratis-spins-voor-sugar-megarush",
+   "name": "TOTO: 111226TOTO December Mania: 5 Gratis Spins voor Sugar Megarush",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6ab541d6c4dfb56f3fbfc8a0": {
+   "name": "Starcasino: Starcasino's Voetbal Quiz",
+   "reden": "inhoud gewijzigd op starcasino.nl (handgeschreven promo niet automatisch overschreven)",
+   "bron": "https://starcasino.nl/starcasinoquiz"
+  },
   "6b0d51912fd9cd78d04f00ac": {
    "slug": "oranje-palace-free-bet-barcelona-atletico-madrid",
    "name": "Oranje Palace: 25% van je inzet als Free Bet tot €10 | FC Barcelona – Atlético Madrid",
    "geldig_tot": "2026-12-02"
+  },
+  "6b0d5187dd78092d611b9405": {
+   "slug": "oranje-palace-luckys-quest",
+   "name": "Oranje Palace: Lucky’s Quest (van 30 november t/m 6 december)",
+   "geldig_tot": "2026-12-06"
   },
   "6b097a0e56d8e928670f9cec": {
    "slug": "toto-feyenoord-ajax-gratis-weddenschap-en-gratis-spins",
@@ -1388,7 +1412,7 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.69,
-  "hash": "75ace505c6ae8ac28a4c2a4de1f8b575",
+  "hash": "94116322ee41a9240b8fa021c1852b0a",
   "datum": "2026-09-28"
  },
  "toto-acties|verdien-een-5-gratis-weddenschap": {
@@ -3495,16 +3519,6 @@
   "reden": "verlopen",
   "verwijderd": "2026-11-09"
  },
- "one|big-one-gameshow-speel-gratis-mee|alleen-7-november": {
-  "status": "live",
-  "item_id": "6ac5ef6f1ee65d7e707d5d0a",
-  "hash": null,
-  "slug": "one-casino-big-one-gameshow-speel-gratis-mee",
-  "check": "2/3 kerngetallen gevonden (alleen overzichtspagina)",
-  "bron": null,
-  "datum": "2026-10-07",
-  "behouden": true
- },
  "leovegas|200-cash-en-400-free-spins-bij-leovegas|altijd-geldig": {
   "status": "overgeslagen",
   "reden": "welkomstbonus (beheert de gebruiker zelf)"
@@ -3999,7 +4013,7 @@
   "verwijderd": "2026-11-23"
  },
  "888|maak-kans-op-200-aan-prijzen-bij-888|17-november-t-m-6-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6afc59a66e61a4c949d4eae5",
   "hash": null,
   "slug": "888-maak-kans-op-200-aan-prijzen",
@@ -4008,13 +4022,15 @@
   "datum": "2026-11-17"
  },
  "comeon|doe-mee-aan-het-sport-toernooi-bij-comeon|17-november-t-m-6-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6afc5e7e6206151365ba057f",
   "hash": null,
   "slug": "comeon-doe-mee-aan-het-sport-toernooi",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-17"
+  "datum": "2026-11-17",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "toto-acties|speel-en-verdien-gratis-chips": {
   "status": "bestond al",
@@ -4500,13 +4516,15 @@
   "datum": "2026-11-27"
  },
  "oranje-palace|toernooi-win-een-deel-van-de-prijzenpot-van-2-000|27-november-t-m-3-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b095e79d37352280161ef99",
   "hash": null,
   "slug": "oranje-palace-toernooi-win-een-deel-van-de-prijzenpot-van-2-000",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-27"
+  "datum": "2026-11-27",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-04"
  },
  "starcasino|black-friday-missie": {
   "status": "verwijderd",
@@ -4558,16 +4576,18 @@
   "datum": "2026-11-30"
  },
  "starcasino-toernooi|hacksaw-gaming-toernooi|2026-11-30": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b0d50a3eb5d6846a3d6aec8",
   "hash": "b4b1a940e00c53472c89a811f6f3e5ab",
   "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
-  "datum": "2026-11-30"
+  "datum": "2026-11-30",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "starcasino-toernooi|sport-toernooi|2026-11-30": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b0d5102c192c4c562bf6f75",
   "hash": "c4eb018db9cdb6431a44b3836838b94a",
   "slug": "starcasino-1-000-sport-toernooi-b0206",
@@ -4576,22 +4596,26 @@
   "datum": "2026-11-30"
  },
  "toto|speel-crazy-time-en-win-een-deel-van-10-000|30-november-t-m-6-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0d52e1667e915911955dce",
   "hash": null,
   "slug": "toto-speel-crazy-time-en-win-een-deel-van-10-000",
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-30"
+  "datum": "2026-11-30",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "toto|slots-toernooi-met-10-000-prijzenpot|30-november-t-m-6-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0d7d11cece92a33bac1306",
   "hash": null,
   "slug": "toto-slots-toernooi-met-10-000-prijzenpot",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-11-30"
+  "datum": "2026-11-30",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "711|711-casino-quest-pak-5-free-spins|30-november-t-m-6-december": {
   "status": "bestond al",
@@ -4710,13 +4734,15 @@
   "reden": "TOTO komt via de directe bron toto.nl/acties"
  },
  "toto|verdien-tot-wel-100-free-spins-met-totos-missies|1-december-t-m-3-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0ecea0f6ed8cd6b4714546",
   "hash": null,
   "slug": "toto-verdien-tot-wel-100-free-spins-met-totos-missies",
   "check": "1/2 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-04"
  },
  "vbet|draai-aan-het-wonder-wheel-xmas-bij-vbet|1-december-t-m-16-januari": {
   "status": "draft",
@@ -4737,28 +4763,32 @@
   "datum": "2026-12-01"
  },
  "hard-rock|hard-rock-casino-christmas-countdown-toernooi-3-500-aan-prijzen|1-december-t-m-6-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0f06dfc976793f823c909b",
   "hash": null,
   "slug": "hard-rock-casino-christmas-countdown-toernooi-3-500-aan-prijzen",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-07"
  },
  "jacks.nl|pragmatic-play-toernooi-win-de-hoofdprijs-van-500|1-december-t-m-7-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0f06e04c301f2346c1c066",
   "hash": null,
   "slug": "jacks-nl-pragmatic-play-toernooi-win-de-hoofdprijs-van-500",
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-08"
  },
  "toto-acties|toto-december-mania-speel-25-en-krijg-20-gratis-spins": {
   "status": "bestond al",
   "cms": "TOTO December Mania: elke dag een actie en kans op €100.000",
   "score": 0.82,
-  "hash": "482c6bc44817f43de857f698060b3541",
+  "hash": "43046b9f1c6f28dbfccbeae9eab7c2a8",
   "datum": "2026-12-02"
  },
  "888|888-odds-boosts-60x-je-inleg|2-december-t-m-5-december": {
@@ -4804,5 +4834,234 @@
   "check": "geen getallen; tekstoverlap",
   "bron": "https://www.888.nl/nl/f2p/free-to-play?int_medium=Banner&int_source=Casino%20page&int_campaign=Winter%20Wishes%20bij%20888",
   "datum": "2026-12-03"
+ },
+ "comeon|400-free-spins-80-aan-evolution-vouchers-of-50-aan-free-bets|23-november-t-m-3-januari": {
+  "status": "overgeslagen",
+  "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "888|verhoogde-welkomstbonus-ontvang-tot-400-free-spins-80-coupons-of-50-free-bets|23-november-t-m-3-januari": {
+  "status": "overgeslagen",
+  "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "tonybet|vier-kerst-bij-tonybet-met-free-spins-en-kerstmissies|1-december-t-m-10-januari": {
+  "status": "draft",
+  "item_id": "6b11adf396a320c79029732f",
+  "hash": null,
+  "slug": "tonybet-vier-kerst-met-free-spins-en-kerstmissies",
+  "check": "0/1 kerngetallen gevonden",
+  "bron": "https://tonybet.nl/promoties/takeover-mission",
+  "datum": "2026-12-03"
+ },
+ "oranje-palace|toernooi-win-een-deel-van-de-prijzenpot-van-2-000|4-december-t-m-10-december": {
+  "status": "bestond al",
+  "cms": "Oranje Palace: Toernooi: Win een deel van de prijzenpot van €2.000 (van 27 november t/m 3 december)",
+  "score": 0.94,
+  "datum": "2026-12-04"
+ },
+ "toto-acties|voor-jou-10-gratis-spins-voor-big-bass-cluster-catch": {
+  "status": "bestond al",
+  "cms": "TOTO: Winnitt Weekly! Speel €10 op Bingo en krijg 10 Gratis Spins",
+  "score": 0.5,
+  "hash": "2d0d836f457fab2aaaecc0bcb7c10ce4",
+  "datum": "2026-12-04"
+ },
+ "bet365|bet365-live-roulette-klassementen-wekelijks-3-650-aan-geldprijzen|1-december-t-m-4-januari": {
+  "status": "draft",
+  "item_id": "6b1298ee81d8f60737d08201",
+  "hash": null,
+  "slug": "bet365-live-roulette-klassementen-wekelijks-3-650-aan-geldprijzen",
+  "check": "geen officiële promopagina bekend",
+  "bron": null,
+  "datum": "2026-12-04"
+ },
+ "toto-acties|stort-25-en-krijg-50-gratis-spins-voor-toto-oliebollenkraam": {
+  "status": "bestond al",
+  "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
+  "score": 0.82,
+  "hash": "9880c8b42991d065edc09ab898ba6dfa",
+  "datum": "2026-12-05"
+ },
+ "toto-acties|speel-50-in-toto-live-casino-en-krijg-10-gratis-chips": {
+  "status": "bestond al",
+  "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
+  "score": 0.82,
+  "hash": "69faa3b8ce46f18474539cf37ed7350d",
+  "datum": "2026-12-06"
+ },
+ "starcasino-toernooi|playson-toernooi|2026-12-07": {
+  "status": "live",
+  "item_id": "6b1570656241c5f0766adfe2",
+  "hash": "46437c8f672b852070992a22cc2a53e5",
+  "slug": "starcasino-5-000-playson-toernooi-70598",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-06"
+ },
+ "starcasino-toernooi|sport-toernooi|2026-12-07": {
+  "status": "live",
+  "item_id": "6b157717259f52c4fa955348",
+  "hash": "703e45e4703a7a0e0b0f79409abac517",
+  "slug": "starcasino-1-000-sport-toernooi-33408",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-06"
+ },
+ "888|888-odds-boosts-60x-je-inleg|7-december-t-m-9-december": {
+  "status": "overgeslagen",
+  "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "comeon|toernooien-bij-comeon|2-december-t-m-9-december": {
+  "status": "bestond al",
+  "cms": "ComeOn!: Toernooien (van 2 november t/m 8 november)",
+  "score": 1.0,
+  "datum": "2026-12-07"
+ },
+ "888|toernooien-bij-888|2-december-t-m-9-december": {
+  "status": "verwijderd",
+  "item_id": "6b13ec6a03e582fd63542b5a",
+  "hash": null,
+  "slug": "888-toernooien-7fc88",
+  "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-05",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-10"
+ },
+ "one|big-one-gameshow-speel-gratis-mee|alleen-7-december": {
+  "status": "live",
+  "item_id": "6ac5ef6f1ee65d7e707d5d0a",
+  "hash": null,
+  "slug": "one-casino-big-one-gameshow-speel-gratis-mee",
+  "check": "2/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-10-07",
+  "behouden": true
+ },
+ "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|6-december-t-m-12-december": {
+  "status": "bestond al",
+  "cms": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 15 november t/m 21 november)",
+  "score": 1.0,
+  "datum": "2026-12-07"
+ },
+ "circus|krijg-tot-100-free-spins-bij-circus-nl-met-missies|7-december-t-m-9-december": {
+  "status": "bestond al",
+  "cms": "Circus: Krijg tot 100 free spins met Missies (van 16 november t/m 18 november)",
+  "score": 0.93,
+  "datum": "2026-12-07"
+ },
+ "888|weekknaller-bij-888|alleen-7-december": {
+  "status": "draft",
+  "item_id": "6b16f5709403043cfd2bf955",
+  "hash": null,
+  "slug": "888-weekknaller-54e67",
+  "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-07"
+ },
+ "711|711-casino-quest-pak-5-free-spins|7-december-t-m-13-december": {
+  "status": "draft",
+  "item_id": "6b16f52d7b18c939b4514569",
+  "hash": null,
+  "slug": "711-casino-quest-pak-5-free-spins",
+  "check": "1/2 kerngetallen gevonden",
+  "bron": "https://www.711.nl/promoties/711-multiplier-drops-pragmatic-play-december",
+  "datum": "2026-12-07"
+ },
+ "hard-rock|hard-rock-casino-jingle-bells-toernooi-3-500-aan-prijzen|7-december-t-m-13-december": {
+  "status": "draft",
+  "item_id": "6b16f56c5589402254074829",
+  "hash": null,
+  "slug": "hard-rock-casino-jingle-bells-toernooi-3-500-aan-prijzen",
+  "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-07"
+ },
+ "bet365|spellen-van-de-maand-ontvang-tot-25-gratis-spins|7-december-t-m-13-december": {
+  "status": "draft",
+  "item_id": "6b16f56eb87d758e3d9ee11f",
+  "hash": null,
+  "slug": "bet365-spellen-van-de-maand-ontvang-tot-25-gratis-spins",
+  "check": "geen officiële promopagina bekend",
+  "bron": null,
+  "datum": "2026-12-07"
+ },
+ "toto|speel-lightning-storm-en-win-een-deel-van-10-000|7-december-t-m-13-december": {
+  "status": "draft",
+  "item_id": "6b16f56f46507e5a5c0e6e8c",
+  "hash": null,
+  "slug": "toto-speel-lightning-storm-en-win-een-deel-van-10-000",
+  "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-07"
+ },
+ "oranje-palace|luckys-quest-bij-oranje-palace|7-december-t-m-13-december": {
+  "status": "live",
+  "item_id": "6b16f571b46d5b22bd5a88d7",
+  "hash": null,
+  "slug": "oranje-palace-luckys-quest-b03c0",
+  "check": "1/1 kerngetallen gevonden",
+  "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-50",
+  "datum": "2026-12-07"
+ },
+ "unibet|snowy-spins-elke-week-no-deposit-free-spins-bij-unibet|iedere-ma-di-wo-do": {
+  "status": "draft",
+  "item_id": "6b16f9cab29945150d9eba73",
+  "hash": null,
+  "slug": "unibet-snowy-spins-elke-week-no-deposit-free-spins",
+  "check": "0/1 kerngetallen gevonden",
+  "bron": "https://www.unibet.nl/promotions/casino-promotions/weekend-wonder?lobby=promotions&promo=weekend-wonder-week-6",
+  "datum": "2026-12-07"
+ },
+ "toto-acties|111226toto-december-mania-5-gratis-spins-voor-sugar-megarush": {
+  "status": "live",
+  "item_id": "6b16f9cb1142e926603e7738",
+  "hash": "346d89b28136d6e0e5d56b33fac871e6",
+  "slug": "toto-111226toto-december-mania-5-gratis-spins-voor-sugar-megarush",
+  "check": "bron: toto.nl/acties",
+  "bron": "https://www.toto.nl/acties",
+  "datum": "2026-12-07"
+ },
+ "toto|win-een-voetbalreis-naar-inter-liverpool|7-december-t-m-23-december": {
+  "status": "draft",
+  "item_id": "6b17bb9baa68688797b05726",
+  "hash": null,
+  "slug": "toto-win-een-voetbalreis-naar-inter-liverpool",
+  "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-08"
+ },
+ "toto-acties|ontvang-2x-5-gratis-weddenschappen": {
+  "status": "live",
+  "item_id": "6b17dee0c24275cf8d518de0",
+  "hash": "406229efb6d045ebdaca33d5588767b5",
+  "slug": "toto-ontvang-2x-5-gratis-weddenschappen",
+  "check": "bron: toto.nl/acties",
+  "bron": "https://www.toto.nl/acties",
+  "datum": "2026-12-08"
+ },
+ "toto-acties|win-een-reis-naar-inter-liverpool": {
+  "status": "bestond al",
+  "cms": "TOTO: Win een reis naar Arsenal - Real Madrid",
+  "score": 0.89,
+  "hash": "a624dad36e85fc5091ee698469dc6374",
+  "datum": "2026-12-08"
+ },
+ "unibet|stort-10-en-krijg-10-free-spins|iedere-di-wo-do": {
+  "status": "draft",
+  "item_id": "6b18416e8eb86052e8cd1e8b",
+  "hash": null,
+  "slug": "unibet-stort-10-en-krijg-10-free-spins",
+  "check": "1/2 kerngetallen gevonden",
+  "bron": "https://www.unibet.nl/promotions/casino-promotions/stort-en-spin-mw?lobby=promotions&promo=gold-blitz-ultimate-dep-get",
+  "datum": "2026-12-08"
+ },
+ "jacks.nl|bragg-en-studios-toernooi-win-de-hoofdprijs-van-500|8-december-t-m-14-december": {
+  "status": "draft",
+  "item_id": "6b1841706b01bea0671a7d4d",
+  "hash": null,
+  "slug": "jacks-nl-bragg-en-studios-toernooi-win-de-hoofdprijs-van-500",
+  "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-08"
  }
 }

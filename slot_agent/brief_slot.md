@@ -21,12 +21,14 @@ De officiële spelinfo van de provider eerst (gamepagina, factsheet, persbericht
 - Noem de beschikbaarheid in Nederland NIET in intro, meta, review, bonusfuncties of plus-/minpunten: dat verandert en wij tonen het via een apart veld. Wel mag: "bij Nederlandse casino's kan de maximale inzet lager liggen".
 - Demo: alleen als wij aangeven dat er een demo is, mag je verwijzen naar "de demo bovenaan deze pagina (gratis, zonder inzet)". Anders: geen demo beloven.
 - HTML alleen: <h2>, <h3>, <p>, <ul>, <li>, <strong>. Geen links, geen inline styles.
+- Schrijf met gezag, als de reviewsite die Bet-Experts is: wij testen en beoordelen zelf. Verwijs in de teksten NOOIT naar andere bronnen: geen "reviewsites noemen", "volgens reviews", "reviewers schrijven", "sommige sites", "bronnen spreken elkaar tegen", "de studio/provider zegt" e.d. Breng een feit gewoon als feit. Is iets onzeker of spreken bronnen elkaar tegen, laat het dan weg (en meld het alleen in je rapport, niet in de tekst).
+- Andere slots mag je bij naam noemen (zelfde reeks, vergelijkbaar spel); gebruik dan exact de naam zoals in `alle_slotnamen.json`. Interne links naar die slots worden automatisch toegevoegd, zet zelf geen <a>-tags.
 - Volledig eigen formulering: wij controleren op overeenkomende reeksen van 8 woorden met je bronnen. Geen zinnen overnemen of dicht parafraseren; eigen volgorde, eigen voorbeelden.
 - Is de slot (bijna) nog niet uit: schrijf neutraal of in de toekomende tijd ("verschijnt op 6 oktober 2026").
 
 ## 4. Velden
 - `naam` zoals gangbaar; `officiele_naam` zoals de provider hem schrijft; `slug` lowercase met koppeltekens, zonder apostrof.
-- `seo_titel`: "<Naam> demo spelen + review (2026): RTP, bonus & max. winst" (±65 tekens; bij lange namen inkorten, bv. "<Naam> demo & review: RTP en max. winst"; zonder demo: "<Naam> review (2026): RTP, bonus & max. winst").
+- `seo_titel`: "<Naam> gratis demo spelen & review: RTP en max. winst" (altijd "gratis demo spelen & review" als er een demo is; zonder demo: "<Naam> review (2026): RTP, bonus & max. winst"). slot_publish dwingt deze vorm ook af.
 - `meta_omschrijving`: max. 155 tekens, met RTP en max. winst als bekend, eindigt met een aansporing om te lezen (of de demo te spelen als die er is).
 - `intro`: 1-2 zinnen, bv. "Een slot met hoge volatiliteit waarin ... Spannend voor ..., zwaar voor ...".
 - `rtp` "96,50%"; `rtp_versies` "96,50% / 95,50% / 94,50% (het casino kiest de versie)" of null; `volatiliteit` Laag | Gemiddeld | Hoog | Zeer hoog (of null); `max_winst` "5.000x"; `raster` "6 × 5"; `winlijnen` "20" / "Scatter pays" / "117.649 ways"; `inzet` "€0,20 – €100"; `releasedatum` YYYY-MM-DD (wereldwijd, volgens de provider).
@@ -36,6 +38,7 @@ De officiële spelinfo van de provider eerst (gamepagina, factsheet, persbericht
 - `faq`: precies 4 vragen: RTP, gratis spelen/demo, maximale winst, hoe activeer je de bonus/free spins. (De 5e vraag, over beschikbaarheid in Nederland, vullen wij automatisch in.)
 - `vergelijkbare_slots`: max. 4 namen, exact gespeld zoals in de lijst die wij meegeven (vervolgdelen/originelen horen erbij).
 - `deelregel`: max. 55 tekens, één feitelijke zin over wat het spel bijzonder maakt.
+- `thema`: lijst met 1-3 thema-tokens (belangrijkste eerst) voor het filter op /slots, alleen uit: kerst (kerst, Santa, sneeuw/winter), halloween (horror, zombies, vampiers, demonen), egypte, mythologie (Griekse/Noorse goden), avontuur (schattenjacht, piraten, ruïnes, Azteken, mijnwerkers), vissen, snoep, fruit (fruitautomaten/klassiek), dieren, fantasy (magie, tovenaars, feeën), azie, western (Wilde Westen, goldrush), geluk (Iers, klavers, regenbogen), ruimte (sci-fi, aliens, robots), misdaad (gangsters, overvallen, gevangenis), sport, geld (goud, juwelen, rijkdom als hoofdthema), overig (alleen als niets past). Kerstversies van een reeks: eerst kerst, dan het thema van de reeks.
 - `nl_verwacht`: de releasedatum als de provider normaal op dezelfde dag in NL lanceert (grote providers die al in NL staan), anders null.
 - `bronnen`: alle gebruikte URLs.
 
@@ -43,6 +46,6 @@ Toon en opbouw: zie het voorbeeld hieronder (bestaande review op de site).
 
 ## Output (agents in de Claude Code-chat)
 Je krijgt een of meer items uit `worklist.json` (naam, provider, release, AboutSlots-url, `provider_in_cms` + `provider_nl_status`, `nl_casinos_gevonden` = onze eigen NL-check, `demo`, `output`). Schrijf per slot één JSON-object naar het pad in `output` met deze velden:
-`komt_naar_nl` (bool), `nl_zekerheid` ("bevestigd"/"waarschijnlijk"/null), `reden_niet_nl` (bij false), `provider` (exact de naam uit `providers_in_cms.json` als hij daar staat, anders de officiële naam + `provider_nieuw: true`), `naam`, `officiele_naam`, `slug`, `seo_titel`, `meta_omschrijving`, `intro`, `rtp`, `rtp_versies`, `volatiliteit`, `max_winst`, `raster`, `winlijnen`, `inzet`, `releasedatum`, `review_html`, `bonusfuncties_html`, `pluspunten`, `minpunten`, `faq` (4 × {vraag, antwoord}), `vergelijkbare_slots` (namen uit `alle_slotnamen.json` in dezelfde map), `deelregel`, `nl_verwacht`, `bronnen`.
+`komt_naar_nl` (bool), `nl_zekerheid` ("bevestigd"/"waarschijnlijk"/null), `reden_niet_nl` (bij false), `provider` (exact de naam uit `providers_in_cms.json` als hij daar staat, anders de officiële naam + `provider_nieuw: true`), `naam`, `officiele_naam`, `slug`, `seo_titel`, `meta_omschrijving`, `intro`, `rtp`, `rtp_versies`, `volatiliteit`, `max_winst`, `raster`, `winlijnen`, `inzet`, `releasedatum`, `review_html`, `bonusfuncties_html`, `pluspunten`, `minpunten`, `faq` (4 × {vraag, antwoord}), `vergelijkbare_slots` (namen uit `alle_slotnamen.json` in dezelfde map), `deelregel`, `thema` (lijst tokens), `nl_verwacht`, `bronnen`.
 Bij `komt_naar_nl: false` volstaan `komt_naar_nl`, `reden_niet_nl`, `provider`, `naam` en `bronnen`.
 Controleer zelf: geldige JSON, review 1.200-1.800 woorden, geen – of — als gedachtestreepje, NL-beschikbaarheid niet genoemd in de teksten, en de 8-woordcheck: `cd /Users/jaspervandenboogaard/bet-experts/superodd-agent && .venv/bin/python slot_agent/plagcheck.py <jouw json in een lijst>` (verwacht een lijst van items; max. overlap onder 3%).

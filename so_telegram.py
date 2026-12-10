@@ -7,7 +7,7 @@ kanaalconventie (TELEGRAM_BOT_TOKEN / TELEGRAM_CHANNEL).
 import requests
 from so_config import TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL, TELEGRAM_TEST_CHAT, DISCLAIMER
 
-def send(text, promo_url, test=False):
+def send(text, promo_url, test=False, knop="Bekijk de Boost →"):
     if not TELEGRAM_BOT_TOKEN:
         print("  · Telegram overgeslagen (geen TELEGRAM_BOT_TOKEN gezet).")
         return False
@@ -22,12 +22,12 @@ def send(text, promo_url, test=False):
         "parse_mode": "HTML",
         "disable_web_page_preview": False,
         "reply_markup": {"inline_keyboard": [[
-            {"text": "Bekijk de Boost →", "url": promo_url}
+            {"text": knop, "url": promo_url}
         ]]},
     }
     r = requests.post(api, json=body, timeout=20)
     r.raise_for_status()
-    return True
+    return r.json().get("result", {}).get("message_id") or True
 
 def build_message(data, promo_url):
     """Teaser: wél de wedstrijd + de odd-boost, NIET wat er geboost wordt

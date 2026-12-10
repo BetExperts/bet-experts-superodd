@@ -5,6 +5,7 @@ De hoofdtekst noemt de wedstrijd + markt; de voorwaarden (onder de knop
 'Sportsbook bonusvoorwaarden') geven de exacte datum/tijd, bv.:
   "Deze Odds Boost is uitsluitend geldig voor de wedstrijd Nederland – Duitsland
    op 24-09-2026 om 20:45u op de markt 'Over 0.5 goals'."
+888 schrijft die datum soms met punten (29.11.2026) in plaats van streepjes; beide worden gelezen.
 Daaruit halen we thuis/uit, datum, tijd en markt.
 """
 import os, re
@@ -17,7 +18,7 @@ NL = ZoneInfo("Europe/Amsterdam")
 
 # "... wedstrijd X – Y op DD-MM-YYYY om HH:MM(u) op de markt 'MARKT' ..."
 _RE_VW = re.compile(
-    r"geldig voor de wedstrijd\s+(.+?)\s+op\s+(\d{2})-(\d{2})-(\d{4})\s+om\s+"
+    r"geldig voor de wedstrijd\s+(.+?)\s+op\s+(\d{2})[-./](\d{2})[-./](\d{4})\s+om\s+"
     r"(\d{1,2})[:.](\d{2})\s*u?\s+op de markt\s+['‘\"]?(.+?)['’\"]",
     re.IGNORECASE)
 # fallback op de hoofdregel: "ZET €1 IN OP 'MARKT' BIJ X VS Y"

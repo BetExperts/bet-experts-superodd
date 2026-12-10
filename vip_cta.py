@@ -11,10 +11,30 @@ deployt alleen als de getoonde cijfers veranderen (en hooguit eens per 3 uur).
 import json, os, subprocess, sys, time, uuid, pathlib
 from datetime import datetime
 
+def _kerst_seizoen(_d=None):
+    """December tot en met 6 januari: hetzelfde venster als de sneeuw op de site en als kaart.py."""
+    import datetime, os
+    f = os.environ.get("BX_KERST", "").strip()
+    if f in ("0", "1"):
+        return f == "1"
+    d = _d or datetime.date.today()
+    return d.month == 12 or (d.month == 1 and d.day <= 6)
+
+
+def _zet_seizoenslogo(map_):
+    """Zet betexperts_logo.png in die map op de normale of de kerstversie."""
+    import os, shutil
+    doel = os.path.join(str(map_), "betexperts_logo.png")
+    bron = os.path.join(str(map_), "betexperts_logo_kerst.png" if _kerst_seizoen() else "betexperts_logo_normaal.png")
+    if os.path.exists(bron) and os.path.exists(doel) and open(bron, "rb").read() != open(doel, "rb").read():
+        shutil.copyfile(bron, doel)
+
+
 HERE = pathlib.Path(__file__).resolve().parent
 STATIC = HERE.parent / "site-static"
 FILES = STATIC / "files"
 ASSETS = pathlib.Path("/Users/jaspervandenboogaard/bet-experts/preview-images-agent/assets")
+_zet_seizoenslogo(ASSETS)
 STATE = HERE / "state" / "vip_cta.json"
 G, GL, GOUD = "#169A47", "#2FD46E", "#E8C46B"
 MIN_INTERVAL = 3 * 3600
@@ -96,13 +116,13 @@ def html(variant, cs):
     <div class="h">Alle VIP-picks van vandaag.<br><em>In één overzicht.</em></div>
     <div class="stat" style="margin-top:22px">{chips_html}</div>
     <div class="btn" style="margin-top:22px">Bekijk het VIP-portaal {ARROW}</div></div>
-  <img src="betexperts_logo.png" style="position:absolute;right:70px;top:46px;height:30px">
+  <img src="betexperts_logo.png" style="position:absolute;right:70px;top:{34 if _kerst_seizoen() else 46}px;height:{44 if _kerst_seizoen() else 30}px">
   <div style="position:absolute;right:84px;top:122px">{kaart_html(440)}</div>
   <div class="ft" style="left:70px;right:70px;height:104px"><div class="l"><span class="age">24+</span>Wat kost gokken jou? Stop op tijd.</div><div>{ft_rechts}</div></div></div>"""
         return body, (1400, 514)
     body = f"""<div class="b" style="width:1080px;height:960px">{glows}
   <div class="eb" style="position:absolute;left:64px;top:60px"><span class="vip">VIP</span>Nieuw: het VIP-portaal</div>
-  <img src="betexperts_logo.png" style="position:absolute;right:64px;top:56px;height:30px">
+  <img src="betexperts_logo.png" style="position:absolute;right:64px;top:{48 if _kerst_seizoen() else 56}px;height:{44 if _kerst_seizoen() else 30}px">
   <div style="position:absolute;left:64px;top:122px;width:952px"><div class="h" style="font-size:58px">Alle VIP-picks van vandaag.<br><em>In één overzicht.</em></div></div>
   <div class="stat" style="position:absolute;left:64px;top:300px;width:952px;gap:12px">{"".join(f'<span class="chip" style="height:48px;font-size:18px">{k} <b style="font-size:19px">{v}</b></span>' for k, v in cs)}</div>
   <div style="position:absolute;left:64px;top:392px">{kaart_html(952, -1)}</div>

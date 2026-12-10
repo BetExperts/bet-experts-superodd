@@ -7,7 +7,7 @@ skill bet-experts-slot-agent); dit script doet de rest.
       en zoekt de SlotsLaunch-demo. Schrijft state/slot_agent_runs/<datum>/worklist.json (+ alle_slotnamen.json,
       providers_in_cms.json) als opdracht voor de schrijf-agents.
 
-  python slot_agent.py publish [<run-map>]
+  python slot_agent.py publish [<run-map>] [--geen-telegram]
       Leest de door de agents geschreven <key>.json (review volgens slot_agent/brief_slot.md) en eventueel
       providers.json (volgens slot_agent/brief_provider.md). Afgewezen slots (komt_naar_nl=false) gaan naar de state.
       Plagiaatcheck (>=3% = niet publiceren), nieuwe providers live, slots live, deelafbeeldingen, NL-check, top-3-koppelingen.
@@ -25,7 +25,8 @@ SOURCE = "https://www.aboutslots.com/upcoming-casino-slots/{page}"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"}
 RECHECK_DAYS = 21          # afgewezen slots na zoveel dagen opnieuw bekijken
 PROVIDER_ALIAS = {"red tiger gaming": "Red Tiger", "yggdrasil gaming": "Yggdrasil", "snowborn": "Snowborn Games",
-                  "all41 studios": "All For One Studios", "all41studios": "All For One Studios"}
+                  "all41 studios": "All For One Studios", "all41studios": "All For One Studios",
+                  "reel kingdom": "Pragmatic Play"}   # Big Bass-maker, bij ons onder Pragmatic Play
 MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
 
@@ -75,6 +76,11 @@ def save_state(st):
 
 def match_provider(name, provs):
     n = norm(PROVIDER_ALIAS.get((name or "").lower().strip(), name))
+    if len(n) < 3:   # geen of te korte providernaam (AboutSlots laat hem soms weg): nooit 'raden' (21-10: Pineapple Play werd Nailed It! Games)
+        return None
+    exact = [p for p in provs if norm(p["fieldData"]["name"]) == n]
+    if exact:
+        return exact[0]
     for p in provs:
         pn = norm(p["fieldData"]["name"])
         if pn == n or (len(pn) > 4 and (n.startswith(pn) or pn.startswith(n))):
@@ -89,13 +95,20 @@ def prepare(argv):
     maxn = int(argv[argv.index("--max") + 1]) if "--max" in argv else 6
     page = int(argv[argv.index("--page") + 1]) if "--page" in argv else 1
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
+    # --handmatig "Naam|Provider[|releasedatum]" (meerdere keren): games die niet in de upcoming-lijst van
+    # AboutSlots staan, bijvoorbeeld op verzoek van een provider. 1-12-2026 toegevoegd voor Yggdrasil.
+    handmatig = [argv[i + 1] for i, a_ in enumerate(argv) if a_ == "--handmatig" and i + 1 < len(argv)]
     today = dt.date.today()
     st = load_state()
     slots, provs = _all_items(SLOTS), _all_items(PROVIDERS)
     have = {norm(i["fieldData"]["name"]) for i in slots} | {norm(i["fieldData"]["slug"]) for i in slots}
     import slot_nl_check, slot_publish
     cands = []
-    for c in fetch_upcoming(page):
+    for h in handmatig:
+        deel = [x.strip() for x in h.split("|")]
+        cands.append({"naam": deel[0], "provider": deel[1] if len(deel) > 1 else None,
+                      "release": deel[2] if len(deel) > 2 else None, "url": None, "key": slugify(deel[0])})
+    for c in ([] if handmatig else fetch_upcoming(page)):
         if only and norm(c["naam"]) != norm(only):
             continue
         if norm(c["naam"]) in have or norm(c["key"]) in have:
@@ -125,7 +138,8 @@ def prepare(argv):
     json.dump(work, open(os.path.join(run_dir, "worklist.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(sorted(i["fieldData"]["name"] for i in slots), open(os.path.join(run_dir, "alle_slotnamen.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(sorted(p["fieldData"]["name"] for p in provs), open(os.path.join(run_dir, "providers_in_cms.json"), "w"), ensure_ascii=False, indent=1)
-    log(f"AboutSlots p.{page}: {len(cands)} nieuwe kandidaten, {len(work)} in de worklist: {run_dir}/worklist.json")
+    bron = "handmatig" if handmatig else f"AboutSlots p.{page}"
+    log(f"{bron}: {len(cands)} nieuwe kandidaten, {len(work)} in de worklist: {run_dir}/worklist.json")
     for w in work:
         log(f"   {w['naam']} | {w['provider']} ({w['provider_in_cms'] or 'NIEUWE provider'}) | release {w['release']} | "
             f"NL: {', '.join(w['nl_casinos_gevonden']) or '-'} | demo: {'ja' if w['demo'] else 'nee'}")
@@ -174,6 +188,7 @@ def publish(argv):
     provs = _all_items(PROVIDERS)
     # nieuwe providers eerst (zodat de slots eraan gekoppeld kunnen worden)
     pfile = os.path.join(run_dir, "providers.json")
+    nieuwe_prov = []
     if os.path.exists(pfile):
         ok = []
         for p in json.load(open(pfile)):
@@ -187,6 +202,7 @@ def publish(argv):
             import provider_publish
             provider_publish.main([pfile, "--write"])
             provs = _all_items(PROVIDERS)
+            nieuwe_prov = [p.get("slug") for p in ok if p.get("slug")]
     ready = []
     for key, w in work.items():
         f = w["output"]
@@ -232,10 +248,22 @@ def publish(argv):
         for x in ready:
             st["slots"][x["_key"]] = {"status": "toegevoegd", "naam": x["naam"], "slug": x["slug"], "datum": today}
         save_state(st)
+        if "--geen-telegram" in argv:
+            os.environ["GEEN_TELEGRAM"] = "1"          # ook de NL-check post dan niets
         slot_nl_check.main(["--write"])
         link_provider_reviews()
-        post_nieuwe_slots([x["slug"] for x in ready])
+        if nieuwe_prov:                                # nieuwe providers: casino's/status/score over alle 16 casino's
+            import provider_nl_check
+            provider_nl_check.main(nieuwe_prov + ["--write"])
+        import slot_links
+        slot_links.run(write=True)                     # interne links tussen slotreviews (nieuw <-> bestaand)
+        if "--geen-telegram" not in argv:              # bijv. bij het aanvullen van oudere titels
+            post_nieuwe_slots([x["slug"] for x in ready])
     log(f"klaar: {len(ready)} slots live")
+    try:                                             # themafilter /slots bijwerken (5-11-2026)
+        import slot_themas; slot_themas.main()
+    except Exception as e:
+        log(f"slot-themas mislukt: {e}")
 
 
 def post_nieuwe_slots(slugs):
@@ -245,7 +273,7 @@ def post_nieuwe_slots(slugs):
     items = {i["fieldData"]["slug"]: i for i in _all_items(SLOTS)}
     for sl in slugs:
         it = items.get(sl)
-        if it:
+        if it and it["fieldData"].get("nieuw"):          # oudere titels (bijv. een serie aanvullen) niet als "nieuw" posten
             pf = provs.get(it["fieldData"].get("provider")) or {}
             if T.post_slot(it, "nieuw", pf.get("name"), pf.get("slug")):
                 log(f"Telegram casino: nieuwe slot {it['fieldData']['name']} gepost")

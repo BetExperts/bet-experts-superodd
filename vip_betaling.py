@@ -3,7 +3,9 @@
 
   .venv/bin/python vip_betaling.py [--dry]
 
-Kijkt naar abonnementen met status past_due. Per openstaande factuur krijgt het lid één keer een kort
+Kijkt naar abonnementen met status past_due, en (sinds 19-10-2026) naar actieve abonnementen waarvan de laatste
+factuur al meer dan OPEN_NA_UUR openstaat EN de betaling echt mislukt is (niet 'processing', zoals bij SEPA-incasso): bij o.a. iDEAL/SEPA blijft een abonnement 'active' tot Stripe het na
+ruim een week zonder waarschuwing opzegt (Amine/Petr Yan, 19-10). Zulke facturen pas vanaf NIEUW_VANAF automatisch. Per openstaande factuur krijgt het lid één keer een kort
 bericht: betaling mislukt, wie niet betaalt wordt verwijderd, stuur Jasper een berichtje voor een betaallink.
 Het Telegram-account komt uit de VIP-koppeling (Cloudflare KV, sub:<id> -> tg_ids) of anders uit de
 gebruikersnaam in de checkout. Log: state/vip/betaling_log.json. Draait mee met run_vip_welkom.sh."""
@@ -14,6 +16,8 @@ from telethon import TelegramClient, errors
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, "state", "vip", "betaling_log.json")
 KV_NS = "e60e4b46dfee41c984a67d2bdedfc66c"
+OPEN_NA_UUR = 24
+NIEUW_VANAF = 1792418400          # 19-10-2026 16:00: oudere open facturen van actieve leden alleen handmatig (--ook-oud)
 TEKST = ("Hoi{naam}! 👋\n\n"
          "De betaling voor je Bet Experts VIP-abonnement is helaas mislukt. "
          "Lukt de betaling niet, dan word je automatisch uit de VIP gehaald.\n\n"
@@ -37,9 +41,34 @@ def kv(key):
         return None
 
 
-def mislukt():
+def mislukt(ook_oud=False):
     S = requests.Session(); S.auth = (os.environ["STRIPE_RESTRICTED_KEY"], "")
-    subs = S.get("https://api.stripe.com/v1/subscriptions", params={"status": "past_due", "limit": 100}, timeout=30).json().get("data", [])
+    # past_due met een SEPA-incasso die nog loopt is GEEN mislukte betaling: Stripe zet het abonnement meteen
+    # op past_due terwijl de afschrijving dagen op 'processing' staat (Jort, 27-11-2026). Die slaan we over,
+    # net als hieronder bij de actieve abonnementen.
+    subs = []
+    for s in S.get("https://api.stripe.com/v1/subscriptions",
+                   params={"status": "past_due", "limit": 100, "expand[]": "data.latest_invoice"},
+                   timeout=30).json().get("data", []):
+        inv = s.get("latest_invoice") or {}
+        if isinstance(inv, dict) and inv.get("status") == "open":
+            pi = S.get(f"https://api.stripe.com/v1/invoices/{inv['id']}", params={"expand[]": "payment_intent"},
+                       timeout=30).json().get("payment_intent")
+            if isinstance(pi, dict) and pi.get("status") == "processing":
+                continue
+        subs.append(s)
+    # actief maar met een open (onbetaalde) laatste factuur van meer dan OPEN_NA_UUR oud
+    for s in S.get("https://api.stripe.com/v1/subscriptions", params={"status": "active", "limit": 100, "expand[]": "data.latest_invoice"},
+                   timeout=30).json().get("data", []):
+        inv = s.get("latest_invoice") or {}
+        if not (isinstance(inv, dict) and inv.get("status") == "open" and inv.get("amount_due", 0) > 0
+                and time.time() - inv["created"] > OPEN_NA_UUR * 3600 and (ook_oud or inv["created"] >= NIEUW_VANAF)):
+            continue
+        # LET OP (19-10-2026): een SEPA-incasso staat dagen tot ~2 weken op 'processing' -> factuur 'open' maar NIET mislukt.
+        # Alleen echt mislukte betalingen (betaalmethode geweigerd / actie nodig) krijgen een waarschuwing.
+        pi = S.get(f"https://api.stripe.com/v1/invoices/{inv['id']}", params={"expand[]": "payment_intent"}, timeout=30).json().get("payment_intent")
+        if isinstance(pi, dict) and pi.get("status") in ("requires_payment_method", "requires_action"):
+            subs.append(s)
     out = []
     for s in subs:
         inv = s.get("latest_invoice")
@@ -57,7 +86,7 @@ def mislukt():
 async def main(dry):
     env()
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
-    todo = [m for m in mislukt() if m["invoice"] not in log]
+    todo = [m for m in mislukt("--ook-oud" in sys.argv) if m["invoice"] not in log]
     if not todo:
         return
     c = TelegramClient(os.path.join(HERE, "state", "telegram", "jasper"), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])

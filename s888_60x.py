@@ -44,7 +44,8 @@ def send_photo(caption, url, test=False):
     r.raise_for_status(); return True
 
 TEAM_FIX = {"Hadjuk Split": "Hajduk Split"}
-KICKOFF_OVERRIDE = {("Hajduk Split", "Ajax"): "2026-10-15 18:45"}   # opgave gebruiker 13-10 (voorwaarden 888 zeiden nog 10-10)
+KICKOFF_OVERRIDE = {("Hajduk Split", "Ajax"): "2026-10-15 18:45",
+                    ("Twente", "Ajax"): "2026-11-08 14:30", ("FC Twente", "Ajax"): "2026-11-08 14:30"}   # opgave gebruiker 13-10 (voorwaarden 888 zeiden nog 10-10)
 
 
 def main():

@@ -144,11 +144,15 @@ def crawl_superodd(headless=True, timeout_ms=45000):
 
         # de Super Odd-banner = de enige met een coupon-link
         try:
-            page.wait_for_selector('a[href*="coupon=combination"]', timeout=timeout_ms)
+            page.wait_for_selector('a[href*="coupon=combination"]', state="attached", timeout=timeout_ms)
         except Exception:
             browser.close(); return None
         href = page.eval_on_selector('a[href*="coupon=combination"]',
                                      "a => a.getAttribute('href')")
+        # 5-11-2026: de banner linkt soms met een volledige URL (https://…/nl/sport#/event/…?coupon=…);
+        # alleen het deel na '#' is de Kambi-route.
+        if href and "#" in href:
+            href = "#" + href.split("#", 1)[1]
         # coupon laden -> boost verschijnt in de betslip
         page.evaluate("h => { location.hash = h.replace(/^#/, ''); }", href)
         try:
@@ -170,7 +174,7 @@ def crawl_superodd(headless=True, timeout_ms=45000):
         return None
     market = _strip_stickers(market)
 
-    m = re.search(r"/event/(\d+)/", href or "")
+    m = re.search(r"/event/(\d+)(?:[/?]|$)", href or "")
     event_id = m.group(1) if m else _event_from_outcome(href)
     kickoff, api_name = _kickoff(event_id) if event_id else (None, None)
 

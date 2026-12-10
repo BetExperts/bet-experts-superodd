@@ -3,6 +3,7 @@
 
 state/tg_wachtrij.json = lijst met posts:
   {"id", "na": "2026-11-12T09:30" (NL-tijd), "tot": optioneel uiterste tijd, "slug", "kop", "tekst", "knop",
+   "url": optioneel (anders /nieuws/<slug>), "preview": optioneel true om de linkvoorbeeldafbeelding te tonen,
    "voorwaarde": optioneel "bevestigde_elf" (pas posten als de pagina de officiële opstelling toont),
    "verstuurd": msg-id of null}
 Deelkaart: live-kijken-agent/og/nieuws/nieuws-<slug>.webp (anders zonder afbeelding). Knop -> eigen pagina, nooit een
@@ -46,7 +47,9 @@ def bevestigde_elf(slug):
 
 
 def stuur(p):
-    url = f"https://www.bet-experts.nl/nieuws/{p['slug']}"
+    # standaard een eigen nieuwsartikel; met "url" kan een post ook naar een andere eigen pagina of naar
+    # een van onze socials wijzen (nooit een affiliatelink)
+    url = p.get("url") or f"https://www.bet-experts.nl/nieuws/{p['slug']}"
     tekst = f"<b>{p['kop']}</b>\n\n{p['tekst']}\n\n{KSA}"
     kb = json.dumps({"inline_keyboard": [[{"text": p["knop"], "url": url}]]})
     api = f"https://api.telegram.org/bot{c.TELEGRAM_BOT_TOKEN}"
@@ -57,7 +60,8 @@ def stuur(p):
                                                      "reply_markup": kb}, files={"photo": ("kaart.jpg", buf, "image/jpeg")}, timeout=60)
     else:
         r = requests.post(f"{api}/sendMessage", data={"chat_id": c.TELEGRAM_CHANNEL, "text": tekst, "parse_mode": "HTML",
-                                                       "disable_web_page_preview": "true", "reply_markup": kb}, timeout=60)
+                                                       "disable_web_page_preview": "false" if p.get("preview") else "true",
+                                                       "reply_markup": kb}, timeout=60)
     j = r.json()
     if not j.get("ok"):
         raise RuntimeError(j.get("description"))

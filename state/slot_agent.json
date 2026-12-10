@@ -137,6 +137,2262 @@
    "naam": "Deep Sea Frenzy",
    "reden": null,
    "datum": "2026-09-30"
+  },
+  "big-bamboo": {
+   "status": "toegevoegd",
+   "naam": "Big Bamboo",
+   "slug": "big-bamboo",
+   "datum": "2026-09-30"
+  },
+  "big-bamboo-2": {
+   "status": "toegevoegd",
+   "naam": "Big Bamboo 2",
+   "slug": "big-bamboo-2",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-no-dog-left-behind": {
+   "status": "afgewezen",
+   "naam": "The Dog House - No Dog Left Behind",
+   "reden": "Exclusieve versie (Enhanced RTP, 98,02%) van The Dog House - Dog or Alive die Pragmatic Play alleen voor één internationale crypto-operator zonder KSA-vergunning maakte; niet gevonden bij Unibet, LeoVegas, BetMGM, TOTO of 711 (ook niet onder alternatieve slugs) en niet op de officiële gamepagina's van Pragmatic Play. De reguliere versie Dog or Alive staat wel in NL.",
+   "datum": "2026-09-30"
+  },
+  "mummys-jewels-100": {
+   "status": "toegevoegd",
+   "naam": "Mummy's Jewels 100",
+   "slug": "mummys-jewels-100",
+   "datum": "2026-09-30"
+  },
+  "mummys-jewels": {
+   "status": "toegevoegd",
+   "naam": "Mummy's Jewels",
+   "slug": "mummys-jewels",
+   "datum": "2026-09-30"
+  },
+  "bill-coin-2-mummy-mischief": {
+   "status": "toegevoegd",
+   "naam": "Bill & Coin 2: Mummy Mischief",
+   "slug": "bill-coin-2-mummy-mischief",
+   "datum": "2026-09-30"
+  },
+  "the-big-dog-house": {
+   "status": "toegevoegd",
+   "naam": "The Big Dog House",
+   "slug": "the-big-dog-house",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-dog-or-alive": {
+   "status": "toegevoegd",
+   "naam": "The Dog House - Dog or Alive",
+   "slug": "the-dog-house-dog-or-alive",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-muttley-crew": {
+   "status": "toegevoegd",
+   "naam": "The Dog House - Muttley Crew",
+   "slug": "the-dog-house-muttley-crew",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-royal-hunt": {
+   "status": "toegevoegd",
+   "naam": "The Dog House - Royal Hunt",
+   "slug": "the-dog-house-royal-hunt",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-megaways": {
+   "status": "toegevoegd",
+   "naam": "The Dog House Megaways",
+   "slug": "the-dog-house-megaways",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-megaways-1000": {
+   "status": "toegevoegd",
+   "naam": "The Dog House Megaways 1000",
+   "slug": "the-dog-house-megaways-1000",
+   "datum": "2026-09-30"
+  },
+  "the-dog-house-multihold": {
+   "status": "toegevoegd",
+   "naam": "The Dog House Multihold",
+   "slug": "the-dog-house-multihold",
+   "datum": "2026-09-30"
+  },
+  "le-king": {
+   "status": "toegevoegd",
+   "naam": "Le King",
+   "slug": "le-king",
+   "datum": "2026-09-30"
+  },
+  "le-zeus": {
+   "status": "toegevoegd",
+   "naam": "Le Zeus",
+   "slug": "le-zeus",
+   "datum": "2026-09-30"
+  },
+  "ze-zeus": {
+   "status": "toegevoegd",
+   "naam": "Ze Zeus",
+   "slug": "ze-zeus",
+   "datum": "2026-09-30"
+  },
+  "gator-hunters": {
+   "status": "toegevoegd",
+   "naam": "Gator Hunters",
+   "slug": "gator-hunters",
+   "datum": "2026-09-30"
+  },
+  "fire-in-the-hole": {
+   "status": "toegevoegd",
+   "naam": "Fire in the Hole",
+   "slug": "fire-in-the-hole",
+   "datum": "2026-09-30"
+  },
+  "fire-in-the-hole-2": {
+   "status": "toegevoegd",
+   "naam": "Fire in the Hole 2",
+   "slug": "fire-in-the-hole-2",
+   "datum": "2026-09-30"
+  },
+  "starlight-princess": {
+   "status": "toegevoegd",
+   "naam": "Starlight Princess",
+   "slug": "starlight-princess",
+   "datum": "2026-09-30"
+  },
+  "moon-princess-100": {
+   "status": "toegevoegd",
+   "naam": "Moon Princess 100",
+   "slug": "moon-princess-100",
+   "datum": "2026-09-30"
+  },
+  "forge-of-olympus": {
+   "status": "toegevoegd",
+   "naam": "Forge of Olympus",
+   "slug": "forge-of-olympus",
+   "datum": "2026-09-30"
+  },
+  "hot-fiesta": {
+   "status": "toegevoegd",
+   "naam": "Hot Fiesta",
+   "slug": "hot-fiesta",
+   "datum": "2026-09-30"
+  },
+  "madame-destiny": {
+   "status": "toegevoegd",
+   "naam": "Madame Destiny",
+   "slug": "madame-destiny",
+   "datum": "2026-09-30"
+  },
+  "madame-destiny-megaways": {
+   "status": "toegevoegd",
+   "naam": "Madame Destiny Megaways",
+   "slug": "madame-destiny-megaways",
+   "datum": "2026-09-30"
+  },
+  "wanted-dead-or-a-wild": {
+   "status": "toegevoegd",
+   "naam": "Wanted Dead or a Wild",
+   "slug": "wanted-dead-or-a-wild",
+   "datum": "2026-09-30"
+  },
+  "the-crypt": {
+   "status": "toegevoegd",
+   "naam": "The Crypt",
+   "slug": "the-crypt",
+   "datum": "2026-09-30"
+  },
+  "the-crypt-2": {
+   "status": "toegevoegd",
+   "naam": "The Crypt 2",
+   "slug": "the-crypt-2",
+   "datum": "2026-09-30"
+  },
+  "dino-p-d": {
+   "status": "toegevoegd",
+   "naam": "Dino P.D.",
+   "slug": "dino-p-d",
+   "datum": "2026-09-30"
+  },
+  "dinopolis": {
+   "status": "toegevoegd",
+   "naam": "Dinopolis",
+   "slug": "dinopolis",
+   "datum": "2026-09-30"
+  },
+  "conquer-babylon": {
+   "status": "toegevoegd",
+   "naam": "Conquer Babylon",
+   "slug": "conquer-babylon",
+   "datum": "2026-09-30"
+  },
+  "juicy-fruits": {
+   "status": "toegevoegd",
+   "naam": "Juicy Fruits",
+   "slug": "juicy-fruits",
+   "datum": "2026-09-30"
+  },
+  "juicy-fruits-multihold": {
+   "status": "toegevoegd",
+   "naam": "Juicy Fruits Multihold",
+   "slug": "juicy-fruits-multihold",
+   "datum": "2026-09-30"
+  },
+  "big-stack-lumberjack": {
+   "status": "toegevoegd",
+   "naam": "Big Stack Lumberjack",
+   "slug": "big-stack-lumberjack",
+   "datum": "2026-09-30"
+  },
+  "fist-of-destruction": {
+   "status": "toegevoegd",
+   "naam": "Fist of Destruction",
+   "slug": "fist-of-destruction",
+   "datum": "2026-09-30"
+  },
+  "xways-hoarder-2": {
+   "status": "toegevoegd",
+   "naam": "xWays Hoarder 2",
+   "slug": "xways-hoarder-2",
+   "datum": "2026-09-30"
+  },
+  "xways-hoarder-xsplit": {
+   "status": "toegevoegd",
+   "naam": "xWays Hoarder xSplit",
+   "slug": "xways-hoarder-xsplit",
+   "datum": "2026-09-30"
+  },
+  "tanked": {
+   "status": "toegevoegd",
+   "naam": "Tanked",
+   "slug": "tanked",
+   "datum": "2026-09-30"
+  },
+  "wild-west-duels": {
+   "status": "toegevoegd",
+   "naam": "Wild West Duels",
+   "slug": "wild-west-duels",
+   "datum": "2026-09-30"
+  },
+  "boss-bear": {
+   "status": "toegevoegd",
+   "naam": "Boss Bear",
+   "slug": "boss-bear",
+   "datum": "2026-09-30"
+  },
+  "candy-blast": {
+   "status": "toegevoegd",
+   "naam": "Candy Blast",
+   "slug": "candy-blast",
+   "datum": "2026-09-30"
+  },
+  "big-bass-boxing-bonus-round": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Boxing Bonus Round",
+   "slug": "big-bass-boxing-bonus-round",
+   "datum": "2026-09-30"
+  },
+  "big-bass-mission-fishin": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Mission Fishin'",
+   "slug": "big-bass-mission-fishin",
+   "datum": "2026-09-30"
+  },
+  "the-wild-gang": {
+   "status": "toegevoegd",
+   "naam": "The Wild Gang",
+   "slug": "the-wild-gang",
+   "datum": "2026-09-30"
+  },
+  "le-viking": {
+   "status": "toegevoegd",
+   "naam": "Le Viking",
+   "slug": "le-viking",
+   "datum": "2026-09-30"
+  },
+  "le-pharaoh": {
+   "status": "toegevoegd",
+   "naam": "Le Pharaoh",
+   "slug": "le-pharaoh",
+   "datum": "2026-09-30"
+  },
+  "frkn-bananas": {
+   "status": "toegevoegd",
+   "naam": "FRKN Bananas",
+   "slug": "frkn-bananas",
+   "datum": "2026-09-30"
+  },
+  "dwarf-dragon": {
+   "status": "toegevoegd",
+   "naam": "Dwarf & Dragon",
+   "slug": "dwarf-dragon",
+   "datum": "2026-09-30"
+  },
+  "witch-heart-megaways": {
+   "status": "toegevoegd",
+   "naam": "Witch Heart Megaways",
+   "slug": "witch-heart-megaways",
+   "datum": "2026-09-30"
+  },
+  "donny-dough": {
+   "status": "toegevoegd",
+   "naam": "Donny Dough",
+   "slug": "donny-dough",
+   "datum": "2026-09-30"
+  },
+  "buffalo-king": {
+   "status": "toegevoegd",
+   "naam": "Buffalo King",
+   "slug": "buffalo-king",
+   "datum": "2026-09-30"
+  },
+  "chaos-crew": {
+   "status": "toegevoegd",
+   "naam": "Chaos Crew",
+   "slug": "chaos-crew",
+   "datum": "2026-09-30"
+  },
+  "marlin-masters": {
+   "status": "toegevoegd",
+   "naam": "Marlin Masters",
+   "slug": "marlin-masters",
+   "datum": "2026-09-30"
+  },
+  "dead-men-walking": {
+   "status": "toegevoegd",
+   "naam": "Dead Men Walking",
+   "slug": "dead-men-walking",
+   "datum": "2026-09-30"
+  },
+  "10-swords": {
+   "status": "toegevoegd",
+   "naam": "10 Swords",
+   "slug": "10-swords",
+   "datum": "2026-09-30"
+  },
+  "bee-keeper": {
+   "status": "toegevoegd",
+   "naam": "Bee Keeper",
+   "slug": "bee-keeper",
+   "datum": "2026-09-30"
+  },
+  "captain-kraken-megaways": {
+   "status": "toegevoegd",
+   "naam": "Captain Kraken Megaways",
+   "slug": "captain-kraken-megaways",
+   "datum": "2026-09-30"
+  },
+  "bigger-bass-splash": {
+   "status": "toegevoegd",
+   "naam": "Bigger Bass Splash",
+   "slug": "bigger-bass-splash",
+   "datum": "2026-09-30"
+  },
+  "sweet-rush-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Sweet Rush Bonanza",
+   "slug": "sweet-rush-bonanza",
+   "datum": "2026-09-30"
+  },
+  "big-bass-christmas-bash": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Christmas Bash",
+   "slug": "big-bass-christmas-bash",
+   "datum": "2026-09-30"
+  },
+  "bigger-barn-house-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Bigger Barn House Bonanza",
+   "slug": "bigger-barn-house-bonanza",
+   "datum": "2026-09-30"
+  },
+  "lava-balls": {
+   "status": "toegevoegd",
+   "naam": "Lava Balls",
+   "slug": "lava-balls",
+   "datum": "2026-09-30"
+  },
+  "red-rascal": {
+   "status": "toegevoegd",
+   "naam": "Red Rascal",
+   "slug": "red-rascal",
+   "datum": "2026-09-30"
+  },
+  "circle-of-life": {
+   "status": "toegevoegd",
+   "naam": "Circle of Life",
+   "slug": "circle-of-life",
+   "datum": "2026-09-30"
+  },
+  "beast-gains": {
+   "status": "toegevoegd",
+   "naam": "Beast Gains",
+   "slug": "beast-gains",
+   "datum": "2026-09-30"
+  },
+  "fury-of-anubis": {
+   "status": "toegevoegd",
+   "naam": "Fury of Anubis",
+   "slug": "fury-of-anubis",
+   "datum": "2026-09-30"
+  },
+  "pray-for-six": {
+   "status": "toegevoegd",
+   "naam": "Pray For Six",
+   "slug": "pray-for-six",
+   "datum": "2026-09-30"
+  },
+  "cleocatra": {
+   "status": "toegevoegd",
+   "naam": "Cleocatra",
+   "slug": "cleocatra",
+   "datum": "2026-09-30"
+  },
+  "pray-for-three": {
+   "status": "toegevoegd",
+   "naam": "Pray for Three",
+   "slug": "pray-for-three",
+   "datum": "2026-09-30"
+  },
+  "mystery-bats": {
+   "status": "toegevoegd",
+   "naam": "Mystery Bats",
+   "slug": "mystery-bats",
+   "datum": "2026-09-30"
+  },
+  "pirate-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Pirate Bonanza",
+   "slug": "pirate-bonanza",
+   "datum": "2026-09-30"
+  },
+  "barrel-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Barrel Bonanza",
+   "slug": "barrel-bonanza",
+   "datum": "2026-09-30"
+  },
+  "mental": {
+   "status": "toegevoegd",
+   "naam": "Mental",
+   "slug": "mental",
+   "datum": "2026-09-30"
+  },
+  "san-quentin": {
+   "status": "toegevoegd",
+   "naam": "San Quentin",
+   "slug": "san-quentin",
+   "datum": "2026-09-30"
+  },
+  "das-xboot": {
+   "status": "toegevoegd",
+   "naam": "Das xBoot",
+   "slug": "das-xboot",
+   "datum": "2026-09-30"
+  },
+  "rise-of-olympus": {
+   "status": "toegevoegd",
+   "naam": "Rise of Olympus",
+   "slug": "rise-of-olympus",
+   "datum": "2026-09-30"
+  },
+  "zeus-vs-hades-gods-of-war": {
+   "status": "toegevoegd",
+   "naam": "Zeus vs Hades - Gods of War",
+   "slug": "zeus-vs-hades-gods-of-war",
+   "datum": "2026-09-30"
+  },
+  "starlight-princess-1000": {
+   "status": "toegevoegd",
+   "naam": "Starlight Princess 1000",
+   "slug": "starlight-princess-1000",
+   "datum": "2026-09-30"
+  },
+  "wisdom-of-athena": {
+   "status": "toegevoegd",
+   "naam": "Wisdom of Athena",
+   "slug": "wisdom-of-athena",
+   "datum": "2026-09-30"
+  },
+  "fruit-party": {
+   "status": "toegevoegd",
+   "naam": "Fruit Party",
+   "slug": "fruit-party",
+   "datum": "2026-09-30"
+  },
+  "fruit-party-2": {
+   "status": "toegevoegd",
+   "naam": "Fruit Party 2",
+   "slug": "fruit-party-2",
+   "datum": "2026-09-30"
+  },
+  "rip-city": {
+   "status": "toegevoegd",
+   "naam": "RIP City",
+   "slug": "rip-city",
+   "datum": "2026-09-30"
+  },
+  "rotten": {
+   "status": "toegevoegd",
+   "naam": "Rotten",
+   "slug": "rotten",
+   "datum": "2026-09-30"
+  },
+  "dork-unit": {
+   "status": "toegevoegd",
+   "naam": "Dork Unit",
+   "slug": "dork-unit",
+   "datum": "2026-09-30"
+  },
+  "franks-farm": {
+   "status": "toegevoegd",
+   "naam": "Frank's Farm",
+   "slug": "franks-farm",
+   "datum": "2026-09-30"
+  },
+  "sixsixsix": {
+   "status": "toegevoegd",
+   "naam": "SixSixSix",
+   "slug": "sixsixsix",
+   "datum": "2026-09-30"
+  },
+  "keepem": {
+   "status": "toegevoegd",
+   "naam": "Keep'em",
+   "slug": "keep-em",
+   "datum": "2026-09-30"
+  },
+  "born-wild": {
+   "status": "toegevoegd",
+   "naam": "Born Wild",
+   "slug": "born-wild",
+   "datum": "2026-09-30"
+  },
+  "gladiator-legends": {
+   "status": "toegevoegd",
+   "naam": "Gladiator Legends",
+   "slug": "gladiator-legends",
+   "datum": "2026-09-30"
+  },
+  "2-wild-2-die": {
+   "status": "toegevoegd",
+   "naam": "2 Wild 2 Die",
+   "slug": "2-wild-2-die",
+   "datum": "2026-09-30"
+  },
+  "stackem": {
+   "status": "toegevoegd",
+   "naam": "Stack'Em",
+   "slug": "stack-em",
+   "datum": "2026-09-30"
+  },
+  "jammin-jars": {
+   "status": "toegevoegd",
+   "naam": "Jammin' Jars",
+   "slug": "jammin-jars",
+   "datum": "2026-09-30"
+  },
+  "jammin-jars-2": {
+   "status": "toegevoegd",
+   "naam": "Jammin' Jars 2",
+   "slug": "jammin-jars-2",
+   "datum": "2026-09-30"
+  },
+  "fat-rabbit": {
+   "status": "toegevoegd",
+   "naam": "Fat Rabbit",
+   "slug": "fat-rabbit",
+   "datum": "2026-09-30"
+  },
+  "toshi-ways-club": {
+   "status": "toegevoegd",
+   "naam": "Toshi Ways Club",
+   "slug": "toshi-ways-club",
+   "datum": "2026-09-30"
+  },
+  "running-sushi": {
+   "status": "toegevoegd",
+   "naam": "Running Sushi",
+   "slug": "running-sushi",
+   "datum": "2026-09-30"
+  },
+  "dark-spiral": {
+   "status": "toegevoegd",
+   "naam": "Dark Spiral",
+   "slug": "dark-spiral",
+   "datum": "2026-09-30"
+  },
+  "fist-of-destruction-megamultiplier": {
+   "status": "toegevoegd",
+   "naam": "Fist of Destruction Megamultiplier",
+   "slug": "fist-of-destruction-megamultiplier",
+   "datum": "2026-09-30"
+  },
+  "mummy-reel-riches": {
+   "status": "toegevoegd",
+   "naam": "Mummy Reel Riches",
+   "slug": "mummy-reel-riches",
+   "datum": "2026-09-30"
+  },
+  "extra-chilli": {
+   "status": "toegevoegd",
+   "naam": "Extra Chilli",
+   "slug": "extra-chilli",
+   "datum": "2026-09-30"
+  },
+  "great-rhino-megaways": {
+   "status": "toegevoegd",
+   "naam": "Great Rhino Megaways",
+   "slug": "great-rhino-megaways",
+   "datum": "2026-09-30"
+  },
+  "slayers-inc": {
+   "status": "toegevoegd",
+   "naam": "Slayers Inc",
+   "slug": "slayers-inc",
+   "datum": "2026-09-30"
+  },
+  "le-bandit-hold-win": {
+   "status": "toegevoegd",
+   "naam": "Le Bandit Hold & Win",
+   "slug": "le-bandit-hold-win",
+   "datum": "2026-09-30"
+  },
+  "opa-santorini": {
+   "status": "toegevoegd",
+   "naam": "Opa Santorini!",
+   "slug": "opa-santorini",
+   "datum": "2026-09-30"
+  },
+  "death-becomes-you": {
+   "status": "toegevoegd",
+   "naam": "Death Becomes You",
+   "slug": "death-becomes-you",
+   "datum": "2026-09-30"
+  },
+  "le-voetbal": {
+   "status": "toegevoegd",
+   "naam": "Le Voetbal",
+   "slug": "le-voetbal",
+   "datum": "2026-09-30"
+  },
+  "super-pink-joker-hold-and-win": {
+   "status": "toegevoegd",
+   "naam": "Super Pink Joker: Hold and Win",
+   "slug": "super-pink-joker-hold-and-win",
+   "datum": "2026-09-30"
+  },
+  "royal-potato-dream-drop": {
+   "status": "toegevoegd",
+   "naam": "Royal Potato Dream Drop",
+   "slug": "royal-potato-dream-drop",
+   "datum": "2026-09-30"
+  },
+  "big-bass-amazon-xtreme": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Amazon Xtreme",
+   "slug": "big-bass-amazon-xtreme",
+   "datum": "2026-09-30"
+  },
+  "big-bass-blast": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Blast",
+   "slug": "big-bass-blast",
+   "datum": "2026-09-30"
+  },
+  "big-bass-bonanza-3-reeler": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Bonanza 3 Reeler",
+   "slug": "big-bass-bonanza-3-reeler",
+   "datum": "2026-09-30"
+  },
+  "big-bass-bonanza-keeping-it-reel": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Bonanza Keeping it Reel",
+   "slug": "big-bass-bonanza-keeping-it-reel",
+   "datum": "2026-09-30"
+  },
+  "big-bass-bonanza-megaways": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Bonanza Megaways",
+   "slug": "big-bass-bonanza-megaways",
+   "datum": "2026-09-30"
+  },
+  "big-bass-bonanza-reel-action": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Bonanza Reel Action",
+   "slug": "big-bass-bonanza-reel-action",
+   "datum": "2026-09-30"
+  },
+  "big-bass-christmas-frozen-lake": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Christmas - Frozen Lake",
+   "slug": "big-bass-christmas-frozen-lake",
+   "datum": "2026-09-30"
+  },
+  "big-bass-floats-my-boat": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Floats My Boat",
+   "slug": "big-bass-floats-my-boat",
+   "datum": "2026-09-30"
+  },
+  "big-bass-football-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Football Bonanza",
+   "slug": "big-bass-football-bonanza",
+   "datum": "2026-09-30"
+  },
+  "big-bass-halloween": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Halloween",
+   "slug": "big-bass-halloween",
+   "datum": "2026-09-30"
+  },
+  "big-bass-halloween-2": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Halloween 2",
+   "slug": "big-bass-halloween-2",
+   "datum": "2026-09-30"
+  },
+  "big-bass-halloween-3": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Halloween 3",
+   "slug": "big-bass-halloween-3",
+   "datum": "2026-09-30"
+  },
+  "big-bass-hold-spinner": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Hold & Spinner",
+   "slug": "big-bass-hold-spinner",
+   "datum": "2026-09-30"
+  },
+  "big-bass-hold-spinner-megaways": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Hold & Spinner Megaways",
+   "slug": "big-bass-hold-spinner-megaways",
+   "datum": "2026-09-30"
+  },
+  "big-bass-raceday-repeat": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Raceday Repeat",
+   "slug": "big-bass-raceday-repeat",
+   "datum": "2026-09-30"
+  },
+  "big-bass-reel-repeat": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Reel Repeat",
+   "slug": "big-bass-reel-repeat",
+   "datum": "2026-09-30"
+  },
+  "big-bass-return-to-the-races": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Return to the Races",
+   "slug": "big-bass-return-to-the-races",
+   "datum": "2026-09-30"
+  },
+  "big-bass-secrets-of-the-golden-lake": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Secrets of the Golden Lake",
+   "slug": "big-bass-secrets-of-the-golden-lake",
+   "datum": "2026-09-30"
+  },
+  "big-bass-splash-1000": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Splash 1000",
+   "slug": "big-bass-splash-1000",
+   "datum": "2026-09-30"
+  },
+  "big-bass-trophy-catch": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Trophy Catch",
+   "slug": "big-bass-trophy-catch",
+   "datum": "2026-09-30"
+  },
+  "big-bass-vegas-1000": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Vegas 1000",
+   "slug": "big-bass-vegas-1000",
+   "datum": "2026-09-30"
+  },
+  "big-bass-vegas-double-down-deluxe": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Vegas Double Down Deluxe",
+   "slug": "big-bass-vegas-double-down-deluxe",
+   "datum": "2026-09-30"
+  },
+  "big-bass-xmas-xtreme": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Xmas Xtreme",
+   "slug": "big-bass-xmas-xtreme",
+   "datum": "2026-09-30"
+  },
+  "bigger-bass-blizzard-christmas-catch": {
+   "status": "toegevoegd",
+   "naam": "Bigger Bass Blizzard Christmas Catch",
+   "slug": "bigger-bass-blizzard-christmas-catch",
+   "datum": "2026-09-30"
+  },
+  "christmas-big-bass-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Christmas Big Bass Bonanza",
+   "slug": "christmas-big-bass-bonanza",
+   "datum": "2026-09-30"
+  },
+  "gates-of-olympus-xmas-1000": {
+   "status": "toegevoegd",
+   "naam": "Gates of Olympus Xmas 1000",
+   "slug": "gates-of-olympus-xmas-1000",
+   "datum": "2026-09-30"
+  },
+  "sweet-bonanza-xmas": {
+   "status": "toegevoegd",
+   "naam": "Sweet Bonanza Xmas",
+   "slug": "sweet-bonanza-xmas",
+   "datum": "2026-09-30"
+  },
+  "sugar-rush-xmas": {
+   "status": "toegevoegd",
+   "naam": "Sugar Rush Xmas",
+   "slug": "sugar-rush-xmas",
+   "datum": "2026-09-30"
+  },
+  "starlight-christmas": {
+   "status": "toegevoegd",
+   "naam": "Starlight Christmas",
+   "slug": "starlight-christmas",
+   "datum": "2026-09-30"
+  },
+  "wisdom-of-athena-1000-xmas": {
+   "status": "toegevoegd",
+   "naam": "Wisdom of Athena 1000 Xmas",
+   "slug": "wisdom-of-athena-1000-xmas",
+   "datum": "2026-09-30"
+  },
+  "le-santa": {
+   "status": "toegevoegd",
+   "naam": "Le Santa",
+   "slug": "le-santa",
+   "datum": "2026-09-30"
+  },
+  "xmas-drop": {
+   "status": "toegevoegd",
+   "naam": "Xmas Drop",
+   "slug": "xmas-drop",
+   "datum": "2026-09-30"
+  },
+  "fat-santa": {
+   "status": "toegevoegd",
+   "naam": "Fat Santa",
+   "slug": "fat-santa",
+   "datum": "2026-09-30"
+  },
+  "10-santas-reindeers": {
+   "status": "toegevoegd",
+   "naam": "10 Santa's Reindeers",
+   "slug": "10-santas-reindeers",
+   "datum": "2026-09-30"
+  },
+  "moon-princess-christmas-kingdom": {
+   "status": "toegevoegd",
+   "naam": "Moon Princess Christmas Kingdom",
+   "slug": "moon-princess-christmas-kingdom",
+   "datum": "2026-09-30"
+  },
+  "christmas-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Christmas Bonanza",
+   "slug": "christmas-bonanza",
+   "datum": "2026-09-30"
+  },
+  "777-super-big-buildup-deluxe": {
+   "status": "toegevoegd",
+   "naam": "777 Super BIG BuildUp Deluxe",
+   "slug": "777-super-big-buildup-deluxe",
+   "datum": "2026-10-01"
+  },
+  "lucky-clucks": {
+   "status": "toegevoegd",
+   "naam": "Lucky Clucks",
+   "slug": "lucky-clucks",
+   "datum": "2026-10-01"
+  },
+  "fire-gnomes": {
+   "status": "toegevoegd",
+   "naam": "Fire Gnomes",
+   "slug": "fire-gnomes",
+   "datum": "2026-10-01"
+  },
+  "tower-of-atlantis": {
+   "status": "toegevoegd",
+   "naam": "Tower of Atlantis",
+   "slug": "tower-of-atlantis",
+   "datum": "2026-10-01"
+  },
+  "lucky-clucks-3-barnyard-blastoff": {
+   "status": "toegevoegd",
+   "naam": "Lucky Clucks 3: Barnyard Blastoff",
+   "slug": "lucky-clucks-3-barnyard-blastoff",
+   "datum": "2026-10-01"
+  },
+  "all-about-the-bass-2-froggy-style": {
+   "status": "toegevoegd",
+   "naam": "All About the Bass 2: Froggy Style",
+   "slug": "all-about-the-bass-2-froggy-style",
+   "datum": "2026-10-01"
+  },
+  "fang-fortune": {
+   "status": "toegevoegd",
+   "naam": "Fang & Fortune",
+   "slug": "fang-fortune",
+   "datum": "2026-10-01"
+  },
+  "cascade-cove": {
+   "status": "toegevoegd",
+   "naam": "Cascade Cove",
+   "slug": "cascade-cove",
+   "datum": "2026-10-01"
+  },
+  "777-smash": {
+   "status": "toegevoegd",
+   "naam": "777 Smash",
+   "slug": "777-smash",
+   "datum": "2026-10-01"
+  },
+  "bjorn": {
+   "status": "toegevoegd",
+   "naam": "Bjorn",
+   "slug": "bjorn",
+   "datum": "2026-10-02"
+  },
+  "action-boost-max-loot": {
+   "status": "toegevoegd",
+   "naam": "Action Boost Max Loot",
+   "slug": "action-boost-max-loot",
+   "datum": "2026-10-02"
+  },
+  "big-bass-splash-halloween-1000": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Splash Halloween 1000",
+   "slug": "big-bass-splash-halloween-1000",
+   "datum": "2026-10-02"
+  },
+  "gold-wired": {
+   "status": "toegevoegd",
+   "naam": "Gold Wired",
+   "slug": "gold-wired",
+   "datum": "2026-10-02"
+  },
+  "power-puff": {
+   "status": "toegevoegd",
+   "naam": "Power Puff",
+   "slug": "power-puff",
+   "datum": "2026-10-02"
+  },
+  "jozi-gold": {
+   "status": "toegevoegd",
+   "naam": "Jozi Gold",
+   "slug": "jozi-gold",
+   "datum": "2026-10-02"
+  },
+  "mafia-clash": {
+   "status": "toegevoegd",
+   "naam": "Mafia Clash",
+   "slug": "mafia-clash",
+   "datum": "2026-10-02"
+  },
+  "piggy-cluster-hunt": {
+   "status": "toegevoegd",
+   "naam": "Piggy Cluster Hunt",
+   "slug": "piggy-cluster-hunt",
+   "datum": "2026-10-02"
+  },
+  "wild-dojo-strike": {
+   "status": "toegevoegd",
+   "naam": "Wild Dojo Strike",
+   "slug": "wild-dojo-strike",
+   "datum": "2026-10-02"
+  },
+  "junkyard-kings": {
+   "status": "toegevoegd",
+   "naam": "Junkyard Kings",
+   "slug": "junkyard-kings",
+   "datum": "2026-10-02"
+  },
+  "holy-heist": {
+   "status": "toegevoegd",
+   "naam": "Holy Heist",
+   "slug": "holy-heist",
+   "datum": "2026-10-02"
+  },
+  "pickle-bandits": {
+   "status": "toegevoegd",
+   "naam": "Pickle Bandits",
+   "slug": "pickle-bandits",
+   "datum": "2026-10-02"
+  },
+  "clover-club": {
+   "status": "toegevoegd",
+   "naam": "Clover Club",
+   "slug": "clover-club",
+   "datum": "2026-10-02"
+  },
+  "ancient-paws": {
+   "status": "toegevoegd",
+   "naam": "Ancient Paws",
+   "slug": "ancient-paws",
+   "datum": "2026-10-02"
+  },
+  "age-of-seth": {
+   "status": "toegevoegd",
+   "naam": "Age of Seth",
+   "slug": "age-of-seth",
+   "datum": "2026-10-02"
+  },
+  "fury-and-fortune": {
+   "status": "toegevoegd",
+   "naam": "Fury and Fortune",
+   "slug": "fury-and-fortune",
+   "datum": "2026-10-02"
+  },
+  "jawsome-pirates": {
+   "status": "toegevoegd",
+   "naam": "Jawsome Pirates",
+   "slug": "jawsome-pirates",
+   "datum": "2026-10-02"
+  },
+  "empress-of-the-shadows": {
+   "status": "toegevoegd",
+   "naam": "Empress of the Shadows",
+   "slug": "empress-of-the-shadows",
+   "datum": "2026-10-02"
+  },
+  "amazing-miceketeers": {
+   "status": "toegevoegd",
+   "naam": "Amazing Miceketeers",
+   "slug": "amazing-miceketeers",
+   "datum": "2026-10-02"
+  },
+  "valhalla-wild-winter": {
+   "status": "toegevoegd",
+   "naam": "Valhalla: Wild Winter",
+   "slug": "valhalla-wild-winter",
+   "datum": "2026-10-02"
+  },
+  "culinary-clash": {
+   "status": "toegevoegd",
+   "naam": "Culinary Clash",
+   "slug": "culinary-clash",
+   "datum": "2026-10-02"
+  },
+  "coop-clash": {
+   "status": "toegevoegd",
+   "naam": "Coop Clash",
+   "slug": "coop-clash",
+   "datum": "2026-10-02"
+  },
+  "astro-rumble": {
+   "status": "toegevoegd",
+   "naam": "Astro Rumble",
+   "slug": "astro-rumble",
+   "datum": "2026-10-02"
+  },
+  "charm-of-the-dragon": {
+   "status": "toegevoegd",
+   "naam": "Charm of the Dragon",
+   "slug": "charm-of-the-dragon",
+   "datum": "2026-10-02"
+  },
+  "gem-ghosts": {
+   "status": "toegevoegd",
+   "naam": "Gem Ghosts",
+   "slug": "gem-ghosts",
+   "datum": "2026-10-02"
+  },
+  "paper-biker": {
+   "status": "toegevoegd",
+   "naam": "Paper Biker",
+   "slug": "paper-biker",
+   "datum": "2026-10-02"
+  },
+  "belle-the-blade-hunter": {
+   "status": "toegevoegd",
+   "naam": "Belle the Blade Hunter",
+   "slug": "belle-the-blade-hunter",
+   "datum": "2026-10-02"
+  },
+  "godly-gains": {
+   "status": "toegevoegd",
+   "naam": "Godly Gains",
+   "slug": "godly-gains",
+   "datum": "2026-10-02"
+  },
+  "bullride-loot": {
+   "status": "toegevoegd",
+   "naam": "Bullride Loot",
+   "slug": "bullride-loot",
+   "datum": "2026-10-02"
+  },
+  "grunt-gold": {
+   "status": "toegevoegd",
+   "naam": "Grunt Gold",
+   "slug": "grunt-gold",
+   "datum": "2026-10-02"
+  },
+  "captain-coil": {
+   "status": "toegevoegd",
+   "naam": "Captain Coil",
+   "slug": "captain-coil",
+   "datum": "2026-10-02"
+  },
+  "crowned-corners": {
+   "status": "toegevoegd",
+   "naam": "Crowned Corners",
+   "slug": "crowned-corners",
+   "datum": "2026-10-02"
+  },
+  "lemur-levels": {
+   "status": "toegevoegd",
+   "naam": "Lemur Levels",
+   "slug": "lemur-levels",
+   "datum": "2026-10-02"
+  },
+  "junkyard-kings-2": {
+   "status": "toegevoegd",
+   "naam": "Junkyard Kings 2",
+   "slug": "junkyard-kings-2",
+   "datum": "2026-10-02"
+  },
+  "buzz-patrol": {
+   "status": "toegevoegd",
+   "naam": "Buzz Patrol",
+   "slug": "buzz-patrol",
+   "datum": "2026-10-02"
+  },
+  "flight-mode": {
+   "status": "toegevoegd",
+   "naam": "Flight Mode",
+   "slug": "flight-mode",
+   "datum": "2026-10-02"
+  },
+  "wots-cluck-in-down-on-the-farm": {
+   "status": "toegevoegd",
+   "naam": "Wot's Cluck'in Down on the Farm",
+   "slug": "wots-cluckin-down-on-the-farm",
+   "datum": "2026-10-03"
+  },
+  "phoenix-reign-of-horror": {
+   "status": "toegevoegd",
+   "naam": "Phoenix Reign of Horror",
+   "slug": "phoenix-reign-of-horror",
+   "datum": "2026-10-03"
+  },
+  "huffn-puff-haunted-mansion": {
+   "status": "toegevoegd",
+   "naam": "Huff N' Puff Haunted Mansion",
+   "slug": "huff-n-puff-haunted-mansion",
+   "datum": "2026-10-03"
+  },
+  "dont-die": {
+   "status": "afgewezen",
+   "naam": "Don't Die",
+   "reden": "Wicked Games is niet aantoonbaar actief in Nederland: van vijf bestaande titels (Overdose, Transformers, Book of Arabia, Fawkes, Hamsterdam) stond er geen enkele bij de zes gecontroleerde KSA-casino's (Unibet, LeoVegas, BetMGM, TOTO, JACKS.NL, 711; alle 404). De studio is alleen MGA-gelicenseerd (MGA/B2B/541/2018), noemt op de eigen site geen Nederlandse certificering en debuteerde eind 2025 met een exclusieve deal bij een onvergund crypto-casino. Geen bewijs dat Don't Die naar Nederland komt.",
+   "datum": "2026-10-06"
+  },
+  "inks-and-pints": {
+   "status": "toegevoegd",
+   "naam": "Inks & Pints",
+   "slug": "inks-and-pints",
+   "datum": "2026-10-06"
+  },
+  "arctic-duel": {
+   "status": "toegevoegd",
+   "naam": "Arctic Duel",
+   "slug": "arctic-duel",
+   "datum": "2026-10-06"
+  },
+  "cash-abduction-5000-x-gold-blitz-fusion": {
+   "status": "toegevoegd",
+   "naam": "Cash Abduction 5000X Gold Blitz Fusion",
+   "slug": "cash-abduction-5000x-gold-blitz-fusion",
+   "datum": "2026-10-06"
+  },
+  "ted-stuffed-and-loaded": {
+   "status": "toegevoegd",
+   "naam": "Ted Stuffed & Loaded",
+   "slug": "ted-stuffed-and-loaded",
+   "datum": "2026-10-06"
+  },
+  "demon-beats": {
+   "status": "toegevoegd",
+   "naam": "Demon Beats",
+   "slug": "demon-beats",
+   "datum": "2026-10-06"
+  },
+  "the-jade-path-hold-and-win": {
+   "status": "toegevoegd",
+   "naam": "The Jade Path Hold & Win",
+   "slug": "the-jade-path-hold-and-win",
+   "datum": "2026-10-06"
+  },
+  "beanstalk-grows-wild-2": {
+   "status": "toegevoegd",
+   "naam": "Beanstalk Grows Wild 2",
+   "slug": "beanstalk-grows-wild-2",
+   "datum": "2026-10-06"
+  },
+  "love-nest": {
+   "status": "afgewezen",
+   "naam": "Love Nest",
+   "reden": "Shady Lady is niet aantoonbaar actief in Nederland: van vijf bestaande titels (Devil's Finger, Brainwashed, Office Party, Orphan Organ, Swoll) stond er geen enkele bij de zes gecontroleerde KSA-casino's (Unibet, LeoVegas, BetMGM, TOTO, JACKS.NL, 711; alle 404, controles met Razor Shark 200 en nep-slug 404 klopten). De studio (2024) distribueert via aggregators als Hub88, Timeless Tech, QTech Games en St8; er is geen eigen licentie of Nederlandse certificering gevonden en SlotsLaunch noemt geen markten. Daarnaast is de catalogus bewust provocerend en Love Nest heeft een expliciet gruwelijk horrorthema met loot boxes. Geen bewijs dat Love Nest naar Nederland komt.",
+   "datum": "2026-10-07"
+  },
+  "cloudforge": {
+   "status": "toegevoegd",
+   "naam": "Cloudforge",
+   "slug": "cloudforge",
+   "datum": "2026-10-07"
+  },
+  "tower-run-treasure-steps": {
+   "status": "toegevoegd",
+   "naam": "Tower Run Treasure Steps",
+   "slug": "tower-run-treasure-steps",
+   "datum": "2026-10-09"
+  },
+  "wonders-of-aztec": {
+   "status": "toegevoegd",
+   "naam": "Wonders of Aztec",
+   "slug": "wonders-of-aztec",
+   "datum": "2026-10-09"
+  },
+  "ribs-golden-crypt": {
+   "status": "toegevoegd",
+   "naam": "Ribs' Golden Crypt",
+   "slug": "ribs-golden-crypt",
+   "datum": "2026-10-09"
+  },
+  "bigger-bonanza-platinum-rush-express": {
+   "status": "toegevoegd",
+   "naam": "Bigger Bonanza Platinum Rush Express",
+   "slug": "bigger-bonanza-platinum-rush-express",
+   "datum": "2026-10-09"
+  },
+  "coffee-dealer": {
+   "status": "toegevoegd",
+   "naam": "Coffee Dealer",
+   "slug": "coffee-dealer",
+   "datum": "2026-10-09"
+  },
+  "sweet-bonanza-pop": {
+   "status": "toegevoegd",
+   "naam": "Sweet Bonanza POP",
+   "slug": "sweet-bonanza-pop",
+   "datum": "2026-10-09"
+  },
+  "six-feet-under": {
+   "status": "toegevoegd",
+   "naam": "Six Feet Under",
+   "slug": "six-feet-under",
+   "datum": "2026-10-13"
+  },
+  "greedy-pumpking": {
+   "status": "toegevoegd",
+   "naam": "Greedy Pumpking",
+   "slug": "greedy-pumpking",
+   "datum": "2026-10-13"
+  },
+  "granny-vs-zombies-2": {
+   "status": "toegevoegd",
+   "naam": "Granny vs Zombies 2",
+   "slug": "granny-vs-zombies-2",
+   "datum": "2026-10-13"
+  },
+  "the-dynamo-express": {
+   "status": "toegevoegd",
+   "naam": "Dynamo Express",
+   "slug": "dynamo-express",
+   "datum": "2026-10-14"
+  },
+  "fire-and-roses-joker-diamonds": {
+   "status": "toegevoegd",
+   "naam": "Fire and Roses Joker Diamonds",
+   "slug": "fire-and-roses-joker-diamonds",
+   "datum": "2026-10-14"
+  },
+  "propaganda-2": {
+   "status": "toegevoegd",
+   "naam": "Propaganda 2",
+   "slug": "propaganda-2",
+   "datum": "2026-10-14"
+  },
+  "koi-falls-flowing-fortune": {
+   "status": "afgewezen",
+   "naam": "Koi Falls: Flowing Fortune",
+   "reden": "Fantasma Games publiceert op de officiële gamepagina een marktenlijst voor Koi Falls: Flowing Fortune (Bulgarije, Canada/Alberta, Denemarken, Estland, Griekenland, Letland, Malta, Ontario, Peru, Portugal, Roemenië, Zweden, Verenigd Koninkrijk) zonder Nederland. Hetzelfde patroon geldt voor alle recente Fantasma-releases (Zoo Busters, Midas Hype House, Miner Moles, 4 Spirits Power Partners).",
+   "datum": "2026-10-15"
+  },
+  "steve-larry-and-gogo": {
+   "status": "toegevoegd",
+   "naam": "Steve, Larry and Gogo",
+   "slug": "steve-larry-and-gogo",
+   "datum": "2026-10-15"
+  },
+  "genie-jackpots-three-wishes-combo-frenzy": {
+   "status": "toegevoegd",
+   "naam": "Genie Jackpots: Three Wishes Combo Frenzy",
+   "slug": "genie-jackpots-three-wishes-combo-frenzy",
+   "datum": "2026-10-15"
+  },
+  "epic-six-six-six": {
+   "status": "toegevoegd",
+   "naam": "Epic SixSixSix",
+   "slug": "epic-sixsixsix",
+   "datum": "2026-10-15"
+  },
+  "rat-royal": {
+   "status": "toegevoegd",
+   "naam": "Rat Royale",
+   "slug": "rat-royale",
+   "datum": "2026-10-15"
+  },
+  "jet-bark": {
+   "status": "toegevoegd",
+   "naam": "Jet Bark",
+   "slug": "jet-bark",
+   "datum": "2026-10-15"
+  },
+  "lucky-clucks-4-a-murder-most-fowl": {
+   "status": "toegevoegd",
+   "naam": "Lucky Clucks 4: A Murder Most Fowl",
+   "slug": "lucky-clucks-4-a-murder-most-fowl",
+   "datum": "2026-10-16"
+  },
+  "12-masks-of-fire-drum-frenzy-king-millions": {
+   "status": "toegevoegd",
+   "naam": "12 Masks of Fire Drum Frenzy King Millions",
+   "slug": "12-masks-of-fire-drum-frenzy-king-millions",
+   "datum": "2026-10-16"
+  },
+  "max-the-mathmagician": {
+   "status": "toegevoegd",
+   "naam": "Max The Mathmagician",
+   "slug": "max-the-mathmagician",
+   "datum": "2026-10-16"
+  },
+  "beasts-of-fire-inferno": {
+   "status": "toegevoegd",
+   "naam": "Beasts of Fire Inferno",
+   "slug": "beasts-of-fire-inferno",
+   "datum": "2026-10-16"
+  },
+  "chests-of-cai-shen-infinity": {
+   "status": "toegevoegd",
+   "naam": "Chests of Cai Shen - Infinity",
+   "slug": "chests-of-cai-shen-infinity",
+   "datum": "2026-10-16"
+  },
+  "great-western-5": {
+   "status": "afgewezen",
+   "naam": "Great Western 5",
+   "reden": "Great Western is de naam waaronder Relax Gaming de Money Train-reeks herverpakt voor Amerikaanse social/sweepstakes-casino's (zoals McLuck, MegaBonanza en Fortune Coins, 'om compliance-redenen'). Great Western 5 is vrijwel zeker die marktspecifieke versie van Money Train 5. De titel staat niet in de eigen gamecatalogus van Relax Gaming (relax-gaming.com/products/own-games: wel Money Train 5, geen Great Western) en Relax publiceert er geen spelinfo over. Bij Unibet.nl geeft great-western-4/-5 en great-western-express-2 een 404, terwijl money-train-4 en money-train-5 er wel staan (TOTO: money-train-5 ook live). Nederland krijgt dus de Money Train 5-versie, die al in ons CMS staat; een aparte Great Western 5-pagina zou een dubbele, niet in NL speelbare variant zijn.",
+   "datum": "2026-10-17"
+  },
+  "fivefold-the-gold": {
+   "status": "toegevoegd",
+   "naam": "Fivefold the Gold",
+   "slug": "fivefold-the-gold",
+   "datum": "2026-10-17"
+  },
+  "3-cash-chameleons": {
+   "status": "toegevoegd",
+   "naam": "3 Cash Chameleons",
+   "slug": "3-cash-chameleons",
+   "datum": "2026-10-19"
+  },
+  "sweet-craze": {
+   "status": "toegevoegd",
+   "naam": "Sweet Craze",
+   "slug": "sweet-craze",
+   "datum": "2026-10-19"
+  },
+  "king-panther": {
+   "status": "afgewezen",
+   "naam": "King Panther",
+   "reden": "King Panther is van Bao Pop Games, niet van High Limit Studio (die naam staat op de AboutSlots-pagina alleen bij een gerelateerde slot in de zijbalk). Bao Pop Games is een nieuwe studio uit 2026 die via Games Global wordt verspreid en tot nu toe één titel heeft (King Tiger Win Booster, 24 aug 2026; King Panther is daar een reskin van). Die eerste titel duikt vooral op in Latijns-Amerika, Azië en bij onvergunde/crypto-sites; er is geen enkele bevestiging bij een vergunde NL-casino (Unibet, LeoVegas, BetMGM, TOTO, 711, JACKS.NL). De provider is dus niet aantoonbaar actief in NL. Opnieuw beoordelen zodra een Bao Pop-titel bij een KSA-casino staat.",
+   "datum": "2026-10-20"
+  },
+  "vegas-upspinner": {
+   "status": "afgewezen",
+   "naam": "Vegas UpSpinner",
+   "reden": "De provider DreamSpin is wel actief in Nederland (Backstreet Wilds en Pirate Pigs via Light & Wonder en Alchemaniac via Yggdrasil staan bij LeoVegas.nl, Pirate Pigs ook bij TOTO; op elke gamepagina van DreamSpin staat Nederland bij de jurisdicties). Vegas UpSpinner zelf wordt door DreamSpin echter nergens genoemd: niet op de roadmap 2026, niet bij Our Games en niet in de game-sitemap (ook niet in archiefversies van februari en juni 2026). In het interview van 20 augustus 2026 noemt de medeoprichter voor de rest van 2026 alleen Rage of Thor (november) en een vijfde release in december, dat is Royal Nudge. AboutSlots heeft alleen een placeholder zonder RTP, raster, inzet of functiebeschrijving ('Vegas Strip, Cash Collection en Instant Wins'). Mogelijk is Vegas UpSpinner een oude werktitel van Royal Nudge (ook Vegas-thema met munten, instant prizes en gameplay-levels; exclusief 24 november, algemeen 8 december 2026) of een niet-aangekondigde titel voor een specifieke operator. Zonder bevestiging van de provider en zonder feiten is er geen review te schrijven; opnieuw beoordelen zodra DreamSpin de game publiceert.",
+   "datum": "2026-10-20"
+  },
+  "jelly-wheel": {
+   "status": "toegevoegd",
+   "naam": "Jelly Wheel",
+   "slug": "jelly-wheel",
+   "datum": "2026-10-20"
+  },
+  "robin-banks-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Robin Banks Bonanza",
+   "slug": "robin-banks-bonanza",
+   "datum": "2026-10-20"
+  },
+  "vegas-high-limits": {
+   "status": "afgewezen",
+   "naam": "Vegas High Limits",
+   "reden": "Uitgesteld, geen NL-afwijzing: er is nog geen enkele spelinfo (geen gamepagina of persbericht van Push Gaming, geen RTP/volatiliteit/max. winst/raster/functies bij AboutSlots, SlotsLaunch of andere bronnen; releasedatum tegenstrijdig 19-08 vs 28-10-2026). Zonder feiten geen review; opnieuw bekijken na release.",
+   "datum": "2026-10-21"
+  },
+  "hangovers-and-holidays": {
+   "status": "toegevoegd",
+   "naam": "Hangovers & Holidays",
+   "slug": "hangovers-and-holidays",
+   "datum": "2026-10-21"
+  },
+  "eruption-blaze-cashingo-rumble": {
+   "status": "toegevoegd",
+   "naam": "Eruption Blaze Cashingo Rumble",
+   "slug": "eruption-blaze-cashingo-rumble",
+   "datum": "2026-10-21"
+  },
+  "nunchucks": {
+   "status": "toegevoegd",
+   "naam": "Nunchucks",
+   "slug": "nunchucks",
+   "datum": "2026-10-21"
+  },
+  "3-adventures-of-alice-hold-and-win": {
+   "status": "toegevoegd",
+   "naam": "3 Adventures of Alice Hold & Win",
+   "slug": "3-adventures-of-alice-hold-and-win",
+   "datum": "2026-10-22"
+  },
+  "sweet-loot": {
+   "status": "toegevoegd",
+   "naam": "Sweet Loot",
+   "slug": "sweet-loot",
+   "datum": "2026-10-22"
+  },
+  "nuclear-tumble": {
+   "status": "toegevoegd",
+   "naam": "Nuclear Tumble",
+   "slug": "nuclear-tumble",
+   "datum": "2026-10-22"
+  },
+  "deadline-max-chaos": {
+   "status": "toegevoegd",
+   "naam": "Deadline: Max Chaos",
+   "slug": "deadline-max-chaos",
+   "datum": "2026-10-22"
+  },
+  "3-tree-tricksters-2": {
+   "status": "toegevoegd",
+   "naam": "3 Tree Tricksters 2",
+   "slug": "3-tree-tricksters-2",
+   "datum": "2026-10-22"
+  },
+  "penguin-heist": {
+   "status": "toegevoegd",
+   "naam": "Penguin Heist",
+   "slug": "penguin-heist",
+   "datum": "2026-10-22"
+  },
+  "marching-legions": {
+   "status": "toegevoegd",
+   "naam": "Marching Legions",
+   "slug": "marching-legions",
+   "datum": "2026-10-23"
+  },
+  "money-cart": {
+   "status": "toegevoegd",
+   "naam": "Money Cart",
+   "slug": "money-cart",
+   "datum": "2026-10-23"
+  },
+  "money-cart-2": {
+   "status": "toegevoegd",
+   "naam": "Money Cart 2",
+   "slug": "money-cart-2",
+   "datum": "2026-10-23"
+  },
+  "codex-of-fortune": {
+   "status": "toegevoegd",
+   "naam": "Codex of Fortune",
+   "slug": "codex-of-fortune",
+   "datum": "2026-10-23"
+  },
+  "panda-ventura": {
+   "status": "toegevoegd",
+   "naam": "Panda Ventura",
+   "slug": "panda-ventura",
+   "datum": "2026-10-23"
+  },
+  "blood-suckers-megaways": {
+   "status": "toegevoegd",
+   "naam": "Blood Suckers Megaways",
+   "slug": "blood-suckers-megaways",
+   "datum": "2026-10-23"
+  },
+  "secrets-of-atlantis": {
+   "status": "toegevoegd",
+   "naam": "Secrets of Atlantis",
+   "slug": "secrets-of-atlantis",
+   "datum": "2026-10-23"
+  },
+  "jack-hammer-2": {
+   "status": "toegevoegd",
+   "naam": "Jack Hammer 2",
+   "slug": "jack-hammer-2",
+   "datum": "2026-10-23"
+  },
+  "mystery-joker-6000": {
+   "status": "toegevoegd",
+   "naam": "Mystery Joker 6000",
+   "slug": "mystery-joker-6000",
+   "datum": "2026-10-23"
+  },
+  "jackpot-6000": {
+   "status": "toegevoegd",
+   "naam": "Jackpot 6000",
+   "slug": "jackpot-6000",
+   "datum": "2026-10-23"
+  },
+  "war-whores": {
+   "status": "afgewezen",
+   "naam": "War Whores",
+   "reden": "Wicked Games is niet aantoonbaar actief in Nederland. Geen enkele bestaande titel (Hamsterdam, Fawkes, Transformers, Overdose, Don't Die) staat bij LeoVegas of BetMGM NL (alle 404, gecontroleerd 23-10), en ook niet in de bet365.nl-spellenlijst. De studio heeft een MGA B2B-licentie; distributeurs St8 en Relax Gaming noemen markten als Duitsland, Brazilië en Mexico, maar geen Nederlandse KSA-certificering. SlotsLaunch vermeldt geen markten. Eerder (6-10) is Don't Die om dezelfde reden afgewezen. Geen bewijs dat War Whores naar Nederland komt.",
+   "datum": "2026-10-23"
+  },
+  "ouija": {
+   "status": "toegevoegd",
+   "naam": "Ouija",
+   "slug": "ouija",
+   "datum": "2026-10-23"
+  },
+  "killer-night": {
+   "status": "toegevoegd",
+   "naam": "Killer Night",
+   "slug": "killer-night",
+   "datum": "2026-10-23"
+  },
+  "amazing-cash-dragonfire": {
+   "status": "toegevoegd",
+   "naam": "Amazing Cash Dragonfire",
+   "slug": "amazing-cash-dragonfire",
+   "datum": "2026-10-25"
+  },
+  "wonder-train": {
+   "status": "toegevoegd",
+   "naam": "Wonder Train",
+   "slug": "wonder-train",
+   "datum": "2026-10-26"
+  },
+  "arthur-kingdom-of-spins-link-and-win": {
+   "status": "toegevoegd",
+   "naam": "Arthur Kingdom of Spins Link&Win",
+   "slug": "arthur-kingdom-of-spins-link-and-win",
+   "datum": "2026-10-26"
+  },
+  "coin-blossom": {
+   "status": "toegevoegd",
+   "naam": "Coin Blossom",
+   "slug": "coin-blossom",
+   "datum": "2026-10-26"
+  },
+  "space-fart-jump": {
+   "status": "toegevoegd",
+   "naam": "Space Fart Jump",
+   "slug": "space-fart-jump",
+   "datum": "2026-10-26"
+  },
+  "flaming-streaks": {
+   "status": "toegevoegd",
+   "naam": "Flaming Streaks",
+   "slug": "flaming-streaks",
+   "datum": "2026-10-26"
+  },
+  "monster-money": {
+   "status": "toegevoegd",
+   "naam": "Monster Money",
+   "slug": "monster-money",
+   "datum": "2026-10-27"
+  },
+  "4-fantastic-vikings-hold-the-gold": {
+   "status": "toegevoegd",
+   "naam": "4 Fantastic Vikings Hold the Gold",
+   "slug": "4-fantastic-vikings-hold-the-gold",
+   "datum": "2026-10-27"
+  },
+  "inferno-fortunes-power-combo-extra": {
+   "status": "toegevoegd",
+   "naam": "Inferno Fortunes Power Combo Extra",
+   "slug": "inferno-fortunes-power-combo-extra",
+   "datum": "2026-10-27"
+  },
+  "gears-of-eternia-megaways": {
+   "status": "toegevoegd",
+   "naam": "Gears of Eternia Megaways",
+   "slug": "gears-of-eternia-megaways",
+   "datum": "2026-10-27"
+  },
+  "super-golden-spins": {
+   "status": "toegevoegd",
+   "naam": "Super Golden Spins",
+   "slug": "super-golden-spins",
+   "datum": "2026-10-28"
+  },
+  "supernova-shooting-stars": {
+   "status": "toegevoegd",
+   "naam": "Supernova Shooting Stars",
+   "slug": "supernova-shooting-stars",
+   "datum": "2026-10-28"
+  },
+  "triple-tumblin-totems": {
+   "status": "toegevoegd",
+   "naam": "Triple Tumblin' Totems",
+   "slug": "triple-tumblin-totems",
+   "datum": "2026-10-28"
+  },
+  "los-luchadores": {
+   "status": "afgewezen",
+   "naam": "Los Luchadores",
+   "reden": "Big Daddy Gaming (opgericht 2025) is niet aantoonbaar actief in Nederland: de studio heeft alleen leveranciersvergunningen in Zweden (Spelinspektionen) en Malta (MGA), geen enkele bestaande titel (Hell Yeah, Bonbon Boom!, Going Ape, Legacy of Desperados, Redneck Dynamite, Pizzarea 51, God Bod, Squeaky Clean) staat bij Unibet.nl of Winz.nl, en de officiële site noemt geen markten. Los Luchadores zelf staat nog niet op de providersite en op geen NL-casino.",
+   "datum": "2026-10-29"
+  },
+  "mega-jail": {
+   "status": "toegevoegd",
+   "naam": "Mega Jail",
+   "slug": "mega-jail",
+   "datum": "2026-10-29"
+  },
+  "pawstar-beats": {
+   "status": "toegevoegd",
+   "naam": "Pawstar Beats",
+   "slug": "pawstar-beats",
+   "datum": "2026-10-29"
+  },
+  "bullion-bank": {
+   "status": "toegevoegd",
+   "naam": "Bullion Bank",
+   "slug": "bullion-bank",
+   "datum": "2026-10-29"
+  },
+  "12-pots-of-gold-drums-king-millions": {
+   "status": "toegevoegd",
+   "naam": "12 Pots of Gold Drums King Millions",
+   "slug": "12-pots-of-gold-drums-king-millions",
+   "datum": "2026-10-29"
+  },
+  "chronos-sands-of-eternity": {
+   "status": "toegevoegd",
+   "naam": "Chronos - Sands of Eternity",
+   "slug": "chronos-sands-of-eternity",
+   "datum": "2026-10-29"
+  },
+  "area-link-ultimate-luck": {
+   "status": "toegevoegd",
+   "naam": "Area Link Ultimate Luck",
+   "slug": "area-link-ultimate-luck",
+   "datum": "2026-10-30"
+  },
+  "bomb-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Bomb Bonanza",
+   "slug": "bomb-bonanza",
+   "datum": "2026-10-30"
+  },
+  "buried-by-night": {
+   "status": "toegevoegd",
+   "naam": "Buried By Night",
+   "slug": "buried-by-night",
+   "datum": "2026-11-02"
+  },
+  "mix-n-magic-power-combo": {
+   "status": "toegevoegd",
+   "naam": "Mix N Magic Power Combo",
+   "slug": "mix-n-magic-power-combo",
+   "datum": "2026-11-02"
+  },
+  "wild-tomb-nightmare": {
+   "status": "toegevoegd",
+   "naam": "Wild Tomb Nightmare",
+   "slug": "wild-tomb-nightmare",
+   "datum": "2026-11-02"
+  },
+  "corporation-wars": {
+   "status": "toegevoegd",
+   "naam": "Corporation Wars",
+   "slug": "corporation-wars",
+   "datum": "2026-11-02"
+  },
+  "gold-raiders": {
+   "status": "toegevoegd",
+   "naam": "Gold Raiders",
+   "slug": "gold-raiders",
+   "datum": "2026-11-03"
+  },
+  "legendary-fisherman-cash-em-all": {
+   "status": "toegevoegd",
+   "naam": "Legendary Fisherman Cash 'Em All",
+   "slug": "legendary-fisherman-cash-em-all",
+   "datum": "2026-11-03"
+  },
+  "mexican-standoff": {
+   "status": "toegevoegd",
+   "naam": "Mexican Standoff",
+   "slug": "mexican-standoff",
+   "datum": "2026-11-03"
+  },
+  "willy-wildwing": {
+   "status": "toegevoegd",
+   "naam": "Willy Wildwing",
+   "slug": "willy-wildwing",
+   "datum": "2026-11-03"
+  },
+  "ants-attack": {
+   "status": "toegevoegd",
+   "naam": "Ants Attack",
+   "slug": "ants-attack",
+   "datum": "2026-11-03"
+  },
+  "big-bass-christmas-blast-1000": {
+   "status": "toegevoegd",
+   "naam": "Big Bass Christmas Blast 1000",
+   "slug": "big-bass-christmas-blast-1000",
+   "datum": "2026-11-03"
+  },
+  "marlin-masters-frozen-frenzy": {
+   "status": "toegevoegd",
+   "naam": "Marlin Masters: Frozen Frenzy",
+   "slug": "marlin-masters-frozen-frenzy",
+   "datum": "2026-11-03"
+  },
+  "hellmageddon": {
+   "status": "toegevoegd",
+   "naam": "Hellmageddon",
+   "slug": "hellmageddon",
+   "datum": "2026-11-03"
+  },
+  "nephthys-temple": {
+   "status": "toegevoegd",
+   "naam": "Nephthys' Temple",
+   "slug": "nephthys-temple",
+   "datum": "2026-11-03"
+  },
+  "kong-miami-city-jackpot-king": {
+   "status": "toegevoegd",
+   "naam": "Kong Miami City Jackpot King",
+   "slug": "kong-miami-city-jackpot-king",
+   "datum": "2026-11-03"
+  },
+  "9-k-wild-yeti": {
+   "status": "toegevoegd",
+   "naam": "9K Wild Yeti",
+   "slug": "9k-wild-yeti",
+   "datum": "2026-11-04"
+  },
+  "jewels-of-ra": {
+   "status": "toegevoegd",
+   "naam": "Jewels of Ra",
+   "slug": "jewels-of-ra",
+   "datum": "2026-11-04"
+  },
+  "shark-park": {
+   "status": "toegevoegd",
+   "naam": "Shark Park",
+   "slug": "shark-park",
+   "datum": "2026-11-04"
+  },
+  "chocolate-rocket": {
+   "status": "toegevoegd",
+   "naam": "Chocolate Rocket",
+   "slug": "chocolate-rocket",
+   "datum": "2026-11-05"
+  },
+  "wrappin-christmas-gold": {
+   "status": "toegevoegd",
+   "naam": "Wrappin' Christmas Gold",
+   "slug": "wrappin-christmas-gold",
+   "datum": "2026-11-05"
+  },
+  "dr-brainfart": {
+   "status": "toegevoegd",
+   "naam": "Dr. Brainfart",
+   "slug": "dr-brainfart",
+   "datum": "2026-11-05"
+  },
+  "dragon-unchained": {
+   "status": "toegevoegd",
+   "naam": "Dragon Unchained",
+   "slug": "dragon-unchained",
+   "datum": "2026-11-05"
+  },
+  "fire-in-the-hole-4": {
+   "status": "toegevoegd",
+   "naam": "Fire in the Hole 4",
+   "slug": "fire-in-the-hole-4",
+   "datum": "2026-11-05"
+  },
+  "3-bandits": {
+   "status": "afgewezen",
+   "naam": "3 Bandits",
+   "reden": "Fantasma Games publiceert op de officiële gamepagina een marktenlijst voor 3 Bandits (Bulgarije, Denemarken, Estland, Griekenland, Letland, Malta, Ontario, Peru, Portugal, Roemenië, Zweden, Verenigd Koninkrijk); Nederland staat daar niet op. Hetzelfde geldt voor alle recente Fantasma-releases (Call of the Reaper, Koi Falls Flowing Fortune, Cypher of Ra, Fusion Fever, 4 Spirits Power Partners, Santa Pigger, Deep Fry Burst, Gold Pigger 3 Kings Treasury), terwijl het marktfilter op de site Nederland wel als optie kent. Wij vonden de slot ook niet bij een NL-casino. Bovendien noemt de provider 11 februari 2027 als releasedatum, niet 17 november 2026.",
+   "datum": "2026-11-06"
+  },
+  "zeus-vs-hades-pop": {
+   "status": "toegevoegd",
+   "naam": "Zeus vs Hades POP",
+   "slug": "zeus-vs-hades-pop",
+   "datum": "2026-11-06"
+  },
+  "ding-dong-death": {
+   "status": "toegevoegd",
+   "naam": "Ding Dong Death",
+   "slug": "ding-dong-death",
+   "datum": "2026-11-06"
+  },
+  "sky-bounty": {
+   "status": "toegevoegd",
+   "naam": "Sky Bounty",
+   "slug": "sky-bounty",
+   "datum": "2026-11-06"
+  },
+  "amped-link-surge-cashingo": {
+   "status": "toegevoegd",
+   "naam": "Amped Link Surge Cashingo",
+   "slug": "amped-link-surge-cashingo",
+   "datum": "2026-11-07"
+  },
+  "mighty-huntsman": {
+   "status": "toegevoegd",
+   "naam": "Mighty Huntsman",
+   "slug": "mighty-huntsman",
+   "datum": "2026-11-07"
+  },
+  "hot-as-hades-party-power-link-and-win": {
+   "status": "toegevoegd",
+   "naam": "Hot as Hades Party Power Link&Win",
+   "slug": "hot-as-hades-party-power-link-and-win",
+   "datum": "2026-11-07"
+  },
+  "rune-beasts-sharp-peaks": {
+   "status": "toegevoegd",
+   "naam": "Rune Beasts! Sharp Peaks",
+   "slug": "rune-beasts-sharp-peaks",
+   "datum": "2026-11-07"
+  },
+  "rune-beasts-deep-trenches": {
+   "status": "toegevoegd",
+   "naam": "Rune Beasts! Deep Trenches",
+   "slug": "rune-beasts-deep-trenches",
+   "datum": "2026-11-07"
+  },
+  "razor-extreme": {
+   "status": "toegevoegd",
+   "naam": "Razor Extreme",
+   "slug": "razor-extreme",
+   "datum": "2026-11-07"
+  },
+  "no-brainer": {
+   "status": "toegevoegd",
+   "naam": "No Brainer",
+   "slug": "no-brainer",
+   "datum": "2026-11-09"
+  },
+  "kong-miami-city": {
+   "status": "toegevoegd",
+   "naam": "Kong Miami City",
+   "slug": "kong-miami-city",
+   "datum": "2026-11-09"
+  },
+  "xmas-dreams": {
+   "status": "toegevoegd",
+   "naam": "Xmas Dreams",
+   "slug": "xmas-dreams",
+   "datum": "2026-11-12"
+  },
+  "triple-action-fire-wheel": {
+   "status": "toegevoegd",
+   "naam": "Triple Action Fire Wheel",
+   "slug": "triple-action-fire-wheel",
+   "datum": "2026-11-12"
+  },
+  "12-treasures-of-captain-meowgan": {
+   "status": "toegevoegd",
+   "naam": "12 Treasures of Captain Meowgan",
+   "slug": "12-treasures-of-captain-meowgan",
+   "datum": "2026-11-12"
+  },
+  "monkey-gods-of-the-inca": {
+   "status": "toegevoegd",
+   "naam": "Monkey Gods of the Inca",
+   "slug": "monkey-gods-of-the-inca",
+   "datum": "2026-11-12"
+  },
+  "double-mummys-jewels-1000": {
+   "status": "toegevoegd",
+   "naam": "Double Mummy's Jewels 1000",
+   "slug": "double-mummys-jewels-1000",
+   "datum": "2026-11-12"
+  },
+  "ghost-vision": {
+   "status": "toegevoegd",
+   "naam": "Ghost Vision",
+   "slug": "ghost-vision",
+   "datum": "2026-11-12"
+  },
+  "arcade-raider": {
+   "status": "toegevoegd",
+   "naam": "Arcade Raider",
+   "slug": "arcade-raider",
+   "datum": "2026-11-16"
+  },
+  "diamond-christmas-rush-express": {
+   "status": "toegevoegd",
+   "naam": "Diamond Christmas Rush Express",
+   "slug": "diamond-christmas-rush-express",
+   "datum": "2026-11-16"
+  },
+  "smore-mallows-wild-surge": {
+   "status": "toegevoegd",
+   "naam": "Smore Mallows WildSurge",
+   "slug": "smore-mallows-wildsurge",
+   "datum": "2026-11-16"
+  },
+  "christmas-gold-heist": {
+   "status": "toegevoegd",
+   "naam": "Christmas Gold Heist",
+   "slug": "christmas-gold-heist",
+   "datum": "2026-11-16"
+  },
+  "3-flaming-jokers": {
+   "status": "toegevoegd",
+   "naam": "3 Flaming Jokers",
+   "slug": "3-flaming-jokers",
+   "datum": "2026-11-16"
+  },
+  "world-eaters-2": {
+   "status": "toegevoegd",
+   "naam": "World Eaters 2",
+   "slug": "world-eaters-2",
+   "datum": "2026-11-16"
+  },
+  "croco-clover": {
+   "status": "toegevoegd",
+   "naam": "Croco Clover",
+   "slug": "croco-clover",
+   "datum": "2026-11-17"
+  },
+  "rage-of-thor": {
+   "status": "toegevoegd",
+   "naam": "Rage of Thor",
+   "slug": "rage-of-thor",
+   "datum": "2026-11-17"
+  },
+  "grand-piggy-build-n-break": {
+   "status": "toegevoegd",
+   "naam": "Grand Piggy Build 'N' Break",
+   "slug": "grand-piggy-build-n-break",
+   "datum": "2026-11-17"
+  },
+  "bonanza-more-gold": {
+   "status": "toegevoegd",
+   "naam": "Bonanza More Gold",
+   "slug": "bonanza-more-gold",
+   "datum": "2026-11-17"
+  },
+  "raptor-3-double-max": {
+   "status": "toegevoegd",
+   "naam": "Raptor 3 DoubleMax",
+   "slug": "raptor-3-doublemax",
+   "datum": "2026-11-17"
+  },
+  "ammit-underworld": {
+   "status": "toegevoegd",
+   "naam": "Ammit Underworld",
+   "slug": "ammit-underworld",
+   "datum": "2026-11-17"
+  },
+  "sugar-megarush": {
+   "status": "toegevoegd",
+   "naam": "Sugar Megarush",
+   "slug": "sugar-megarush",
+   "datum": "2026-11-18"
+  },
+  "the-wildos-xmas-xpress": {
+   "status": "toegevoegd",
+   "naam": "The Wildos: Xmas Xpress",
+   "slug": "the-wildos-xmas-xpress",
+   "datum": "2026-11-18"
+  },
+  "flip-the-bird-max-chaos": {
+   "status": "toegevoegd",
+   "naam": "Flip the Bird: Max Chaos",
+   "slug": "flip-the-bird-max-chaos",
+   "datum": "2026-11-18"
+  },
+  "fishin-frenzy-lure-em-in-some-more": {
+   "status": "toegevoegd",
+   "naam": "Fishin' Frenzy Lure 'Em In Some More",
+   "slug": "fishin-frenzy-lure-em-in-some-more",
+   "datum": "2026-11-18"
+  },
+  "unboxing-oblivion": {
+   "status": "toegevoegd",
+   "naam": "Unboxing Oblivion",
+   "slug": "unboxing-oblivion",
+   "datum": "2026-11-18"
+  },
+  "christmas-pots-of-gold-express-gold-blitz": {
+   "status": "toegevoegd",
+   "naam": "Christmas Pots of Gold Express Gold Blitz",
+   "slug": "christmas-pots-of-gold-express-gold-blitz",
+   "datum": "2026-11-18"
+  },
+  "gonzo-goes-mental": {
+   "status": "toegevoegd",
+   "naam": "Gonzo Goes Mental",
+   "slug": "gonzo-goes-mental",
+   "datum": "2026-11-23"
+  },
+  "the-green-knight-camelot-gold": {
+   "status": "toegevoegd",
+   "naam": "The Green Knight Camelot Gold",
+   "slug": "the-green-knight-camelot-gold",
+   "datum": "2026-11-23"
+  },
+  "xmas-guardians-megaways": {
+   "status": "toegevoegd",
+   "naam": "Xmas Guardians Megaways",
+   "slug": "xmas-guardians-megaways",
+   "datum": "2026-11-23"
+  },
+  "merry-multipliers-dream-drop": {
+   "status": "toegevoegd",
+   "naam": "Merry Multipliers Dream Drop",
+   "slug": "merry-multipliers-dream-drop",
+   "datum": "2026-11-23"
+  },
+  "le-gift-grabber": {
+   "status": "toegevoegd",
+   "naam": "Le Gift Grabber",
+   "slug": "le-gift-grabber",
+   "datum": "2026-11-23"
+  },
+  "office-x-mas-party": {
+   "status": "toegevoegd",
+   "naam": "Office X-mas Party",
+   "slug": "office-x-mas-party",
+   "datum": "2026-11-23"
+  },
+  "the-necro-beats": {
+   "status": "afgewezen",
+   "naam": "The Necrobeats",
+   "reden": "Exco Game Studio staat bij geen enkel Nederlands vergund casino en heeft geen route naar de Nederlandse markt. De studio (opgericht in 2025 door oud-Yggdrasil-topman Fredrik Elmqvist) distribueert via de SOFTSWISS Game Aggregator (april 2026) en QTech Games (juli 2026, gericht op opkomende markten), plus crypto- en sweepstakes-operators. Geen van die kanalen levert aan KSA-vergunde casino's. Er is geen MGA-, UKGC- of KSA-vergunning van Exco te vinden, de provider staat niet in de providerlijsten van Nederlandse vergunde casino's en er is geen officiele providerpagina of persbericht met Nederland als markt. Geen aanwijzing dat The Necrobeats naar Nederland komt.",
+   "datum": "2026-11-25"
+  },
+  "barn-beats": {
+   "status": "toegevoegd",
+   "naam": "Barn Beats",
+   "slug": "barn-beats",
+   "datum": "2026-11-25"
+  },
+  "immortal-charge": {
+   "status": "toegevoegd",
+   "naam": "Immortal Charge",
+   "slug": "immortal-charge",
+   "datum": "2026-11-25"
+  },
+  "secret-sauna": {
+   "status": "toegevoegd",
+   "naam": "Secret Sauna",
+   "slug": "secret-sauna",
+   "datum": "2026-11-25"
+  },
+  "huff-n-lots-of-puff-jingle": {
+   "status": "toegevoegd",
+   "naam": "Huff N' Lots of Puff Jingle",
+   "slug": "huff-n-lots-of-puff-jingle",
+   "datum": "2026-11-25"
+  },
+  "totally-headless-2": {
+   "status": "toegevoegd",
+   "naam": "Totally Headless 2",
+   "slug": "totally-headless-2",
+   "datum": "2026-11-25"
+  },
+  "zest-fortune": {
+   "status": "afgewezen",
+   "naam": "Zest Fortune",
+   "reden": "De slot komt van Curious Games, een studio die in 2026 is opgericht en die nog geen enkele titel bij een casino met een Nederlandse vergunning heeft staan. De studio staat niet in ons CMS en Zest Fortune is bij geen van de gecontroleerde vergunde casino's gevonden. De handvol games van de studio is tot nu toe alleen aangetroffen bij casino's zonder Nederlandse vergunning. Daarmee is niet aan te tonen dat de provider in Nederland actief is. Curious Games maakte zijn entree in de online casinowereld via het Silver Bullet-programma van Relax Gaming, dat in Nederland wel breed vertegenwoordigd is, dus dit kan over een paar maanden anders liggen. Opnieuw beoordelen zodra de studio bij een vergund casino opduikt.",
+   "datum": "2026-11-27"
+  },
+  "house-of-spins-lux-wave": {
+   "status": "toegevoegd",
+   "naam": "House of Spins Lux Wave",
+   "slug": "house-of-spins-lux-wave",
+   "datum": "2026-11-27"
+  },
+  "divine-fortune-gold-christmas": {
+   "status": "toegevoegd",
+   "naam": "Divine Fortune Gold Christmas",
+   "slug": "divine-fortune-gold-christmas",
+   "datum": "2026-11-27"
+  },
+  "huff-and-puff-collectr-2": {
+   "status": "toegevoegd",
+   "naam": "Huff N' Puff CollectR 2",
+   "slug": "huff-n-puff-collectr-2",
+   "datum": "2026-11-27"
+  },
+  "starlight-princess-pop": {
+   "status": "toegevoegd",
+   "naam": "Starlight Princess POP",
+   "slug": "starlight-princess-pop",
+   "datum": "2026-11-27"
+  },
+  "diamonds-4-the-win-xmas": {
+   "status": "afgewezen",
+   "naam": "Diamonds 4 The Win XMAS",
+   "reden": "Niet te bevestigen als zelfstandig spel. Push Gaming vermeldt de titel niet in zijn gamesoverzicht, SlotCatalog en SlotsLaunch hebben geen pagina voor dit spel, er is geen persbericht of releasedatum van de provider en er is geen spelinformatie bekend (geen RTP, volatiliteit, max. winst, raster of functies). De enige vindplaats is een lege placeholderpagina bij een reviewsite, die zelf aangeeft alleen te veronderstellen dat het een kerstversie van Diamonds 4 The Win is. Diezelfde kerstversie is al wel bevestigd en komt op dezelfde dag uit onder de naam Diamonds 4 The Season, met volledige spelinformatie en een vindplaats bij een vergund Nederlands casino. Deze titel is dus vrijwel zeker een dubbele of werktitel-vermelding van dat spel. Niet opnemen zolang de provider de naam niet zelf publiceert; anders ontstaat een tweede pagina over hetzelfde spel met verzonnen cijfers.",
+   "datum": "2026-12-01"
+  },
+  "diamonds-4-the-season": {
+   "status": "toegevoegd",
+   "naam": "Diamonds 4 The Season",
+   "slug": "diamonds-4-the-season",
+   "datum": "2026-12-01"
+  },
+  "beware-of-bear-1": {
+   "status": "toegevoegd",
+   "naam": "Beware of Bear",
+   "slug": "beware-of-bear",
+   "datum": "2026-12-01"
+  },
+  "dragonlings-2-the-lost-kings-riches-power-combo": {
+   "status": "toegevoegd",
+   "naam": "Dragonlings 2: The Lost King’s Riches Power Combo",
+   "slug": "dragonlings-2-the-lost-kings-riches-power-combo",
+   "datum": "2026-12-01"
+  },
+  "chihuahuas-vs-goblins": {
+   "status": "toegevoegd",
+   "naam": "Chihuahuas VS Goblins",
+   "slug": "chihuahuas-vs-goblins",
+   "datum": "2026-12-01"
+  },
+  "ghostfather-origins": {
+   "status": "toegevoegd",
+   "naam": "Ghostfather Origins",
+   "slug": "ghostfather-origins",
+   "datum": "2026-12-01"
+  },
+  "vikings-go-to-hollywood": {
+   "status": "toegevoegd",
+   "naam": "Vikings Go To Hollywood",
+   "slug": "vikings-go-to-hollywood",
+   "datum": "2026-12-01"
+  },
+  "raptor-2": {
+   "status": "toegevoegd",
+   "naam": "Raptor 2",
+   "slug": "raptor-2",
+   "datum": "2026-12-01"
+  },
+  "timber-trail-treasures": {
+   "status": "toegevoegd",
+   "naam": "Timber Trail Treasures",
+   "slug": "timber-trail-treasures",
+   "datum": "2026-12-01"
+  },
+  "buffalo-horizon": {
+   "status": "toegevoegd",
+   "naam": "Buffalo Horizon",
+   "slug": "buffalo-horizon",
+   "datum": "2026-12-01"
+  },
+  "spooky-kabuki": {
+   "status": "toegevoegd",
+   "naam": "Spooky Kabuki",
+   "slug": "spooky-kabuki",
+   "datum": "2026-12-01"
+  },
+  "peep-the-pope": {
+   "status": "toegevoegd",
+   "naam": "Peep The Pope",
+   "slug": "peep-the-pope",
+   "datum": "2026-12-01"
+  },
+  "3-wheel-reel": {
+   "status": "toegevoegd",
+   "naam": "3 Wheel Reel",
+   "slug": "3-wheel-reel",
+   "datum": "2026-12-01"
+  },
+  "wolf-of-london": {
+   "status": "toegevoegd",
+   "naam": "Wolf of London",
+   "slug": "wolf-of-london",
+   "datum": "2026-12-01"
+  },
+  "9-orbs-of-gold": {
+   "status": "toegevoegd",
+   "naam": "9 Orbs of Gold",
+   "slug": "9-orbs-of-gold",
+   "datum": "2026-12-01"
+  },
+  "outlaw-rooster": {
+   "status": "toegevoegd",
+   "naam": "Outlaw Rooster",
+   "slug": "outlaw-rooster",
+   "datum": "2026-12-02"
+  },
+  "muertos-multiplier-megaways": {
+   "status": "toegevoegd",
+   "naam": "Muertos Multiplier Megaways",
+   "slug": "muertos-multiplier-megaways",
+   "datum": "2026-12-02"
+  },
+  "gems-bonanza": {
+   "status": "toegevoegd",
+   "naam": "Gems Bonanza",
+   "slug": "gems-bonanza",
+   "datum": "2026-12-02"
+  },
+  "fortune-of-olympus": {
+   "status": "toegevoegd",
+   "naam": "Fortune of Olympus",
+   "slug": "fortune-of-olympus",
+   "datum": "2026-12-02"
+  },
+  "zombie-school-megaways": {
+   "status": "toegevoegd",
+   "naam": "Zombie School Megaways",
+   "slug": "zombie-school-megaways",
+   "datum": "2026-12-02"
+  },
+  "wild-west-gold-blazing-bounty": {
+   "status": "toegevoegd",
+   "naam": "Wild West Gold Blazing Bounty",
+   "slug": "wild-west-gold-blazing-bounty",
+   "datum": "2026-12-02"
+  },
+  "release-the-kraken": {
+   "status": "toegevoegd",
+   "naam": "Release the Kraken",
+   "slug": "release-the-kraken",
+   "datum": "2026-12-02"
+  },
+  "santas-wonderland": {
+   "status": "toegevoegd",
+   "naam": "Santa's Wonderland",
+   "slug": "santas-wonderland",
+   "datum": "2026-12-02"
+  },
+  "duck-hunters-2": {
+   "status": "toegevoegd",
+   "naam": "Duck Hunters 2",
+   "slug": "duck-hunters-2",
+   "datum": "2026-12-02"
   }
  }
 }

@@ -6,7 +6,8 @@
   "slug": "interlands-op-tv-12-tot-en-met-17-november-2026",
   "kop": "📺 Interlands op tv: alle duels van deze week",
   "tekst": "Vanaf vandaag is het interlandweek. We zetten alle 52 Nations League-duels van 12 t/m 17 november op een rij, per dag, met de Nederlandse zender. Oranje speelt vrijdag tegen Griekenland en maandag in Berlijn, allebei op NPO 3.",
-  "knop": "📺 Bekijk het tv-overzicht"
+  "knop": "📺 Bekijk het tv-overzicht",
+  "verstuurd": 87816
  },
  {
   "id": "eventgids-ned-gre",
@@ -15,7 +16,8 @@
   "slug": "nederland-griekenland-hoe-laat-tv-stadion-opstelling-13-november-2026",
   "kop": "🇳🇱 Vanavond: Nederland – Griekenland",
   "tekst": "Om 20:45 uur in de Johan Cruijff ArenA, live op NPO 3. Oranje en Griekenland staan allebei op 8 punten: wie wint, zet een grote stap richting groepswinst. Alles over de aftrap, de tv-uitzending, de vermoedelijke opstelling en de onderlinge duels lees je hier.",
-  "knop": "🇳🇱 Alles over Nederland – Griekenland"
+  "knop": "🇳🇱 Alles over Nederland – Griekenland",
+  "verstuurd": 87871
  },
  {
   "id": "opstelling-oranje-gre",
@@ -26,7 +28,8 @@
   "kop": "📋 De opstelling van Oranje is bekend",
   "tekst": "Xavi heeft zijn basiself tegen Griekenland gekozen. Bekijk de officiële opstelling van Oranje en de Grieken.",
   "knop": "📋 Bekijk de opstelling",
-  "kaart": "nederland-griekenland-hoe-laat-tv-stadion-opstelling-13-november-2026"
+  "kaart": "nederland-griekenland-hoe-laat-tv-stadion-opstelling-13-november-2026",
+  "verlopen": true
  },
  {
   "id": "interlandbreaks",
@@ -35,7 +38,8 @@
   "slug": "interlandbreaks-2026-2027-alle-data-geen-eredivisie",
   "kop": "❓ Waarom is er dit weekend geen Eredivisie?",
   "tekst": "Het is interlandbreak. We zetten alle interlandperiodes van dit seizoen op een rij, en wanneer de Eredivisie weer begint. De Keuken Kampioen Divisie speelt dit weekend gewoon door.",
-  "knop": "📅 Alle interlandbreaks"
+  "knop": "📅 Alle interlandbreaks",
+  "verstuurd": 87918
  },
  {
   "id": "eventgids-dui-ned",
@@ -44,7 +48,8 @@
   "slug": "duitsland-nederland-hoe-laat-tv-stadion-16-november-2026",
   "kop": "🇩🇪🇳🇱 Vanavond: Duitsland – Nederland",
   "tekst": "De klassieker in het Olympiastadion in Berlijn, om 20:45 uur live op NPO 3. Duitsland onder Jürgen Klopp, Oranje onder Xavi, en het gaat om de kwartfinales van de Nations League. Alles over de wedstrijd, de rivaliteit en wat er op het spel staat lees je hier.",
-  "knop": "🇩🇪 Alles over Duitsland – Nederland"
+  "knop": "🇩🇪 Alles over Duitsland – Nederland",
+  "verstuurd": 88003
  },
  {
   "id": "opstelling-oranje-dui",
@@ -55,7 +60,8 @@
   "kop": "📋 De opstelling van Oranje in Berlijn is bekend",
   "tekst": "Xavi heeft zijn basiself tegen Duitsland gekozen. Bekijk de officiële opstelling van Oranje en Duitsland.",
   "knop": "📋 Bekijk de opstelling",
-  "kaart": "duitsland-nederland-hoe-laat-tv-stadion-16-november-2026"
+  "kaart": "duitsland-nederland-hoe-laat-tv-stadion-16-november-2026",
+  "verlopen": true
  },
  {
   "id": "van-dijk-brobbey",
@@ -65,5 +71,232 @@
   "tekst": "Aanvoerder Virgil van Dijk en spits Brian Brobbey zijn niet fit voor de duels met Griekenland en Duitsland. Xavi roept geen vervangers op. Wie neemt hun plek in, en wat betekent dit voor de jacht op de kwartfinales?",
   "knop": "🇳🇱 Lees wat dit betekent",
   "verstuurd": 87756
+ },
+ {
+  "id": "curacao-panama",
+  "na": "2026-11-12T21:00",
+  "tot": "2026-11-13T00:30",
+  "slug": "wedtips-curacao-panama-voorspelling-odds-opstellingen",
+  "kop": "🇨🇼 Curaçao – Panama: wie zet de eerste stap?",
+  "tekst": "Vannacht om 01:30 speelt Curaçao de heenwedstrijd van de kwartfinale in de CONCACAF Nations League tegen Panama. Kan Curaçao thuis een voorsprong pakken richting de return van zondag?",
+  "knop": "🏆 Lees de voorbeschouwing",
+  "verstuurd": 87856
+ },
+ {
+  "id": "gsod-dag1",
+  "na": "2026-11-14T09:30",
+  "tot": "2026-11-14T13:45",
+  "slug": "grand-slam-of-darts-2026-voorspellingen-wedtips-dag-1",
+  "kop": "🎯 Grand Slam of Darts dag 1: onze beste wedtips",
+  "tekst": "Vandaag begint de Grand Slam of Darts in Wolverhampton met zestien partijen, waaronder Littler tegen Greaves en vijf Nederlanders. Wij zochten uit wie in vorm is en wie niet, en kozen de vier beste tips van de dag.",
+  "knop": "🎯 Bekijk de darts-tips",
+  "verstuurd": 87919
+ },
+ {
+  "id": "atp-finals-dag1",
+  "na": "2026-11-15T12:15",
+  "slug": "atp-finals-2026-dag-1-voorspellingen-wedtips",
+  "kop": "ATP Finals dag 1: Zverev opent, Shelton sluit de avond",
+  "tekst": "Vanmiddag om 14:00 uur begint in Turijn het laatste grote toernooi van het tennisjaar. Alexander Zverev opent tegen debutant Rafael Jódar, vanavond niet voor 20:30 uur staat Ben Shelton tegenover Arthur Fils. Allebei live op Ziggo Sport 4.\n\nIn het artikel: het volledige programma van zondag, de tv-tijden, wat we van de vier spelers weten en onze twee wedtips met uitleg.",
+  "knop": "Programma, tv en onze tips",
+  "verstuurd": 87967
+ },
+ {
+  "id": "atp-finals-vandaag-16-11",
+  "na": "2026-11-16T12:48",
+  "slug": "atp-finals-2026-groepen-loting-schema",
+  "kop": "ATP Finals: Alcaraz en Medvedev vandaag in actie",
+  "tekst": "Vandaag komt in Turijn de tweede groep voor het eerst in actie. Carlos Alcaraz speelt om 14:00 uur tegen Frances Tiafoe, en niet voor 20:30 uur staat oud-winnaar Daniil Medvedev tegenover debutant Flavio Cobolli. De middagpartij is te zien op Ziggo Sport 1 en 4, de avondpartij op Ziggo Sport 4.\n\nGisteren won Alexander Zverev met 6-4, 6-4 van Rafael Jódar en boekte Ben Shelton zijn eerste zege ooit op dit toernooi, in drie sets tegen Arthur Fils.\n\nIn het artikel: beide groepen, het volledige schema tot en met de finale van zondag en de tv-tijden.",
+  "knop": "Groepen, schema en uitslagen",
+  "verstuurd": 88011
+ },
+ {
+  "id": "atp-finals-wedtips-di-17-11",
+  "na": "2026-11-16T12:49",
+  "slug": "atp-finals-dinsdag-17-november-voorspellingen-wedtips",
+  "kop": "ATP Finals dinsdag: onze wedtips staan online",
+  "tekst": "Morgen is de McEnroe-groep weer aan de beurt in Turijn. Arthur Fils en Rafael Jódar spelen om 14:00 uur om hun laatste kans, en niet voor 20:30 uur staat Alexander Zverev tegenover Ben Shelton — een duel dat Zverev nog nooit heeft verloren.\n\nGisteren kwamen allebei onze tips uit. In het artikel staan de twee nieuwe tips met odds, de onderbouwing, de stand in de groep en de tv-tijden.",
+  "knop": "Onze wedtips voor dinsdag",
+  "verstuurd": 88015
+ },
+ {
+  "id": "atp-finals-maandag-16-11",
+  "na": "2026-11-16T14:25",
+  "slug": "atp-finals-maandag-16-november-voorspellingen-wedtips",
+  "kop": "ATP Finals vanavond: onze voorspelling voor Medvedev – Cobolli",
+  "tekst": "Alcaraz – Tiafoe is net begonnen, maar de interessantste partij komt vanavond. Niet voor 20:30 uur staat oud-winnaar Daniil Medvedev tegenover debutant Flavio Cobolli, die sinds 29 oktober geen wedstrijd meer speelde. Live op Ziggo Sport 4.\n\nIn het artikel: onze voorspelling met odd, waarom we op de middagpartij juist géén tip geven, het programma en de tv-tijden.",
+  "knop": "Onze voorspelling voor vanavond",
+  "verstuurd": 88025
+ },
+ {
+  "id": "atp-finals-donderdag-19-11",
+  "na": "2026-11-19T10:45",
+  "slug": "atp-finals-donderdag-19-november-voorspellingen-wedtips",
+  "kop": "ATP Finals donderdag: onze wedtip staat online",
+  "tekst": "Vanmiddag om 14:00 uur beslist de McEnroe-groep wie Alexander Zverev gezelschap houdt in de halve finales. Ben Shelton moet winnen van Rafael Jódar, die dinsdag halverwege zijn partij om medische hulp vroeg. Niet voor 20:30 uur speelt Zverev tegen Arthur Fils. Goed nieuws: donderdag zijn beide partijen ook op Ziggo Sport kanaal 14 te zien.\n\nGisteren kwamen allebei onze tips uit. In het artikel: onze tip met odd en onderbouwing, waarom we op de avondpartij bewust géén tip geven, alle kwalificatiescenario's en de stand in de groep.",
+  "knop": "Onze wedtip voor donderdag",
+  "verstuurd": 88157
+ },
+ {
+  "id": "gsod-donderdag-19-11",
+  "na": "2026-11-19T12:40",
+  "slug": "grand-slam-of-darts-donderdag-19-november-voorspellingen-wedtips",
+  "kop": "Grand Slam of Darts: 3 wedtips voor de laatste 16",
+  "tekst": "Vanavond begint de knock-outfase in Wolverhampton. Nathan Aspinall, Gian van Veen en Luke Humphries staan in onze drie tips centraal — met odd, onderbouwing en de gemiddeldes uit de groepsfase. Ook leggen we uit waarom we bij Wade – Van Gerwen bewust geen tip geven.\n\nKijken kan gratis: bij TOTO zie je alle partijen live met een account. Op Viaplay TV is de knock-out niet meer gratis te volgen.",
+  "knop": "Bekijk de 3 wedtips",
+  "verstuurd": 88167
+ },
+ {
+  "id": "nba-vannacht-26-11",
+  "na": "2026-11-25T23:10",
+  "slug": "nba-voorspellingen-vannacht-26-november-2026",
+  "kop": "NBA vannacht: 2 wedtips uit negen wedstrijden",
+  "tekst": "Vannacht staan er negen NBA-duels op het programma. Daarvan krijgen er maar twee een tip: bij de rest was het gat tussen onze kans en de odd te klein, of vielen er te veel spelers weg.\n\nIn het artikel: beide wedtips met odd en onderbouwing, de blessurelijsten per ploeg en bij elke overgeslagen wedstrijd de reden waarom.",
+  "knop": "Bekijk de 2 wedtips",
+  "verstuurd": 88544
+ },
+ {
+  "id": "vannacht-brazilie-26-11",
+  "na": "2026-11-25T23:10",
+  "slug": "wedtips-atletico-mineiro---corinthians-voorspelling-odds-opstellingen-kan-atletico-mineiro-zijn-vrije-val-stoppen",
+  "kop": "Vannacht in Brazilië: Atlético Mineiro – Corinthians",
+  "tekst": "Om 00:00 uur speelt Atlético Mineiro in de Arena MRV tegen Corinthians, speelronde 36 van de Braziliaanse Serie A. De cijfers staan ver uit elkaar: Atlético scoorde in zijn laatste vijf duels één keer, Corinthians negen keer. Live te zien bij Ziggo Sport.\n\nIn het artikel: onze voorspelling met odd, de vorm van beide ploegen, de onderlinge duels en de vermoedelijke opstellingen.",
+  "knop": "Lees de voorbeschouwing",
+  "verstuurd": 88545
+ },
+ {
+  "id": "davis-cup-hf-28-11",
+  "na": "2026-11-28T12:05",
+  "slug": "davis-cup-2026-halve-finale-wedtips-groot-brittannie-spanje",
+  "kop": "Davis Cup: wedtips voor Groot-Brittannië – Spanje",
+  "tekst": "Italië staat al in de finale na een 2-1 zege op Tsjechië. Vanmiddag speelt Spanje met Carlos Alcaraz tegen Groot-Brittannië om de tweede plek. Wij hebben twee wedtips, waarvan één op de finale van zondag.",
+  "knop": "Bekijk onze wedtips",
+  "verstuurd": 88724
+ },
+ {
+  "id": "pcf-zaterdag-28-11",
+  "na": "2026-11-28T12:20",
+  "slug": "players-championship-finals-2026-wedtips-voorspellingen-zaterdag",
+  "kop": "Players Championship Finals: 3 wedtips voor zaterdag",
+  "tekst": "De nummer 1 ligt er al uit: Wessel Nijman verloor van de laagst geplaatste speler van het hele toernooi. Vanaf 14:00 uur de tweede ronde, en wij hebben drie tips in drie verschillende markten, met per wedstrijd onze voorspelling.",
+  "knop": "Bekijk onze 3 wedtips",
+  "verstuurd": 88728
+ },
+ {
+  "id": "nba-vannacht-29-11",
+  "na": "2026-11-28T14:49",
+  "slug": "nba-voorspellingen-vannacht-29-november-2026",
+  "kop": "NBA vannacht: 5 duels, 1 wedtip",
+  "tekst": "Vier van de tien ploegen spelen vannacht hun tweede avond op rij, en in alle vier die duels is de uitgeruste ploeg favoriet. Wij geven één tip, op een thuisploeg die drie basisspelers mist en tóch favoriet staat.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 88744
+ },
+ {
+  "id": "davis-cup-finale-29-11",
+  "na": "2026-11-29T12:00",
+  "slug": "davis-cup-finale-2026-italie-spanje-voorspelling-wedtips",
+  "kop": "Davis Cup-finale: Italië – Spanje om 15:00",
+  "tekst": "Titelhouder Italië jaagt in Bologna op zijn vierde titel op rij, Spanje komt met Carlos Alcaraz, die dit jaar binnen nog geen partij verloor. Wij hebben één wedtip en per partij een voorspelling, inclusief waarom onze tip en onze voorspelling bewust niet dezelfde kant kiezen.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 88810
+ },
+ {
+  "id": "pcf-kwartfinales-29-11",
+  "na": "2026-11-29T12:40",
+  "slug": "players-championship-finals-2026-wedtips-kwartfinales-zondag",
+  "kop": "Darts: 2 wedtips voor de kwartfinales",
+  "tekst": "Vanaf 14:00 uur de kwartfinales in Minehead, met drie Nederlanders bij de laatste acht. Alle acht wonnen tot nu toe exact 22 legs, dus keken we naar wat ze wéggaven: daar zit een verschil van acht tot achttien legs. In twee duels staat die rangorde haaks op de odds, en daar liggen onze twee tips.",
+  "knop": "Bekijk onze 2 wedtips",
+  "verstuurd": 88829
+ },
+ {
+  "id": "nba-vanavond-29-11",
+  "na": "2026-11-29T15:30",
+  "slug": "nba-wedtips-vanavond-29-november-2026",
+  "kop": "NBA vanavond: 10 duels, 1 wedtip",
+  "tekst": "Eén ploeg heeft de grootste thuis-uitkloof van de hele competitie, 28,5 punten per duel, en speelt vannacht thuis tegen een ploeg die uit nog geen enkele wedstrijd won. Daar ligt onze enige tip. In de andere negen duels staat per wedstrijd waarom we niets doen, met onze voorspelling erbij.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 88857
+ },
+ {
+  "id": "pcf-finale-29-11",
+  "na": "2026-11-29T22:25",
+  "slug": "players-championship-finals-2026-finale-voorspelling-wedtip",
+  "kop": "Darts-finale om 23:00: Doets – Schindler",
+  "tekst": "Kevin Doets schakelde Michael van Gerwen uit met 11-9 en speelt om 23:00 uur zijn eerste majorfinale, tegen Martin Schindler. Allebei wonnen ze onderweg exact 43 legs; het verschil zit in wat ze weggaven. In het artikel onze voorspelling, de odds van TOTO en waarom we op deze finale juist géén wedtip geven.",
+  "knop": "Lees onze voorspelling",
+  "verstuurd": 88872
+ },
+ {
+  "id": "pcf-finale-tip-29-11",
+  "na": "2026-11-29T22:30",
+  "slug": "players-championship-finals-2026-finale-voorspelling-wedtip",
+  "kop": "Darts-finale: toch een wedtip",
+  "tekst": "TOTO heeft net de legs-handicap opengezet, en daar hebben we wél een tip gevonden. Op de winnaar blijven we eraf: die prijs klopt. In het artikel staat de tip met de odd, hoe we hem doorgerekend hebben en waarom hij met een kleinere inzet gaat.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 88874
+ },
+ {
+  "id": "insta-streaks-2026-12-01",
+  "na": "2026-12-01T11:00",
+  "tot": "2026-12-01T14:00",
+  "slug": "",
+  "url": "https://www.instagram.com/p/DgXnIvIRBx1/",
+  "preview": true,
+  "kop": "📸 De nieuwe reeksen staan op Instagram",
+  "tekst": "Vier trends voor vandaag, waarvan er <b>drie nog nooit misten</b>. De langste: Genoa meer dan 6,5 schoten, 15 van de 15 keer raak. Ook Hertha tegen Bayern staat op 13 uit 13.\n\nAlle vier de reeksen met de odds staan in de post.",
+  "knop": "📸 Bekijk de reeksen",
+  "verstuurd": 88952
+ },
+ {
+  "id": "nba-vannacht-2026-12-02",
+  "na": "2026-12-01T22:00",
+  "slug": "nba-voorspellingen-vannacht-2-december-2026",
+  "kop": "NBA vannacht: Haliburton is terug",
+  "tekst": "Tyrese Haliburton speelt vannacht in Cleveland zijn eerste wedstrijd in zestien duels. Indiana ging 4-12 zonder hem, en juist daarom hebben we onze tip op dat duel geschrapt: die kans was berekend op een ploeg die vannacht niet meer het veld in gaat.\n\nWat overblijft is <b>één wedtip</b>, en bij de andere duels staat per wedstrijd waarom we niets doen, met onze voorspelling erbij.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 89004
+ },
+ {
+  "id": "op-advent-dag2",
+  "na": "2026-12-02T11:25",
+  "slug": "",
+  "url": "https://www.bet-experts.nl/promoties/oranje-palace-adventskalender",
+  "kaart": "adventskalender-2026-bookmakers-online-casinos-nederland",
+  "kop": "🎁 Oranje Palace dag 2: weer 10 free spins zonder storting",
+  "tekst": "Achter deurtje 2 van de Oranje Palace-adventskalender zitten <b>10 free spins op Santa's Vault</b> van Push Gaming. Net als gisteren <b>zonder storting</b>, met een inzetwaarde van €0,10 per spin.\n\nLet op: je moet ze <b>vandaag nog activeren</b>, daarna heb je zeven dagen om ze te gebruiken. Op onze pagina staat wat er tot nu toe achter de deurtjes zat en waar je op moet letten. 24+",
+  "knop": "🎁 Bekijk de adventskalender",
+  "verstuurd": 89029
+ },
+ {
+  "id": "kerstbonussen-dag2",
+  "na": "2026-12-02T12:05",
+  "slug": "",
+  "url": "https://www.bet-experts.nl/bonussen/kerstbonussen",
+  "kaart": "adventskalender-2026-bookmakers-online-casinos-nederland",
+  "kop": "🎄 Dag 2 van alle adventskalenders staat erin",
+  "tekst": "We hebben vandaag alle deurtjes nagelopen en bijgewerkt:\n\n🎁 <b>Oranje Palace</b> · 10 free spins op Santa's Vault, <b>zonder storting</b>\n🎰 <b>TOTO</b> · speel €25 op Mega Eagle 2 en pak 20 gratis spins\n⚽ <b>Vbet</b> · BetBuilder-triple van €20 levert een free bet van €5 op\n🎸 <b>Hard Rock</b> · 5 of 25 free spins op Christmas Big Bass Bonanza\n🔴 <b>Bingoal</b> · 20% live boost op de Premier League, tot €200 extra\n\nPer kalender staat erbij wat je ervoor moet doen en waar je op moet letten. Alleen bij Oranje Palace hoef je vandaag niets in te zetten. 24+",
+  "knop": "🎄 Bekijk alle kerstbonussen",
+  "verstuurd": 89046
+ },
+ {
+  "id": "starcasino-aftelkalender",
+  "na": "2026-12-02T13:05",
+  "slug": "",
+  "url": "https://www.bet-experts.nl/promoties/starcasino-mega-2027-aftelkalender",
+  "kaart": "starcasino-mega-2027-aftelkalender",
+  "kop": "🎄 Starcasino telt af naar 2027: 31 deurtjes",
+  "tekst": "Er is een kalender bij gekomen. Bij <b>Starcasino</b> gaat elke dag om 12:00 uur een deurtje open met een <b>missie én een bonus</b>: maandag en donderdag Geldkluis Tokens, dinsdag en vrijdag free spins, woensdag Starcoins, zaterdag het Sterrenrad en zondag een free bet.\n\nHaal je de missie, dan krijg je 10 Kerststerren. Vanaf 180 sterren ligt er op 1 januari een eindprijs klaar, oplopend tot <b>1.000 free spins</b>.\n\n⚠️ Let op het addertje: je moet het missiebedrag <b>in één spin</b> winnen, niet bij elkaar sparen. En met 10 sterren per dag kom je in 31 dagen op 310, terwijl het hoogste niveau er 340 vraagt. Dat lukt dus alleen met de dubbele dagen erbij. 24+",
+  "knop": "🎄 Bekijk de aftelkalender",
+  "verstuurd": 89050
+ },
+ {
+  "id": "nba-vannacht-2026-12-03",
+  "na": "2026-12-02T19:58",
+  "slug": "nba-voorspellingen-vannacht-3-december-2026",
+  "kop": "NBA vannacht: Minnesota draait door zonder Edwards",
+  "tekst": "Anthony Edwards mist vannacht zijn achttiende duel op rij, en tóch jaagt Minnesota om 04:30 uur bij de Clippers op een <b>vijfde uitzege op rij</b>.\n\nElf wedstrijden, van 01:00 tot 04:30 uur. We doen <b>één wedtip</b>, en die gaat niet over de winnaar maar over de punten. Bij de andere duels staat per wedstrijd onze voorspelling, en waarom we er niets op doen.",
+  "knop": "Bekijk onze wedtip",
+  "verstuurd": 89071
  }
 ]

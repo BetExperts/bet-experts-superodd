@@ -31,7 +31,8 @@ Bronnen per casino (sleutel = naam exact zoals in de Bookmakers-collectie), alle
 
   python slot_nl_check.py            # dry-run
   python slot_nl_check.py --write    # bijwerken (LaunchAgent: dagelijks)
-  python slot_nl_check.py --write --all   # ook casinolijsten van al beschikbare slots aanvullen
+  python slot_nl_check.py --write --all   # ook casinolijsten van al beschikbare slots aanvullen, daarna de
+                                          # providers (provider_nl_check.py: casino's, status, score, deelafbeelding)
   python slot_nl_check.py --write --all --alleen=Bet365   # alleen deze casino('s) controleren (komma-gescheiden)
 """
 import datetime as dt, html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
@@ -295,7 +296,11 @@ def faq5(name, status, release, live_nl, casinos):
         a = (f"Ja. {name} is {sinds}te spelen bij Nederlandse casino's met een vergunning van de Kansspelautoriteit{extra}. "
              "Speel alleen bij een casino met een KSA-vergunning.")
     else:
-        uit = f"kwam op {datum_nl(release)} uit, maar " if release else ""
+        # 5-11-2026: toekomstige release niet in de verleden tijd ("kwam ... uit") maar "verschijnt op ... en"
+        if release and release > dt.date.today().isoformat():
+            uit = f"verschijnt op {datum_nl(release)} en "
+        else:
+            uit = f"kwam op {datum_nl(release)} uit, maar " if release else ""
         a = f"Nog niet. {name} {uit}staat nog niet bij Nederlandse casino's met een KSA-vergunning. "
         a += (f"De verwachte lancering in Nederland is {datum_nl(live_nl)}. " if status == STATUS["binnenkort"] and live_nl
               else "Een Nederlandse lanceerdatum is nog niet bekend. ")
@@ -425,3 +430,7 @@ def main(argv):
 
 if __name__ == "__main__":
     main(sys.argv[1:])
+    # wekelijkse run (--all --write, LaunchAgent slotnlcheck-weekly): daarna ook de providers bijwerken (28-10-2026)
+    if {"--all", "--write"} <= set(sys.argv[1:]) and not ALLEEN:
+        import provider_nl_check
+        provider_nl_check.main(["--write"])

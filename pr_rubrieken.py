@@ -11,6 +11,7 @@ TEXT_RULES = [
     (r"drops?\b|cash drop|prize drop|wheel drop", "cash-drop"), (r"bet ?(&|en|and) ?get|zet .{1,12} in (en|&) (krijg|ontvang|pak)", "bet-en-get"),
     (r"bonuscode", "bonuscode"), (r"stortingsbonus|bovenop je storting|op je storting|extra tegoed", "stortingsbonus"),
     (r"free ?bets?", "free-bets"),
+    (r"advent(?!ur)|kerst|christmas|xmas", "kerst"),   # kersthub /kerstbonussen (25-11-2026)
     # alleen echte 50x/60x/100x-acties (niet "100.000x je inzet" bij slots)
     (r"(?<![\d.,])\d{2,3}(?:[.,]00)?\s?x je in(zet|leg)\b|zet\s?€\s?1 in (en|&) win\s?€\s?(50|60|100)\b", "100x-je-inzet"),
 ]
@@ -35,6 +36,8 @@ def rubrieken(f):
     if f.get("100x-promotie"): slugs.add("100x-je-inzet")
     if f.get("boosted-odd"): slugs.add("superodd")      # volgt de (gecorrigeerde) boosted-odd-vink
     slugs.add("sport-bonus" if f.get("geldig-voor") == SPORT else "casino-promotie")
+    if ids_by_slug.get("kerst") and ids_by_slug["kerst"] in (f.get("bonus-rubrieken") or []):
+        slugs.add("kerst")   # handmatig getagde kerstactie (bv. JACKS.NL Express) niet kwijtraken bij een update
     blob = " ".join(str(f.get(k) or "") for k in ("name", "subtitel", "bonus-tekst", "soort-welkomstbonus", "check-1", "check-2", "check-3")).lower()
     for pat, slug in TEXT_RULES:
         if re.search(pat, blob):
@@ -49,7 +52,10 @@ RUB_TO_TOKEN = {"welkomstbonus": "welkomstbonus", "free-bets": "free-bets", "fre
                 "casino-apps": "casino-app", "live-casino": "live-casino", "jackpot": "jackpot",
                 "bingo-bonus": "bingo", "poker-bonus": "poker", "bonuscode": "bonuscode", "sport-bonus": "sport",
                 "casino-promotie": "casino", "100x-je-inzet": "100x", "superodd": "odds-boost",
-                "specials": "specials", "nieuw": "nieuw"}
+                "specials": "specials", "nieuw": "nieuw",
+                # 1-12-2026: zonder dit token viel de kerstmarkering uit bonus-types en verdween de
+                # kruimelpad-link naar /bonussen/kerstbonussen van alle kerstacties
+                "kerst": "kerst"}
 
 def types_for(f, rub_ids, nieuw):
     """bonus-types = tokens van alle rubrieken (+ 'welkomstbonus' bij welkomstbonussen, + 'nieuw' zolang nieuw)."""

@@ -57,6 +57,15 @@ def send_telegram(caption, url, test=False):
             "reply_markup": json.dumps({"inline_keyboard": [[{"text": "Bekijk de Boost →", "url": url}]]})}
     r = requests.post(api, data=data, timeout=30); r.raise_for_status(); return True
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
@@ -74,7 +83,8 @@ def main():
     except Exception as e:
         print(f"FOUT bij crawlen: {e}"); sys.exit(2)
     if not data:
-        print("Geen Lucky's Boost gevonden op de homepage. Niets gedaan."); sys.exit(0)
+        print("Geen Lucky's Boost gevonden op de homepage. Niets gedaan.")
+        _leeg(OP_SLUG, getattr(a, "dry", False)); sys.exit(0)
 
     if not data.get("new_odd") or not data.get("old_odd"):
         # nooit een half uitgelezen boost ('@ ?') op de site of in Telegram zetten

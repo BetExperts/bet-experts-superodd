@@ -91,7 +91,7 @@ def crawl():
     title, event, sels = body[0], body[1], body[2:]
     m = re.search(r"/event/(\d+)", best.get("href") or "")
     out = {"title": title, "event": event.replace(" - ", " – "), "selections": sels, "old": best["old"], "new": best["new"],
-           "event_id": m.group(1) if m else None, "max": None, "expiry": None,
+           "event_id": m.group(1) if m else None, "max": None, "expiry": None, "kickoff": None,
            # Superboost-label in de coupon, of een 'Special XL'-kaart (bv. Zijlijn Special XL 2.60 -> 10.00)
            "is_superboost": bool(reward) or bool(re.search(r"\bXL\b|superboost", title, re.I)) or best["new"] / best["old"] >= 3}
     if reward:
@@ -107,7 +107,27 @@ def crawl():
             out["kickoff"] = datetime.fromisoformat(st.replace("Z", "+00:00")).astimezone(NL) if st else None
         except Exception:
             out["kickoff"] = None
+    if not out["kickoff"]:
+        out["kickoff"] = aftrap_uit_feed(out["event"])
     return out
+
+def aftrap_uit_feed(event):
+    """Aftrap via onze eigen odds-feed (JACKS = Kambi, zelfde namen) als de kaart geen event-link heeft.
+    Zonder aftrap kreeg het CMS geen einddatum en bleef de boost in de slider staan (Groningen–Sparta, 1-11)."""
+    try:
+        d = requests.get("https://www.bet-experts.nl/api/odds-feed", timeout=30, params={
+            "action": "prematch", "sport": "football", "markets": "1x2", "bookmaker": "jacks"}).json()
+    except Exception:
+        return None
+    norm = lambda x: re.sub(r"\s+", " ", (x or "").replace("–", "-").strip().lower())
+    for ev in d.get("events") or []:
+        if norm(f"{ev.get('home')} - {ev.get('away')}") == norm(event):
+            try:
+                t = datetime.fromisoformat(ev["date"].replace("Z", "+00:00").replace(" ", "T"))
+                return (t if t.tzinfo else t.replace(tzinfo=ZoneInfo("UTC"))).astimezone(NL)
+            except (KeyError, ValueError, AttributeError):
+                return None
+    return None
 
 def phrase(sel):
     """'Mexx Meerdink - Ja - Scoort' -> 'Mexx Meerdink scoort'."""
@@ -135,7 +155,8 @@ def build_fields(b):
         "welkomstbonus-promotie": False, "casino-promotie": False, "nederlands-elftal": "nederland" in ev.lower(),
         "minimale-storting": "Geen", "rondspeelvoorwaarden": "Geen", "leeftijd": "24+",
         "wedstrijd-datum-tijd": f"{ko:%d-%m-%Y} om {ko:%H:%M}" if ko else "",
-        "wanneer-toegevoegd": ko.replace(hour=23, minute=59, second=0, microsecond=0).isoformat() if ko else None,
+        # einddatum voor de odds boost-slider; zonder aftrap: eind van morgen (en weg zodra de boost verdwijnt)
+        "wanneer-toegevoegd": (ko or datetime.now(NL) + timedelta(days=1)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat(),
         "affiliatie-link-naar-broker": AFFILIATE, "link-artikel-voor-sidebar": PROMO_BASE + SLUG,
         "bookmaker-3": BOOKMAKER, "bookmakers": [BOOKMAKER], "geldig-voor": "9c0fbc22d905260428d1de2988b86dea",
         "promotie-rubriek": RUB_SUPERODD, "bonus-types": "odds-boost,sport", "bonus-rubrieken": [RUB_SUPERODD, RUB_SPORT],
@@ -170,6 +191,15 @@ def wf(method, path, body=None):
         raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:300]}")
     return r.json() if r.text.strip() else {}
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true"); ap.add_argument("--publish", action="store_true")
@@ -187,14 +217,18 @@ def main():
         print(f"FOUT bij crawlen: {e}"); sys.exit(2)
     if not b or not b["is_superboost"]:
         print("  Geen Superboost op de specials-pagina.")
+        _leeg(SLUG, a.dry)
         # Verdwenen terwijl de vorige nog niet voorbij was (bv. speler start niet) -> pagina eerlijk maken
         ko = datetime.fromisoformat(st["kickoff"]) if st.get("kickoff") else None
-        if st.get("item_id") and st.get("status") == "live" and ko and now < ko - timedelta(minutes=5) and not a.dry:
-            wf("PATCH", f"/collections/{PROMOTIES}/items/{st['item_id']}" + ("/live" if a.publish else ""),
-               {"fieldData": {"subtitel": f"{st.get('event')} · Deze Superboost is niet meer beschikbaar bij JACKS.NL",
-                              "wanneer-toegevoegd": now.isoformat()}})
-            st["status"] = "verdwenen"; json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-            print("  ! Vorige Superboost is vóór de aftrap verdwenen — pagina bijgewerkt.")
+        if st.get("item_id") and st.get("status") == "live" and not a.dry:
+            # Altijd einddatum = nu, zodat de boost uit de slider verdwijnt (ook zonder bekende aftrap)
+            velden = {"wanneer-toegevoegd": now.isoformat()}
+            if ko and now < ko - timedelta(minutes=5):
+                velden["subtitel"] = f"{st.get('event')} · Deze Superboost is niet meer beschikbaar bij JACKS.NL"
+            wf("PATCH", f"/collections/{PROMOTIES}/items/{st['item_id']}" + ("/live" if a.publish else ""), {"fieldData": velden})
+            st["status"] = "verdwenen" if "subtitel" in velden else "voorbij"
+            json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            print(f"  ! Vorige Superboost is weg — einddatum op nu gezet ({st['status']}).")
         return
     print(f"  {b['event']} | {b['selections']} | {fmt(b['old'])} -> {fmt(b['new'])} | max €{b['max']} | verloopt {b['expiry']} | aftrap {b.get('kickoff')}")
     fd = build_fields(b)

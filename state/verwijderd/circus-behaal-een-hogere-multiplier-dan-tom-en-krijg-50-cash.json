@@ -1,11 +1,11 @@
 {
- "id": "6ab50f3e9fed9cbeaf6cb864",
+ "id": "6af1d041889bb901fcca896a",
  "cmsLocaleId": "64ff0fbd5a8f205b05d54655",
- "lastPublished": "2026-09-24T13:33:02.776Z",
- "lastUpdated": "2026-09-24T13:33:02.776Z",
- "createdOn": "2026-09-24T11:53:33.969Z",
+ "lastPublished": null,
+ "lastUpdated": "2026-11-13T08:08:39.428Z",
+ "createdOn": "2026-11-09T13:53:05.787Z",
  "isArchived": false,
- "isDraft": false,
+ "isDraft": true,
  "fieldData": {
   "nog-niet-beschikbaar": false,
   "afbeelding-promotie": {
@@ -14,7 +14,7 @@
    "alt": null
   },
   "subtitel": "Elke week geldig vanaf zondag",
-  "voorwaarde-promotie": "Elke week geldig vanaf zondag · Behaal een hogere multiplier dan Tom · Krijg €50 cash op je saldo · Geen rondspeelvoorwaarden · van 20 september t/m 26 september · 24+",
+  "voorwaarde-promotie": "Elke week geldig vanaf zondag · Behaal een hogere multiplier dan Tom · Krijg €50 cash op je saldo · Geen rondspeelvoorwaarden · van 8 november t/m 14 november · 24+",
   "informatie": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash!",
   "bonus-tekst": "€50 CASH",
   "kambi": null,
@@ -26,13 +26,13 @@
   "check-1": "Elke week geldig vanaf zondag",
   "check-2": "Behaal een hogere multiplier dan Tom",
   "check-3": "Krijg €50 cash op je saldo",
-  "content-soort-promotie-1": "<h3><strong>Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash!</strong></h3><p>Bij Circus loopt op dit moment de actie <strong>Behaal een hogere multiplier dan Tom en krijg €50 cash!</strong>. De actie loopt van 20 september t/m 26 september. Hieronder lees je in het kort hoe het werkt en waar je op moet letten.</p>",
+  "content-soort-promotie-1": "<h3><strong>Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash!</strong></h3><p>Bij Circus loopt op dit moment de actie <strong>Behaal een hogere multiplier dan Tom en krijg €50 cash!</strong>. De actie loopt van 8 november t/m 14 november. Hieronder lees je in het kort hoe het werkt en waar je op moet letten.</p>",
   "button-1": "Bekijk de actie",
   "content-informatie-promotie-2": "<h3><strong>Zo werkt de actie</strong></h3><ul><li>Elke week geldig vanaf zondag</li><li>Behaal een hogere multiplier dan Tom</li><li>Krijg €50 cash op je saldo</li><li>Geen rondspeelvoorwaarden</li></ul><p>Via de knop op deze pagina ga je direct naar de actie bij Circus. Daar vind je ook de volledige en actuele actievoorwaarden.</p>",
-  "content-voorwaarden-promotie-3": "<h3><strong>Belangrijkste voorwaarden</strong></h3><ul><li>Alleen voor spelers van 24 jaar of ouder.</li><li>Looptijd: van 20 september t/m 26 september.</li><li>Geen rondspeelvoorwaarden.</li><li>De actievoorwaarden van Circus zijn leidend; controleer ze altijd vóór je meedoet.</li></ul><p>Wat kost gokken jou? Stop op tijd. 18+ | Speel bewust.</p>",
+  "content-voorwaarden-promotie-3": "<h3><strong>Belangrijkste voorwaarden</strong></h3><ul><li>Alleen voor spelers van 24 jaar of ouder.</li><li>Looptijd: van 8 november t/m 14 november.</li><li>Geen rondspeelvoorwaarden.</li><li>De actievoorwaarden van Circus zijn leidend; controleer ze altijd vóór je meedoet.</li></ul><p>Wat kost gokken jou? Stop op tijd. 18+ | Speel bewust.</p>",
   "afbeelding-promotie-specifiek": null,
-  "wanneer-toegevoegd": "2026-09-26T21:59:00.000Z",
-  "affiliatie-link-naar-broker": "https://note.circus.nl/redirect.aspx?pid=12467&bid=10130",
+  "wanneer-toegevoegd": "2026-11-14T22:59:00.000Z",
+  "affiliatie-link-naar-broker": "https://www.bet-experts.nl/go/circus-casino",
   "link-artikel-voor-sidebar": "https://www.bet-experts.nl/promoties/circus-behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash",
   "welkomstbonus-promotie": false,
   "100x-promotie": false,
@@ -64,16 +64,16 @@
   "stap-2-tekst": "Elke week geldig vanaf zondag.",
   "stap-3-titel": "Ontvang je beloning",
   "stap-3-tekst": "Behaal een hogere multiplier dan Tom.",
-  "waar-op-letten-tekst": "Let op de looptijd (van 20 september t/m 26 september). Alleen voor spelers van 24 jaar en ouder.",
-  "volledige-voorwaarden-tekst": "Alleen voor spelers van 24 jaar of ouder. Looptijd: van 20 september t/m 26 september. Geen rondspeelvoorwaarden. De actievoorwaarden van Circus zijn leidend; controleer ze altijd vóór je meedoet. Elke week geldig vanaf zondag · Behaal een hogere multiplier dan Tom · Krijg €50 cash op je saldo · Geen rondspeelvoorwaarden",
+  "waar-op-letten-tekst": "Let op de looptijd (van 8 november t/m 14 november). Alleen voor spelers van 24 jaar en ouder.",
+  "volledige-voorwaarden-tekst": "Alleen voor spelers van 24 jaar of ouder. Looptijd: van 8 november t/m 14 november. Geen rondspeelvoorwaarden. De actievoorwaarden van Circus zijn leidend; controleer ze altijd vóór je meedoet. Elke week geldig vanaf zondag · Behaal een hogere multiplier dan Tom · Krijg €50 cash op je saldo · Geen rondspeelvoorwaarden",
   "wedstrijd-datum-tijd": null,
-  "geldig-vanaf": "2026-09-19T22:00:00.000Z",
+  "geldig-vanaf": "2026-11-07T23:00:00.000Z",
   "bonus-types": "casino,bet-and-get",
   "bonus-rubrieken": [
    "65e718ae4d11a64bccab872e",
    "6ab50fa47318470e87b569df"
   ],
-  "name": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 20 september t/m 26 september)",
+  "name": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 8 november t/m 14 november)",
   "slug": "circus-behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash"
  }
 }

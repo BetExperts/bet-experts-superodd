@@ -2,13 +2,20 @@
   "toto": {
     "item_id": "67865ef6d4531cbd03e8f9f1",
     "slug": "toto-50x-je-inzet",
-    "match": "Griekenland - Nederland",
-    "title": "TOTO: 50x je inzet — zet €1 op Griekenland of Nederland en win €50!",
-    "content_sig": "Griekenland - Nederland|pre",
-    "kickoff": "2026-10-01T18:45:00+00:00",
-    "geldig_tot": "2026-10-02T12:00:00+02:00",
+    "match": "Ajax - FC Den Bosch",
+    "title": "TOTO: 50x je inzet — zet €1 op Ajax of FC Den Bosch en win €50!",
+    "content_sig": "Ajax - FC Den Bosch|pre",
+    "kickoff": "2026-12-03T21:00:00+01:00",
+    "geldig_tot": "2026-12-04T12:00:00+01:00",
     "live": false,
     "url": "https://www.bet-experts.nl/promoties/toto-50x-je-inzet",
-    "updated": "2026-09-30T10:02:58.503575+02:00"
+    "updated": "2026-12-03T14:35:17.218564+01:00",
+    "dag": "2026-12-03",
+    "teams": [
+      "Ajax",
+      "FC Den Bosch"
+    ],
+    "fid": "1648189",
+    "tg_match": "Ajax - FC Den Bosch"
   }
 }

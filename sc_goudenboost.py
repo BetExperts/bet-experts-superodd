@@ -153,6 +153,15 @@ def _wf(method, path, body=None):
     return r.json()
 
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
@@ -166,7 +175,8 @@ def main():
     gb = [b for b in boosts if b["label"] == "Gouden Boost" and b["kickoff"]
           and datetime.fromisoformat(b["kickoff"].replace("Z", "+00:00")) > nu]
     if not gb:
-        print(f"Geen actieve Gouden Boost in het feed ({len(boosts)} boosts). Niets gedaan."); return
+        print(f"Geen actieve Gouden Boost in het feed ({len(boosts)} boosts). Niets gedaan.")
+        _leeg(SLUG, getattr(a, "dry", False)); return
     b = min(gb, key=lambda x: x["kickoff"])
     # 20-10-2026: het feed wisselt '0.5' en '0,5' af -> zag eruit als een nieuwe boost (dubbele posts). Altijd NL-notatie.
     for k in ("market", "selection"):

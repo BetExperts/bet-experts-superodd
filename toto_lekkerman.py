@@ -148,11 +148,22 @@ def _wedstrijd_bij(opp, now):
                 return h, a_
     return None
 
+def _over_meerdere_duels(sel):
+    """True bij een Lekker Man die over meerdere wedstrijden gaat, bijvoorbeeld
+    'Ajax, Twente, AZ & NEC scoren elk minimaal 1 doelpunt'. TOTO hangt zo'n boost aan één
+    wedstrijdkaart, dus de gevonden wedstrijd zegt dan niets: de selectie zelf is de boost."""
+    delen = [d for d in re.split(r"\s*[,&]\s*|\s+en\s+", sel or "") if d.strip()]
+    return len(delen) >= 3
+
+
 def fmt(x):
     return f"{x:.2f}"
 
 def build_fields(bst):
     ev, sel, new = bst["event"], bst["selection"], fmt(bst["new"])
+    multi = _over_meerdere_duels(sel)
+    if multi:                      # boost over meerdere duels: noem de selectie, niet één wedstrijd
+        ev = sel
     old = fmt(bst["old"]) if bst.get("old") else None
     pijl = f"{old} → {new}" if old else f"nu {new}"
     ko = bst.get("kickoff")
@@ -161,7 +172,7 @@ def build_fields(bst):
     fd = {
         "name": f"TOTO Lekker Man: {ev} @ {new}" + (f" (was {old})" if old else ""),
         "subtitel": f"{ev}{datum} · " + (f"verhoogd van {old} naar {new}" if old else f"Lekker Man-quotering {new}"),
-        "informatie": f"TOTO Lekker Man: {ev}",
+        "informatie": f"TOTO Lekker Man: {ev}"[:100],
         "bonus-tekst": pijl,
         "bedrag-of-boost": f"Lekker Man {pijl}",
         "soort-welkomstbonus": "Lekker Man (verhoogde quotering)",
@@ -175,11 +186,13 @@ def build_fields(bst):
         "bookmaker-3": TOTO_BM, "bookmakers": [TOTO_BM], "affiliatie-link-naar-broker": AFFILIATE,
         "afbeelding-promotie": {"url": LOGO},
         "wedstrijd-datum-tijd": wanneer,
-        "wanneer-toegevoegd": ko.replace(hour=23, minute=59).isoformat() if ko else None,
+        "wanneer-toegevoegd": (bst.get("geldig_tot") or (ko.replace(hour=23, minute=59) if ko else None)).isoformat()
+            if (bst.get("geldig_tot") or ko) else None,
         "nederlands-elftal": "nederland" in ev.lower(),
         "content-soort-promotie-1": (f"<h3><strong>TOTO Lekker Man: {ev}</strong></h3>"
             f"<p>Met de <strong>Lekker Man</strong> verhoogt TOTO de quotering op een speciale weddenschap bij een grote wedstrijd. "
-            f"Bij <strong>{ev}</strong>{datum} gaat het om: <strong>{sel}</strong>. " + (f"De quotering gaat van {old} naar <strong>{new}</strong>." if old else f"De verhoogde quotering is <strong>{new}</strong>.") + "</p>"),
+            + (f"Deze keer gaat het om <strong>{sel}</strong>{datum}. " if multi
+               else f"Bij <strong>{ev}</strong>{datum} gaat het om: <strong>{sel}</strong>. ") + (f"De quotering gaat van {old} naar <strong>{new}</strong>." if old else f"De verhoogde quotering is <strong>{new}</strong>.") + "</p>"),
         "content-informatie-promotie-2": ("<h3><strong>Zo pak je de Lekker Man</strong></h3><ul>"
             "<li>Log in bij TOTO of maak een account aan (24+).</li>"
             "<li>Ga naar Sport en open de Lekker Man.</li>"
@@ -190,11 +203,12 @@ def build_fields(bst):
             "<li>Alleen voor spelers van 24 jaar of ouder.</li><li>De verhoogde quotering geldt tot de aftrap en kan een maximale inzet hebben.</li>"
             "<li>De voorwaarden van TOTO zijn leidend.</li></ul>" f"<p>{DISCLAIMER}</p>"),
         "stap-1-titel": "Open TOTO", "stap-1-tekst": "Log in bij TOTO of maak een account aan (24+).",
-        "stap-2-titel": "Zoek de Lekker Man", "stap-2-tekst": f"De Lekker Man van nu: {ev} — {sel}.",
+        "stap-2-titel": "Zoek de Lekker Man", "stap-2-tekst": f"De Lekker Man van nu: {sel}." if multi else f"De Lekker Man van nu: {ev} — {sel}.",
         "stap-3-titel": "Plaats je weddenschap", "stap-3-tekst": f"Zet in tegen de verhoogde quotering van {new}, vóór de aftrap.",
         "waar-op-letten-tekst": "De Lekker Man is kort geldig (tot de aftrap) en wisselt per wedstrijd. Controleer de actuele boost en eventuele maximale inzet bij TOTO.",
-        "voorwaarde-promotie": f"TOTO Lekker Man bij {ev}: {sel}, " + (f"verhoogd van {old} naar {new}" if old else f"verhoogde quotering {new}") + f". Geldig tot de aftrap. Alleen voor spelers van 24 jaar of ouder. {DISCLAIMER}",
-        "volledige-voorwaarden-tekst": f"TOTO Lekker Man bij {ev}{datum}: {sel}, verhoogde quotering {new}" + (f" (was {old})" if old else "") + f". Geldig tot de aftrap; alleen voor spelers van 24+. Voorwaarden van TOTO zijn van toepassing.",
+        "voorwaarde-promotie": (f"TOTO Lekker Man: {sel}, " if multi else f"TOTO Lekker Man bij {ev}: {sel}, ") + (f"verhoogd van {old} naar {new}" if old else f"verhoogde quotering {new}") + f". Geldig tot de aftrap. Alleen voor spelers van 24 jaar of ouder. {DISCLAIMER}",
+        "volledige-voorwaarden-tekst": (f"TOTO Lekker Man{datum}: {sel}, verhoogde quotering {new}" if multi
+            else f"TOTO Lekker Man bij {ev}{datum}: {sel}, verhoogde quotering {new}") + (f" (was {old})" if old else "") + f". Geldig tot de aftrap; alleen voor spelers van 24+. Voorwaarden van TOTO zijn van toepassing.",
         "bonus-types": "odds-boost,sport",
         "bonus-rubrieken": [RUB_SUPERODD, "6ab50fb0ddc77f0861db8e44"],   # SuperOdd, Sport bonus (zoals Bet365/Lucky's Boost)
     }
@@ -219,6 +233,15 @@ def load_state():
     except Exception:
         return {}
 
+
+def _leeg(slug, dry=False):
+    """Geen boost vandaag: de pagina neutraal zetten in plaats van de oude boost laten staan (1-12-2026)."""
+    try:
+        import boost_leeg
+        boost_leeg.zet_leeg(slug, dry=dry)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ! pagina niet op 'geen boost' kunnen zetten: {e}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true"); ap.add_argument("--publish", action="store_true")
@@ -231,7 +254,8 @@ def main():
     except Exception as e:
         print(f"FOUT bij crawlen: {e}"); sys.exit(2)
     if not boosts:
-        print("Geen Lekker Man op de site. Niets gedaan."); return
+        print("Geen Lekker Man op de site. Niets gedaan.")
+        _leeg(SLUG, a.dry); return
     bst = boosts[0]
     if not bst["kickoff"]:
         try:
@@ -239,6 +263,10 @@ def main():
             bst["kickoff"] = datetime.fromisoformat(k).astimezone(NL) if k else None
         except Exception:
             pass
+    if not bst["kickoff"]:
+        # Geen aftraptijd gevonden (komt voor bij een boost over meerdere duels): laat hem dan
+        # vanavond aflopen, zodat de promotie nooit zonder einddatum online staat.
+        bst["geldig_tot"] = now.replace(hour=23, minute=59, second=0, microsecond=0)
     print(f"  Wedstrijd: {bst['event']} | {bst['selection']} | {fmt(bst['old']) if bst.get('old') else '?'} -> {fmt(bst['new'])} | aftrap {bst['kickoff']}")
     if bst["kickoff"] and now >= bst["kickoff"]:
         print("  · Wedstrijd is al begonnen — niets bijwerken/posten."); return
@@ -247,7 +275,9 @@ def main():
         print(f"  [dry] titel: {fd['name']}"); return
 
     st = load_state()
-    sig = f"{bst['event']}|{bst['selection']}|{bst['old']}|{bst['new']}"
+    # De titel hoort in de vingerafdruk: verandert de manier waarop we hem opbouwen, dan moet
+    # het CMS-item ook bijgewerkt worden en niet als 'zelfde boost' worden overgeslagen.
+    sig = f"{bst['event']}|{bst['selection']}|{bst['old']}|{bst['new']}|{fd['name']}"
     boost_key = f"{bst['event']}|{bst['selection']}"
     item_id = st.get("item_id")
     if not item_id:   # item opzoeken op slug

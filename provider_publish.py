@@ -17,12 +17,10 @@ SL_PROVIDERS = os.path.join(HERE, "state", "sl_providers.json")     # cache van 
 def _sl_providers():
     if os.path.exists(SL_PROVIDERS):
         return {p["id"]: p for p in json.load(open(SL_PROVIDERS))}
-    import urllib.parse, urllib.request
+    from sl_api import sl_get
     out, page = [], 1
     while True:
-        u = "https://slotslaunch.com/api/providers?" + urllib.parse.urlencode({"token": os.environ["SLOTSLAUNCH_API_KEY"], "per_page": 100, "page": page})
-        r = urllib.request.Request(u, headers={"Origin": "https://www.bet-experts.nl", "Referer": "https://www.bet-experts.nl/", "User-Agent": "Mozilla/5.0"})
-        d = json.load(urllib.request.urlopen(r, timeout=60))
+        d = sl_get("/api/providers", {"per_page": 100, "page": page})
         out += d.get("data", [])
         if page >= d.get("meta", {}).get("last_page", 1):
             break

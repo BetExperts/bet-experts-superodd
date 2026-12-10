@@ -108,6 +108,7 @@ EVERGREEN_SLUGS = {
     "unibet-uniboost",                               # Unibet Uniboost (Super Boost van Unibet, handmatig bijwerken)
     "toto-maandag-gratis-spins",                     # TOTO Maandag: elke maandag (handmatig, spel wisselt per week)
     "jacks-nl-superboost",                           # JACKS.NL Superboost (jacks_superboost.py, specials-pagina)
+    "jacks-nl-odds-boost",                           # JACKS.NL Odds Boost (homepage-boost, handmatig bijwerken; state/jacks_oddsboost.json)
     "betmgm-odds-boost",                             # BetMGM Odds Boost (handmatig via betmgm_boost.py, geen bron om te scrapen)
     "jacks-nl-100x-je-inzet",                        # JACKS.NL 100x (vaste pagina, bij elke nieuwe 100x-actie bijwerken)
     "711-super-boost",                               # 711 Super Boost (s7-agent)
