@@ -5116,5 +5116,39 @@
   "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
   "datum": "2026-12-11"
+ },
+ "toto-acties|fury-joshua-verdien-een-5-gratis-weddenschap": {
+  "status": "bestond al",
+  "cms": "TOTO: NFL – zet €10 in en krijg een €5 gratis weddenschap",
+  "score": 0.78,
+  "hash": "a00798d3bde672b9dcff2174d11202e8",
+  "datum": "2026-12-11"
+ },
+ "oranje-palace|toernooi-win-een-deel-van-de-prijzenpot-van-2-000|11-december-t-m-17-december": {
+  "status": "draft",
+  "item_id": "6b1bfdb41f0517cf429dad3b",
+  "hash": null,
+  "slug": "oranje-palace-toernooi-win-een-deel-van-de-prijzenpot-van-2-000",
+  "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-11"
+ },
+ "unibet|friday-free-spins-bij-unibet|11-december-t-m-13-december": {
+  "status": "live",
+  "item_id": "6b1bfdb6109b28e1b9eeed24",
+  "hash": null,
+  "slug": "unibet-friday-free-spins",
+  "check": "1/1 kerngetallen gevonden",
+  "bron": "https://www.unibet.nl/promotions/casino-promotions/friday-free-spins-w1?lobby=promotions&promo=friday-free-spins",
+  "datum": "2026-12-11"
+ },
+ "toto-acties|pdc-world-darts-championship-verdien-een-5-gratis-weddenschap": {
+  "status": "live",
+  "item_id": "6b1bfe0a0debf9d28137176a",
+  "hash": "574686ad283c04fd78bac8057c362916",
+  "slug": "toto-pdc-world-darts-championship-verdien-een-5-gratis-weddenschap",
+  "check": "bron: toto.nl/acties",
+  "bron": "https://www.toto.nl/acties",
+  "datum": "2026-12-11"
  }
 }
