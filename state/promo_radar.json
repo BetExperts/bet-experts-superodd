@@ -846,8 +846,8 @@
  },
  "_recurring": {
   "6ab53f21ed7e65c979c56788": {
-   "start": "2026-12-09",
-   "slot": "Gold Blitz Infinite"
+   "start": "2026-12-16",
+   "slot": null
   }
  },
  "handmatig|starcasino-win-en-get-nations-league-10-live-free-bet": {
@@ -1067,6 +1067,16 @@
    "name": "Starcasino: Starcasino's Voetbal Quiz",
    "reden": "inhoud gewijzigd op starcasino.nl (handgeschreven promo niet automatisch overschreven)",
    "bron": "https://starcasino.nl/starcasinoquiz"
+  },
+  "6b17dee0c24275cf8d518de0": {
+   "slug": "toto-ontvang-2x-5-gratis-weddenschappen",
+   "name": "TOTO: Ontvang 2x €5 Gratis Weddenschappen",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b11763fe0cd0a2362019a60": {
+   "slug": "one-casino-drie-dagen-10-euro-free-bet-europees-voetbal",
+   "name": "One Casino: drie dagen lang €10 free bet bij het Europese voetbal",
+   "geldig_tot": "2026-12-10"
   },
   "6b0d51912fd9cd78d04f00ac": {
    "slug": "oranje-palace-free-bet-barcelona-atletico-madrid",
@@ -4756,7 +4766,7 @@
  "starcasino|mega-2027-aftelkalender": {
   "status": "live",
   "item_id": "6b0ecea22b19be43218c4b71",
-  "hash": "b728424fa717f17ae9c201ffa023b1fc",
+  "hash": "50f943c066b318b2ee9fac3fa0b22c9f",
   "slug": "starcasino-mega-2027-aftelkalender",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/mega-2027-aftelkalender",
@@ -5063,5 +5073,48 @@
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
   "datum": "2026-12-08"
+ },
+ "one|ontvang-tot-30-aan-free-bets|11-december-t-m-3-januari": {
+  "status": "bestond al",
+  "cms": "One Casino: €5 free bet elke 4 dagen tijdens het WK Darts",
+  "score": 0.69,
+  "datum": "2026-12-11"
+ },
+ "comeon|toernooien-bij-comeon|8-december-t-m-14-december": {
+  "status": "bestond al",
+  "cms": "ComeOn!: Toernooien (van 23 november t/m 2 december)",
+  "score": 0.9,
+  "datum": "2026-12-11"
+ },
+ "888|toernooien-bij-888|8-december-t-m-14-december": {
+  "status": "bestond al",
+  "cms": "888: Toernooien (van 16 november t/m 25 november)",
+  "score": 0.75,
+  "datum": "2026-12-11"
+ },
+ "toto-acties|toto-december-mania-5-gratis-spins-voor-sugar-megarush": {
+  "status": "bestond al",
+  "cms": "TOTO: 111226TOTO December Mania: 5 Gratis Spins voor Sugar Megarush",
+  "score": 1.0,
+  "hash": "87c9015a82260ddc5579b4d0abbfc1a7",
+  "datum": "2026-12-11"
+ },
+ "vbet|ontvang-0-10-free-bet-per-180er-in-jouw-wedstrijd|11-december-t-m-3-januari": {
+  "status": "draft",
+  "item_id": "6b1bd36f9ba1e7ea4f0b42ea",
+  "hash": null,
+  "slug": "vbet-ontvang-0-10-free-bet-per-180er-in-jouw-wedstrijd",
+  "check": "0/2 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-11"
+ },
+ "one|onecasino-grand-finale-toernooi-5-000-prijzenpot|11-december-t-m-13-december": {
+  "status": "draft",
+  "item_id": "6b1bd370d863fb117fab9088",
+  "hash": null,
+  "slug": "one-casino-onecasino-grand-finale-toernooi-5-000-prijzenpot",
+  "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-11"
  }
 }
