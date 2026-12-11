@@ -900,7 +900,7 @@
  "starcasino|geldkluis": {
   "status": "bron-handmatig",
   "item_id": "6ab541dbe7e5f9b30ec2e9ce",
-  "hash": "e8cb0f091deca706033ecd8de7bda9f7"
+  "hash": "8cc7adb954e8737397a99b08329acdf9"
  },
  "starcasino-toernooi|pragmatic-play-toernooi|2026-09-21": {
   "status": "bron-handmatig",
@@ -1072,6 +1072,16 @@
    "slug": "toto-ontvang-2x-5-gratis-weddenschappen",
    "name": "TOTO: Ontvang 2x €5 Gratis Weddenschappen",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b1bfe0a0debf9d28137176a": {
+   "slug": "toto-pdc-world-darts-championship-verdien-een-5-gratis-weddenschap",
+   "name": "TOTO: PDC World Darts Championship: Verdien een €5 Gratis Weddenschap",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6ab541dbe7e5f9b30ec2e9ce": {
+   "name": "Starcasino: Geldkluis",
+   "reden": "inhoud gewijzigd op starcasino.nl (handgeschreven promo niet automatisch overschreven)",
+   "bron": "https://starcasino.nl/geldkluisbonus"
   },
   "6b11763fe0cd0a2362019a60": {
    "slug": "one-casino-drie-dagen-10-euro-free-bet-europees-voetbal",
@@ -5149,6 +5159,13 @@
   "slug": "toto-pdc-world-darts-championship-verdien-een-5-gratis-weddenschap",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
+  "datum": "2026-12-11"
+ },
+ "toto-acties|wk-darts-verdien-een-5-gratis-weddenschap": {
+  "status": "bestond al",
+  "cms": "TOTO: PDC World Darts Championship: Verdien een €5 Gratis Weddenschap",
+  "score": 1.0,
+  "hash": "44c8eb86c6d9d1a4a246583f4ada38f8",
   "datum": "2026-12-11"
  }
 }
