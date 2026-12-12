@@ -880,7 +880,7 @@
  "starcasino|wow-wheel": {
   "status": "bron-handmatig",
   "item_id": "6ab541d49a43a1d53046a7ea",
-  "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  "hash": "256b5f383795da353a0a494b2aaae6bc"
  },
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
@@ -5167,5 +5167,12 @@
   "score": 1.0,
   "hash": "44c8eb86c6d9d1a4a246583f4ada38f8",
   "datum": "2026-12-11"
+ },
+ "toto-acties|speel-25-in-random-runner-15-en-krijg-5-cash": {
+  "status": "bestond al",
+  "cms": "TOTO: Speel €25 en krijg 25 Gratis Spins",
+  "score": 0.58,
+  "hash": "168a9c977690b85bb242141fd8a5aaf0",
+  "datum": "2026-12-12"
  }
 }
