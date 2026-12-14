@@ -885,7 +885,7 @@
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
   "item_id": "6ab541d6c4dfb56f3fbfc8a0",
-  "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  "hash": "101ebbdeac37bfabc370bffddf0e3050"
  },
  "starcasino|starclub": {
   "status": "bron-handmatig",
@@ -1432,7 +1432,7 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.69,
-  "hash": "94116322ee41a9240b8fa021c1852b0a",
+  "hash": "13bfd6f525a64eadc7a75ea07f83bdb7",
   "datum": "2026-09-28"
  },
  "toto-acties|verdien-een-5-gratis-weddenschap": {
@@ -4909,7 +4909,7 @@
   "datum": "2026-12-06"
  },
  "starcasino-toernooi|playson-toernooi|2026-12-07": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b1570656241c5f0766adfe2",
   "hash": "46437c8f672b852070992a22cc2a53e5",
   "slug": "starcasino-5-000-playson-toernooi-70598",
@@ -4918,7 +4918,7 @@
   "datum": "2026-12-06"
  },
  "starcasino-toernooi|sport-toernooi|2026-12-07": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b157717259f52c4fa955348",
   "hash": "703e45e4703a7a0e0b0f79409abac517",
   "slug": "starcasino-1-000-sport-toernooi-33408",
@@ -5212,6 +5212,15 @@
   "slug": "starcasino-1-000-sport-toernooi-953f9",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-14"
+ },
+ "oranje-palace|luckys-quest-bij-oranje-palace|14-december-t-m-20-december": {
+  "status": "live",
+  "item_id": "6b1fc7f1c89b9ebe69dfecd3",
+  "hash": null,
+  "slug": "oranje-palace-luckys-quest-4a8ad",
+  "check": "1/1 kerngetallen gevonden",
+  "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-51",
   "datum": "2026-12-14"
  }
 }
