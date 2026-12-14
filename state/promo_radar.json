@@ -4979,49 +4979,59 @@
   "datum": "2026-12-07"
  },
  "711|711-casino-quest-pak-5-free-spins|7-december-t-m-13-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b16f52d7b18c939b4514569",
   "hash": null,
   "slug": "711-casino-quest-pak-5-free-spins",
   "check": "1/2 kerngetallen gevonden",
   "bron": "https://www.711.nl/promoties/711-multiplier-drops-pragmatic-play-december",
-  "datum": "2026-12-07"
+  "datum": "2026-12-07",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "hard-rock|hard-rock-casino-jingle-bells-toernooi-3-500-aan-prijzen|7-december-t-m-13-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b16f56c5589402254074829",
   "hash": null,
   "slug": "hard-rock-casino-jingle-bells-toernooi-3-500-aan-prijzen",
   "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-07"
+  "datum": "2026-12-07",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "bet365|spellen-van-de-maand-ontvang-tot-25-gratis-spins|7-december-t-m-13-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b16f56eb87d758e3d9ee11f",
   "hash": null,
   "slug": "bet365-spellen-van-de-maand-ontvang-tot-25-gratis-spins",
   "check": "geen officiële promopagina bekend",
   "bron": null,
-  "datum": "2026-12-07"
+  "datum": "2026-12-07",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "toto|speel-lightning-storm-en-win-een-deel-van-10-000|7-december-t-m-13-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b16f56f46507e5a5c0e6e8c",
   "hash": null,
   "slug": "toto-speel-lightning-storm-en-win-een-deel-van-10-000",
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-07"
+  "datum": "2026-12-07",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "oranje-palace|luckys-quest-bij-oranje-palace|7-december-t-m-13-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b16f571b46d5b22bd5a88d7",
   "hash": null,
   "slug": "oranje-palace-luckys-quest-b03c0",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-50",
-  "datum": "2026-12-07"
+  "datum": "2026-12-07",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "unibet|snowy-spins-elke-week-no-deposit-free-spins-bij-unibet|iedere-ma-di-wo-do": {
   "status": "draft",
@@ -5119,13 +5129,15 @@
   "datum": "2026-12-11"
  },
  "one|onecasino-grand-finale-toernooi-5-000-prijzenpot|11-december-t-m-13-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b1bd370d863fb117fab9088",
   "hash": null,
   "slug": "one-casino-onecasino-grand-finale-toernooi-5-000-prijzenpot",
   "check": "0/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-11"
+  "datum": "2026-12-11",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "toto-acties|fury-joshua-verdien-een-5-gratis-weddenschap": {
   "status": "bestond al",
@@ -5144,13 +5156,15 @@
   "datum": "2026-12-11"
  },
  "unibet|friday-free-spins-bij-unibet|11-december-t-m-13-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b1bfdb6109b28e1b9eeed24",
   "hash": null,
   "slug": "unibet-friday-free-spins",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.unibet.nl/promotions/casino-promotions/friday-free-spins-w1?lobby=promotions&promo=friday-free-spins",
-  "datum": "2026-12-11"
+  "datum": "2026-12-11",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-14"
  },
  "toto-acties|pdc-world-darts-championship-verdien-een-5-gratis-weddenschap": {
   "status": "live",
@@ -5181,5 +5195,23 @@
   "score": 0.82,
   "hash": "4bd9ab08e282faf3f7590c3f653268aa",
   "datum": "2026-12-13"
+ },
+ "starcasino-toernooi|pragmatic-play-toernooi|2026-12-14": {
+  "status": "live",
+  "item_id": "6b1fadd988da2bc8f025a397",
+  "hash": "4c5b40c3e391ad9a4af37de9a1cf043e",
+  "slug": "starcasino-5-000-pragmatic-play-toernooi",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-14"
+ },
+ "starcasino-toernooi|sport-toernooi|2026-12-14": {
+  "status": "live",
+  "item_id": "6b1fae2adf49cf8a6e41650d",
+  "hash": "899e1b55fb6f3f121d41565fcdff7c1f",
+  "slug": "starcasino-1-000-sport-toernooi-953f9",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-14"
  }
 }
