@@ -890,7 +890,7 @@
  "starcasino|starclub": {
   "status": "bron-handmatig",
   "item_id": "6ab541d867ea55c8a770a447",
-  "hash": "c96f6a2bbf2be4033fc005ea25d5a0c8"
+  "hash": "8f2d299b978d864da6f41057c577bf41"
  },
  "starcasino|party-wheel": {
   "status": "bron-handmatig",
@@ -5221,6 +5221,27 @@
   "slug": "oranje-palace-luckys-quest-4a8ad",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-51",
+  "datum": "2026-12-14"
+ },
+ "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|13-december-t-m-19-december": {
+  "status": "bestond al",
+  "cms": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 15 november t/m 21 november)",
+  "score": 1.0,
+  "datum": "2026-12-14"
+ },
+ "circus|krijg-tot-100-free-spins-bij-circus-nl-met-missies|14-december-t-m-16-december": {
+  "status": "bestond al",
+  "cms": "Circus: Krijg tot 100 free spins met Missies (van 16 november t/m 18 november)",
+  "score": 0.9,
+  "datum": "2026-12-14"
+ },
+ "toto|speel-monopoly-roulette-en-win-een-deel-van-10-000|14-december-t-m-20-december": {
+  "status": "draft",
+  "item_id": "6b1fff1349afc20a9ebc4ead",
+  "hash": null,
+  "slug": "toto-speel-monopoly-roulette-en-win-een-deel-van-10-000",
+  "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
   "datum": "2026-12-14"
  }
 }
