@@ -885,7 +885,7 @@
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
   "item_id": "6ab541d6c4dfb56f3fbfc8a0",
-  "hash": "101ebbdeac37bfabc370bffddf0e3050"
+  "hash": "d41d8cd98f00b204e9800998ecf8427e"
  },
  "starcasino|starclub": {
   "status": "bron-handmatig",
@@ -5278,6 +5278,15 @@
   "slug": "jacks-nl-super-stack-blackjack-quest-pak-5-live-tegoed",
   "check": "2/2 kerngetallen gevonden",
   "bron": "https://jacks.nl/tc-bonus",
+  "datum": "2026-12-15"
+ },
+ "jacks.nl|multiplier-mix-toernooi-win-de-hoofdprijs-van-500|15-december-t-m-21-december": {
+  "status": "draft",
+  "item_id": "6b21256289969af3f7975c9d",
+  "hash": null,
+  "slug": "jacks-nl-multiplier-mix-toernooi-win-de-hoofdprijs-van-500",
+  "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
   "datum": "2026-12-15"
  }
 }
