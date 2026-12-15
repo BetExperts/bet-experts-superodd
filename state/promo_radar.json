@@ -890,7 +890,7 @@
  "starcasino|starclub": {
   "status": "bron-handmatig",
   "item_id": "6ab541d867ea55c8a770a447",
-  "hash": "8f2d299b978d864da6f41057c577bf41"
+  "hash": "c96f6a2bbf2be4033fc005ea25d5a0c8"
  },
  "starcasino|party-wheel": {
   "status": "bron-handmatig",
@@ -5086,13 +5086,15 @@
   "datum": "2026-12-08"
  },
  "jacks.nl|bragg-en-studios-toernooi-win-de-hoofdprijs-van-500|8-december-t-m-14-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b1841706b01bea0671a7d4d",
   "hash": null,
   "slug": "jacks-nl-bragg-en-studios-toernooi-win-de-hoofdprijs-van-500",
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-08"
+  "datum": "2026-12-08",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-15"
  },
  "one|ontvang-tot-30-aan-free-bets|11-december-t-m-3-januari": {
   "status": "bestond al",
@@ -5243,5 +5245,39 @@
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
   "datum": "2026-12-14"
+ },
+ "comeon|toernooien-bij-comeon|11-december-t-m-18-december": {
+  "status": "bestond al",
+  "cms": "ComeOn!: Toernooien (van 8 november t/m 20 november)",
+  "score": 0.73,
+  "datum": "2026-12-15"
+ },
+ "bet365|bet365-cashverdeler|14-december-t-m-27-december": {
+  "status": "bestond al",
+  "cms": "Bet365: Cashverdeler (van 9 november t/m 22 november)",
+  "score": 0.63,
+  "datum": "2026-12-15"
+ },
+ "888|888-odds-boosts-60x-je-inleg|14-december-t-m-17-december": {
+  "status": "overgeslagen",
+  "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "hard-rock|hard-rock-casino-santas-spin-toernooi-3-500-aan-prijzen|14-december-t-m-20-december": {
+  "status": "draft",
+  "item_id": "6b20f01120a53c7db8da6aef",
+  "hash": null,
+  "slug": "hard-rock-casino-santas-spin-toernooi-3-500-aan-prijzen",
+  "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-15"
+ },
+ "jacks.nl|super-stack-blackjack-quest-bij-jacks-nl-pak-5-live-tegoed|14-december-t-m-21-december": {
+  "status": "live",
+  "item_id": "6b20f01264b13df7b54236b2",
+  "hash": null,
+  "slug": "jacks-nl-super-stack-blackjack-quest-pak-5-live-tegoed",
+  "check": "2/2 kerngetallen gevonden",
+  "bron": "https://jacks.nl/tc-bonus",
+  "datum": "2026-12-15"
  }
 }
