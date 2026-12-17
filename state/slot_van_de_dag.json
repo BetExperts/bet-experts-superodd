@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-03",
+  "datum": "2026-12-17",
   "gehad": [
     "le-pharaoh",
     "le-santa",
@@ -11,9 +11,10 @@
     "forge-of-olympus",
     "2-wild-2-die",
     "conquer-babylon",
-    "the-jade-path-hold-and-win"
+    "the-jade-path-hold-and-win",
+    "rich-wilde-and-the-tome-of-madness"
   ],
-  "laatste_provider": "6abbe2aee1f746b71466932c",
+  "laatste_provider": "6abbe2b1f8a41ef04a208020",
   "historie": [
     {
       "datum": "2026-09-30",
@@ -70,6 +71,10 @@
     {
       "datum": "2026-12-03",
       "slot": "the-jade-path-hold-and-win"
+    },
+    {
+      "datum": "2026-12-17",
+      "slot": "rich-wilde-and-the-tome-of-madness"
     }
   ]
 }
