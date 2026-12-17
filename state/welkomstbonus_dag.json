@@ -1,10 +1,11 @@
 {
-  "datum": "2026-12-16",
+  "datum": "2026-12-17",
   "gehad": [
     "6aad0c21a14e9435daf42e79",
-    "651bd6728c40de720bd8072a"
+    "651bd6728c40de720bd8072a",
+    "66a8a87062108480763b7309"
   ],
-  "laatste_book": "651bd6728c40de720bd8072a",
+  "laatste_book": "66a8a87062108480763b7309",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -22,11 +23,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-100-match-op-je-eerste-weddenschap"
   },
   "historie": [
-    {
-      "datum": "2026-10-07",
-      "book": "Bingoal",
-      "slug": "welkomstbonus-bingoal-sportsbook-zet-eu10-in-ontvang-5-profit-boosts"
-    },
     {
       "datum": "2026-10-08",
       "book": "Circus",
@@ -321,6 +317,11 @@
       "datum": "2026-12-16",
       "book": "Bet365",
       "slug": "bet365-sport-welkomstbonus-tot-50-wedtegoed"
+    },
+    {
+      "datum": "2026-12-17",
+      "book": "711",
+      "slug": "welkomstbonus-711-sport"
     }
   ]
 }
