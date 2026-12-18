@@ -880,12 +880,12 @@
  "starcasino|wow-wheel": {
   "status": "bron-handmatig",
   "item_id": "6ab541d49a43a1d53046a7ea",
-  "hash": "256b5f383795da353a0a494b2aaae6bc"
+  "hash": "08e4416dae8294438f15004d7d6975d3"
  },
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
   "item_id": "6ab541d6c4dfb56f3fbfc8a0",
-  "hash": "101ebbdeac37bfabc370bffddf0e3050"
+  "hash": "59d3c25b0e4f1f26f494dbadd1c0cf60"
  },
  "starcasino|starclub": {
   "status": "bron-handmatig",
@@ -1082,6 +1082,11 @@
    "name": "Starcasino: Geldkluis",
    "reden": "inhoud gewijzigd op starcasino.nl (handgeschreven promo niet automatisch overschreven)",
    "bron": "https://starcasino.nl/geldkluisbonus"
+  },
+  "6b1fae2adf49cf8a6e41650d": {
+   "slug": "starcasino-1-000-sport-toernooi-953f9",
+   "name": "Starcasino: €1.000 Sport Toernooi (van 14 december t/m 20 december)",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
   "6b11763fe0cd0a2362019a60": {
    "slug": "one-casino-drie-dagen-10-euro-free-bet-europees-voetbal",
@@ -5353,6 +5358,24 @@
   "slug": "oranje-palace-palace-races-met-pragmatic-play-4-000-aan-prijzen",
   "check": "0/3 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/holiday-prize-express",
+  "datum": "2026-12-18"
+ },
+ "starcasino-toernooi|hacksaw-gaming-toernooi|2026-12-21": {
+  "status": "live",
+  "item_id": "6b25728b365d9c228e6b7f58",
+  "hash": "90384fe268c9468dbecb579a8134fef6",
+  "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-18"
+ },
+ "starcasino-toernooi|sport-toernooi|2026-12-21": {
+  "status": "live",
+  "item_id": "6b2572e9aa4fc533573aa710",
+  "hash": "b613e0863103cb52056a7edb168aca0e",
+  "slug": "starcasino-1-000-sport-toernooi-dcffb",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
   "datum": "2026-12-18"
  }
 }
