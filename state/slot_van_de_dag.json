@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-17",
+  "datum": "2026-12-18",
   "gehad": [
     "le-pharaoh",
     "le-santa",
@@ -12,9 +12,10 @@
     "2-wild-2-die",
     "conquer-babylon",
     "the-jade-path-hold-and-win",
-    "rich-wilde-and-the-tome-of-madness"
+    "rich-wilde-and-the-tome-of-madness",
+    "bonanza-megaways"
   ],
-  "laatste_provider": "6abbe2b1f8a41ef04a208020",
+  "laatste_provider": "6abbe24239c37cd3cad75bc0",
   "historie": [
     {
       "datum": "2026-09-30",
@@ -75,6 +76,10 @@
     {
       "datum": "2026-12-17",
       "slot": "rich-wilde-and-the-tome-of-madness"
+    },
+    {
+      "datum": "2026-12-18",
+      "slot": "bonanza-megaways"
     }
   ]
 }
