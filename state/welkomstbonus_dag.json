@@ -1,11 +1,12 @@
 {
-  "datum": "2026-12-17",
+  "datum": "2026-12-18",
   "gehad": [
     "6aad0c21a14e9435daf42e79",
     "651bd6728c40de720bd8072a",
-    "66a8a87062108480763b7309"
+    "66a8a87062108480763b7309",
+    "67c9acaf7db0b29e5b03370d"
   ],
-  "laatste_book": "66a8a87062108480763b7309",
+  "laatste_book": "67c9acaf7db0b29e5b03370d",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -23,11 +24,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-100-match-op-je-eerste-weddenschap"
   },
   "historie": [
-    {
-      "datum": "2026-10-08",
-      "book": "Circus",
-      "slug": "welkomstbonus-circus-sport-100-match-op-je-eerste-weddenschap"
-    },
     {
       "datum": "2026-10-09",
       "book": "JACKS.NL",
@@ -322,6 +318,11 @@
       "datum": "2026-12-17",
       "book": "711",
       "slug": "welkomstbonus-711-sport"
+    },
+    {
+      "datum": "2026-12-18",
+      "book": "Vbet",
+      "slug": "vbet-welkomstbonus-eu50-free-bets-bij-eu10-inzet"
     }
   ]
 }
