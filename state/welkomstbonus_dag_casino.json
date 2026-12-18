@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-17",
+  "datum": "2026-12-18",
   "gehad": [
     "64ff0fbd5a8f205b05d5465c",
     "64ff0fbd5a8f205b05d54687",
@@ -13,9 +13,10 @@
     "67c9acaf7db0b29e5b03370d",
     "682b116bb82996896cb52d5d",
     "6a7afdaa4a7453c17d31cab5",
-    "68dd287867de5cd59d44dc39"
+    "68dd287867de5cd59d44dc39",
+    "68cbed5af6f10040b58ea680"
   ],
-  "laatste_book": "68dd287867de5cd59d44dc39",
+  "laatste_book": "68cbed5af6f10040b58ea680",
   "laatste_slug": {
     "682b116bb82996896cb52d5d": "tonybet-casino-welkomstbonus-50-tot-260-26-gratis-spins",
     "67c9acaf7db0b29e5b03370d": "vbet-welkomstbonus-casino-150-free-spins",
@@ -37,11 +38,6 @@
     "6adf238ccbe229030cf45818": "winz-casino-welkomstbonus-200-gratis-spins"
   },
   "historie": [
-    {
-      "datum": "2026-10-06",
-      "book": "One Casino",
-      "slug": "one-casino-casino-welkomstbonus-50-bonus-tot-100"
-    },
     {
       "datum": "2026-10-07",
       "book": "711",
@@ -336,6 +332,11 @@
       "datum": "2026-12-17",
       "book": "Bingoal",
       "slug": "welkomstbonus-bingoal-casino-100-bonus-tot-eu250"
+    },
+    {
+      "datum": "2026-12-18",
+      "book": "Hard Rock Casino",
+      "slug": "hard-rock-casino-welkomstbonus-100-deposit-match-stort-eu100-speel-met-eu200"
     }
   ]
 }
