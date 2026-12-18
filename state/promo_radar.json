@@ -846,8 +846,8 @@
  },
  "_recurring": {
   "6ab53f21ed7e65c979c56788": {
-   "start": "2026-12-16",
-   "slot": "Gold Blitz Infinite"
+   "start": "2026-12-23",
+   "slot": null
   }
  },
  "handmatig|starcasino-win-en-get-nations-league-10-live-free-bet": {
@@ -5149,13 +5149,15 @@
   "datum": "2026-12-11"
  },
  "oranje-palace|toernooi-win-een-deel-van-de-prijzenpot-van-2-000|11-december-t-m-17-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b1bfdb41f0517cf429dad3b",
   "hash": null,
   "slug": "oranje-palace-toernooi-win-een-deel-van-de-prijzenpot-van-2-000",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-11"
+  "datum": "2026-12-11",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-18"
  },
  "unibet|friday-free-spins-bij-unibet|11-december-t-m-13-december": {
   "status": "verwijderd",
@@ -5310,5 +5312,47 @@
   "score": 0.84,
   "hash": "598a6a2389a35d9fb7d0d170577a3c65",
   "datum": "2026-12-17"
+ },
+ "vbet|5-free-bet-bij-4-goals-in-feyenoord-twente|18-december-t-m-20-december": {
+  "status": "bestond al",
+  "cms": "Vbet: Voorspel gratis elke speelronde van de Eredivisie en win free bets",
+  "score": 0.6,
+  "datum": "2026-12-18"
+ },
+ "toto|welkomstbonus-200-free-spins-gates-of-olympus-super-scatter|altijd-geldig": {
+  "status": "overgeslagen",
+  "reden": "welkomstbonus (beheert de gebruiker zelf)"
+ },
+ "toto-acties|speel-25-en-krijg-5-cash": {
+  "status": "bestond al",
+  "cms": "TOTO: Speel €25 en krijg 25 Gratis Spins",
+  "score": 0.53,
+  "hash": "7f27a292a6db8ee83a37f9f197fc8642",
+  "datum": "2026-12-18"
+ },
+ "toto-acties|toto-december-mania-speel-10-op-bingo-en-krijg-10-gratis-spins": {
+  "status": "bestond al",
+  "cms": "TOTO: Winnitt Weekly! Speel €10 op Bingo en krijg 10 Gratis Spins",
+  "score": 0.85,
+  "hash": "9f9d19ca9d8c6402dabeea5c7c0e9471",
+  "datum": "2026-12-18"
+ },
+ "one|christmas-jackpot-kalender-bij-one-casino|18-december-t-m-1-januari": {
+  "status": "draft",
+  "item_id": "6b2538389fe34e1c4ef1f51d",
+  "hash": null,
+  "slug": "one-casino-christmas-jackpot-kalender",
+  "check": "1/2 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-18"
+ },
+ "oranje-palace|palace-races-met-pragmatic-play-4-000-aan-prijzen|18-december-t-m-24-december": {
+  "status": "draft",
+  "item_id": "6b253839d36892dc1ba97fe0",
+  "hash": null,
+  "slug": "oranje-palace-palace-races-met-pragmatic-play-4-000-aan-prijzen",
+  "check": "0/3 kerngetallen gevonden",
+  "bron": "https://www.oranjepalace.nl/nl/promoties/holiday-prize-express",
+  "datum": "2026-12-18"
  }
 }
