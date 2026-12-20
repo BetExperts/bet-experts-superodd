@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-19",
+  "datum": "2026-12-20",
   "gehad": [
     "le-pharaoh",
     "le-santa",
@@ -14,9 +14,10 @@
     "the-jade-path-hold-and-win",
     "rich-wilde-and-the-tome-of-madness",
     "bonanza-megaways",
-    "big-bass-bonanza-3-reeler"
+    "big-bass-bonanza-3-reeler",
+    "keep-em"
   ],
-  "laatste_provider": "6abbe21ae1f746b714665901",
+  "laatste_provider": "6abbe2aee1f746b71466932c",
   "historie": [
     {
       "datum": "2026-09-30",
@@ -85,6 +86,10 @@
     {
       "datum": "2026-12-19",
       "slot": "big-bass-bonanza-3-reeler"
+    },
+    {
+      "datum": "2026-12-20",
+      "slot": "keep-em"
     }
   ]
 }
