@@ -5377,5 +5377,12 @@
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
   "datum": "2026-12-18"
+ },
+ "toto-acties|speel-25-in-game-night-en-krijg-5-gratis-chips": {
+  "status": "bestond al",
+  "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
+  "score": 0.88,
+  "hash": "2ac8f76b187ce919829d34f307ca63b7",
+  "datum": "2026-12-20"
  }
 }
