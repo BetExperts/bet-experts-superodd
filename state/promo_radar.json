@@ -885,7 +885,7 @@
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
   "item_id": "6ab541d6c4dfb56f3fbfc8a0",
-  "hash": "101ebbdeac37bfabc370bffddf0e3050"
+  "hash": "de4d5d088c384c01dd55107bf79953a1"
  },
  "starcasino|starclub": {
   "status": "bron-handmatig",
@@ -5383,6 +5383,15 @@
   "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
   "score": 0.88,
   "hash": "2ac8f76b187ce919829d34f307ca63b7",
+  "datum": "2026-12-20"
+ },
+ "888|toernooien-bij-888|12-december-t-m-20-december": {
+  "status": "live",
+  "item_id": "6b27c9bab0a279435298cfe5",
+  "hash": null,
+  "slug": "888-toernooien-121226",
+  "check": "1/1 kerngetallen gevonden",
+  "bron": "https://promo.888.nl/klassieker-strijd-toernooi/?int_medium=Banner&int_source=Casino%20page&int_campaign=Klassieker%20Strijd",
   "datum": "2026-12-20"
  }
 }
