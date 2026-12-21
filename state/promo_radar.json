@@ -890,7 +890,7 @@
  "starcasino|starclub": {
   "status": "bron-handmatig",
   "item_id": "6ab541d867ea55c8a770a447",
-  "hash": "c96f6a2bbf2be4033fc005ea25d5a0c8"
+  "hash": "152022d15d0620a25ae684f2305bf35f"
  },
  "starcasino|party-wheel": {
   "status": "bron-handmatig",
@@ -1447,7 +1447,7 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.69,
-  "hash": "13bfd6f525a64eadc7a75ea07f83bdb7",
+  "hash": "4a98a0666c88b22e4bc6bd705b5b5f74",
   "datum": "2026-09-28"
  },
  "toto-acties|verdien-een-5-gratis-weddenschap": {
@@ -5216,7 +5216,7 @@
   "datum": "2026-12-13"
  },
  "starcasino-toernooi|pragmatic-play-toernooi|2026-12-14": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b1fadd988da2bc8f025a397",
   "hash": "4c5b40c3e391ad9a4af37de9a1cf043e",
   "slug": "starcasino-5-000-pragmatic-play-toernooi",
@@ -5225,7 +5225,7 @@
   "datum": "2026-12-14"
  },
  "starcasino-toernooi|sport-toernooi|2026-12-14": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b1fae2adf49cf8a6e41650d",
   "hash": "899e1b55fb6f3f121d41565fcdff7c1f",
   "slug": "starcasino-1-000-sport-toernooi-953f9",
@@ -5411,5 +5411,48 @@
   "datum": "2026-12-20",
   "reden": "verlopen",
   "verwijderd": "2026-12-21"
+ },
+ "888|weekknaller-bij-888-verzamel-meer-punten-voor-de-shop|altijd-geldig": {
+  "status": "bestond al",
+  "cms": "888: Weekknaller",
+  "score": 0.69,
+  "datum": "2026-12-21"
+ },
+ "circus|krijg-tot-100-free-spins-bij-circus-nl-met-missies|21-december-t-m-23-december": {
+  "status": "bestond al",
+  "cms": "Circus: Krijg tot 100 free spins met Missies (van 16 november t/m 18 november)",
+  "score": 0.86,
+  "datum": "2026-12-21"
+ },
+ "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|20-december-t-m-26-december": {
+  "status": "bestond al",
+  "cms": "Circus: Behaal een hogere multiplier dan Tom en krijg €50 cash! (van 15 november t/m 21 november)",
+  "score": 1.0,
+  "datum": "2026-12-21"
+ },
+ "toto-acties|toto-december-mania-speel-25-en-krijg-50-gratis-spins": {
+  "status": "bestond al",
+  "cms": "TOTO: Speel €25 en krijg 25 Gratis Spins",
+  "score": 0.53,
+  "hash": "6d3754f170a280c076fe81820a8d649d",
+  "datum": "2026-12-21"
+ },
+ "toto|speel-ice-fishing-live-en-win-een-deel-van-10-000|21-december-t-m-27-december": {
+  "status": "draft",
+  "item_id": "6b29052fbf25ed0d227d0e65",
+  "hash": null,
+  "slug": "toto-speel-ice-fishing-live-en-win-een-deel-van-10-000",
+  "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
+  "bron": null,
+  "datum": "2026-12-21"
+ },
+ "oranje-palace|luckys-quest-bij-oranje-palace-win-free-spins|21-december-t-m-27-december": {
+  "status": "live",
+  "item_id": "6b290530ee9bd9291bd32364",
+  "hash": null,
+  "slug": "oranje-palace-luckys-quest-win-free-spins",
+  "check": "1/1 kerngetallen gevonden",
+  "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-52",
+  "datum": "2026-12-21"
  }
 }
