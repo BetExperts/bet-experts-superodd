@@ -1088,6 +1088,16 @@
    "name": "Starcasino: €1.000 Sport Toernooi (van 14 december t/m 20 december)",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
+  "6b2298915690686ce95318f4": {
+   "slug": "starcasino-verjaardagscadeau",
+   "name": "Starcasino: Verjaardagscadeau",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b1d17bba394a632266b33cb": {
+   "slug": "oranje-palace-10-euro-free-bet-december",
+   "name": "Oranje Palace: €10 Free Bet | Zet €1 in op sport",
+   "geldig_tot": "2026-12-20"
+  },
   "6b11763fe0cd0a2362019a60": {
    "slug": "one-casino-drie-dagen-10-euro-free-bet-europees-voetbal",
    "name": "One Casino: drie dagen lang €10 free bet bij het Europese voetbal",
@@ -5224,13 +5234,15 @@
   "datum": "2026-12-14"
  },
  "oranje-palace|luckys-quest-bij-oranje-palace|14-december-t-m-20-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b1fc7f1c89b9ebe69dfecd3",
   "hash": null,
   "slug": "oranje-palace-luckys-quest-4a8ad",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-51",
-  "datum": "2026-12-14"
+  "datum": "2026-12-14",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-21"
  },
  "circus|behaal-een-hogere-multiplier-dan-tom-en-krijg-50-cash|13-december-t-m-19-december": {
   "status": "bestond al",
@@ -5245,13 +5257,15 @@
   "datum": "2026-12-14"
  },
  "toto|speel-monopoly-roulette-en-win-een-deel-van-10-000|14-december-t-m-20-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b1fff1349afc20a9ebc4ead",
   "hash": null,
   "slug": "toto-speel-monopoly-roulette-en-win-een-deel-van-10-000",
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-14"
+  "datum": "2026-12-14",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-21"
  },
  "comeon|toernooien-bij-comeon|11-december-t-m-18-december": {
   "status": "bestond al",
@@ -5270,13 +5284,15 @@
   "reden": "welkomstbonus (beheert de gebruiker zelf)"
  },
  "hard-rock|hard-rock-casino-santas-spin-toernooi-3-500-aan-prijzen|14-december-t-m-20-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b20f01120a53c7db8da6aef",
   "hash": null,
   "slug": "hard-rock-casino-santas-spin-toernooi-3-500-aan-prijzen",
   "check": "1/3 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-15"
+  "datum": "2026-12-15",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-21"
  },
  "jacks.nl|super-stack-blackjack-quest-bij-jacks-nl-pak-5-live-tegoed|14-december-t-m-21-december": {
   "status": "live",
@@ -5363,7 +5379,7 @@
  "starcasino-toernooi|hacksaw-gaming-toernooi|2026-12-21": {
   "status": "live",
   "item_id": "6b25728b365d9c228e6b7f58",
-  "hash": "90384fe268c9468dbecb579a8134fef6",
+  "hash": "d849978cadda8d559e71dc4099732327",
   "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
@@ -5372,7 +5388,7 @@
  "starcasino-toernooi|sport-toernooi|2026-12-21": {
   "status": "live",
   "item_id": "6b2572e9aa4fc533573aa710",
-  "hash": "b613e0863103cb52056a7edb168aca0e",
+  "hash": "52826e318d8a0e414dfcb1aa875fd43c",
   "slug": "starcasino-1-000-sport-toernooi-dcffb",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
@@ -5386,12 +5402,14 @@
   "datum": "2026-12-20"
  },
  "888|toernooien-bij-888|12-december-t-m-20-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b27c9bab0a279435298cfe5",
   "hash": null,
   "slug": "888-toernooien-121226",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://promo.888.nl/klassieker-strijd-toernooi/?int_medium=Banner&int_source=Casino%20page&int_campaign=Klassieker%20Strijd",
-  "datum": "2026-12-20"
+  "datum": "2026-12-20",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-21"
  }
 }
