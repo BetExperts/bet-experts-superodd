@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "gehad": [
     "6aad0c21a14e9435daf42e79",
     "651bd6728c40de720bd8072a",
@@ -7,9 +7,10 @@
     "67c9acaf7db0b29e5b03370d",
     "66a24463b6de25483eec85e9",
     "64ff0fbd5a8f205b05d54670",
-    "669ab9f5aceb8b717cea24c3"
+    "669ab9f5aceb8b717cea24c3",
+    "6909dcf78e3c22a32d06e2ad"
   ],
-  "laatste_book": "669ab9f5aceb8b717cea24c3",
+  "laatste_book": "6909dcf78e3c22a32d06e2ad",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -27,11 +28,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-wed-eu10-ontvang-eu50"
   },
   "historie": [
-    {
-      "datum": "2026-10-12",
-      "book": "Circus",
-      "slug": "welkomstbonus-circus-sport-wed-eu10-ontvang-eu50"
-    },
     {
       "datum": "2026-10-13",
       "book": "Starcasino",
@@ -326,6 +322,11 @@
       "datum": "2026-12-21",
       "book": "TOTO",
       "slug": "welkomstbonus-toto-sport-pak-eu50-aan-freebets"
+    },
+    {
+      "datum": "2026-12-22",
+      "book": "888",
+      "slug": "888-sport-welkomstbonus-ontvang-eu50-aan-free-bets"
     }
   ]
 }
