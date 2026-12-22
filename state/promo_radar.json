@@ -5295,22 +5295,26 @@
   "verwijderd": "2026-12-21"
  },
  "jacks.nl|super-stack-blackjack-quest-bij-jacks-nl-pak-5-live-tegoed|14-december-t-m-21-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b20f01264b13df7b54236b2",
   "hash": null,
   "slug": "jacks-nl-super-stack-blackjack-quest-pak-5-live-tegoed",
   "check": "2/2 kerngetallen gevonden",
   "bron": "https://jacks.nl/tc-bonus",
-  "datum": "2026-12-15"
+  "datum": "2026-12-15",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-22"
  },
  "jacks.nl|multiplier-mix-toernooi-win-de-hoofdprijs-van-500|15-december-t-m-21-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b21256289969af3f7975c9d",
   "hash": null,
   "slug": "jacks-nl-multiplier-mix-toernooi-win-de-hoofdprijs-van-500",
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-15"
+  "datum": "2026-12-15",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-22"
  },
  "comeon|toernooien-bij-comeon|11-december-t-m-20-december": {
   "status": "bestond al",
@@ -5493,5 +5497,14 @@
   "check": "geen officiële promopagina bekend",
   "bron": null,
   "datum": "2026-12-21"
+ },
+ "bet365|12-dagen-feest-bij-bet365|21-december-t-m-1-januari": {
+  "status": "draft",
+  "item_id": "6b2a53e90f5c92e9aa9e2487",
+  "hash": null,
+  "slug": "bet365-12-dagen-feest",
+  "check": "geen officiële promopagina bekend",
+  "bron": null,
+  "datum": "2026-12-22"
  }
 }
