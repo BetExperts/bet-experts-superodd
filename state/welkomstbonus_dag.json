@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "gehad": [
     "6aad0c21a14e9435daf42e79",
     "651bd6728c40de720bd8072a",
@@ -8,9 +8,10 @@
     "66a24463b6de25483eec85e9",
     "64ff0fbd5a8f205b05d54670",
     "669ab9f5aceb8b717cea24c3",
-    "6909dcf78e3c22a32d06e2ad"
+    "6909dcf78e3c22a32d06e2ad",
+    "6526a08a94d8631739581743"
   ],
-  "laatste_book": "6909dcf78e3c22a32d06e2ad",
+  "laatste_book": "6526a08a94d8631739581743",
   "laatste_slug": {
     "669ab9f5aceb8b717cea24c3": "welkomstbonus-toto-sport-pak-eu50-aan-freebets",
     "66bb685ec057aa8c4337ceea": "betmgm-sport-welkomstbonus-ontvang-2-profit-boosts-exclusieve-seizoenkaart",
@@ -28,11 +29,6 @@
     "64ff0fbd5a8f205b05d54670": "welkomstbonus-circus-sport-wed-eu10-ontvang-eu50"
   },
   "historie": [
-    {
-      "datum": "2026-10-13",
-      "book": "Starcasino",
-      "slug": "starcasino-sport-welkomstbonus-scoor-een-eu80-free-bet"
-    },
     {
       "datum": "2026-10-14",
       "book": "888",
@@ -327,6 +323,11 @@
       "datum": "2026-12-22",
       "book": "888",
       "slug": "888-sport-welkomstbonus-ontvang-eu50-aan-free-bets"
+    },
+    {
+      "datum": "2026-12-23",
+      "book": "LeoVegas",
+      "slug": "welkomstbonus-leovegas-sport"
     }
   ]
 }
