@@ -5067,13 +5067,15 @@
   "datum": "2026-12-07"
  },
  "toto|win-een-voetbalreis-naar-inter-liverpool|7-december-t-m-23-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b17bb9baa68688797b05726",
   "hash": null,
   "slug": "toto-win-een-voetbalreis-naar-inter-liverpool",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-08"
+  "datum": "2026-12-08",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-24"
  },
  "toto-acties|ontvang-2x-5-gratis-weddenschappen": {
   "status": "live",
