@@ -846,8 +846,8 @@
  },
  "_recurring": {
   "6ab53f21ed7e65c979c56788": {
-   "start": "2026-12-23",
-   "slot": "Gold Blitz Infinite"
+   "start": "2026-12-30",
+   "slot": null
   }
  },
  "handmatig|starcasino-win-en-get-nations-league-10-live-free-bet": {
@@ -1102,6 +1102,26 @@
    "slug": "one-casino-drie-dagen-10-euro-free-bet-europees-voetbal",
    "name": "One Casino: drie dagen lang €10 free bet bij het Europese voetbal",
    "geldig_tot": "2026-12-10"
+  },
+  "6b0e906858aaee4a78330d08": {
+   "slug": "winz-adventskalender",
+   "name": "Winz Adventskalender: 24 deurtjes, 24 verrassingen",
+   "geldig_tot": "2026-12-24"
+  },
+  "6b0e0c749f16061efa654d31": {
+   "slug": "oranje-palace-adventskalender",
+   "name": "Oranje Palace Adventskalender: 50 free spins zonder storting in de Grand Finale",
+   "geldig_tot": "2026-12-24"
+  },
+  "6b0e0c72e686ffc35b9d1fe7": {
+   "slug": "bingoal-adventkalender",
+   "name": "Bingoal Adventkalender: elk vakje een nieuwe sport- of casinopromotie",
+   "geldig_tot": "2026-12-24"
+  },
+  "6b0e0c706c68e60c7ccf8f66": {
+   "slug": "vbet-adventskalender",
+   "name": "Vbet Adventskalender: elke dag in december een cadeau",
+   "geldig_tot": "2026-12-24"
   },
   "6b0d51912fd9cd78d04f00ac": {
    "slug": "oranje-palace-free-bet-barcelona-atletico-madrid",
@@ -5374,13 +5394,15 @@
   "datum": "2026-12-18"
  },
  "oranje-palace|palace-races-met-pragmatic-play-4-000-aan-prijzen|18-december-t-m-24-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b253839d36892dc1ba97fe0",
   "hash": null,
   "slug": "oranje-palace-palace-races-met-pragmatic-play-4-000-aan-prijzen",
   "check": "0/3 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/holiday-prize-express",
-  "datum": "2026-12-18"
+  "datum": "2026-12-18",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-25"
  },
  "starcasino-toernooi|hacksaw-gaming-toernooi|2026-12-21": {
   "status": "live",
@@ -5540,5 +5562,12 @@
   "score": 0.89,
   "hash": "fac46a717f1d2468b9987635ad6a144b",
   "datum": "2026-12-24"
+ },
+ "toto-acties|toto-december-mania-20-gratis-spins-voor-fire-joker": {
+  "status": "bestond al",
+  "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
+  "score": 0.5,
+  "hash": "a9b6866aa175d17f80ccd9e258a66125",
+  "datum": "2026-12-25"
  }
 }
