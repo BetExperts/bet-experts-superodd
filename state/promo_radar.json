@@ -5569,5 +5569,14 @@
   "score": 0.5,
   "hash": "a9b6866aa175d17f80ccd9e258a66125",
   "datum": "2026-12-25"
+ },
+ "starcasino|boxing-day-win-en-get": {
+  "status": "live",
+  "item_id": "6b2fc423e03b63b3be2c3345",
+  "hash": "b36693b53abc6e919f7a111ae941893e",
+  "slug": "starcasino-boxing-day-win-en-get",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/winandgetpremierleague",
+  "datum": "2026-12-26"
  }
 }
