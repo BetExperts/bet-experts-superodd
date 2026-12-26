@@ -5578,5 +5578,23 @@
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/winandgetpremierleague",
   "datum": "2026-12-26"
+ },
+ "starcasino-toernooi|pragmatic-play-toernooi|2026-12-28": {
+  "status": "live",
+  "item_id": "6b2ffc6aeb4e0fa758541255",
+  "hash": "993ffe230e99de2a3421880f8345f198",
+  "slug": "starcasino-5-000-pragmatic-play-toernooi",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-26"
+ },
+ "starcasino-toernooi|sport-toernooi|2026-12-28": {
+  "status": "live",
+  "item_id": "6b2ffcc7a08744133a4b6236",
+  "hash": "4442b207e9c134232983ebcce54e5d59",
+  "slug": "starcasino-1-000-sport-toernooi-281226",
+  "check": "bron: starcasino.nl",
+  "bron": "https://starcasino.nl/tournaments",
+  "datum": "2026-12-26"
  }
 }
