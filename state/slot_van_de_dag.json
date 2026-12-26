@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-20",
+  "datum": "2026-12-26",
   "gehad": [
     "le-pharaoh",
     "le-santa",
@@ -15,9 +15,10 @@
     "rich-wilde-and-the-tome-of-madness",
     "bonanza-megaways",
     "big-bass-bonanza-3-reeler",
-    "keep-em"
+    "keep-em",
+    "bjorn"
   ],
-  "laatste_provider": "6abbe2aee1f746b71466932c",
+  "laatste_provider": "6abbe2575c5f254a41b4a96a",
   "historie": [
     {
       "datum": "2026-09-30",
@@ -90,6 +91,10 @@
     {
       "datum": "2026-12-20",
       "slot": "keep-em"
+    },
+    {
+      "datum": "2026-12-26",
+      "slot": "bjorn"
     }
   ]
 }
