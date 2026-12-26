@@ -1138,6 +1138,11 @@
    "name": "Bingoal: Dagelijkse Deals | 25 dagen lang elke dag een nieuwe actie",
    "geldig_tot": "2026-11-30"
   },
+  "6b0455cc847d05beac4f7565": {
+   "slug": "jacks-nl-express",
+   "name": "JACKS.NL: Express | elke dag een bonus en kans op €50.000",
+   "geldig_tot": "2026-12-25"
+  },
   "6b0418a3344ffd733ac15951": {
    "slug": "comeon-toernooien-543f5",
    "name": "ComeOn!: Toernooien (van 23 november t/m 2 december)",
@@ -5342,7 +5347,7 @@
  "starcasino|verjaardagscadeau": {
   "status": "live",
   "item_id": "6b2298915690686ce95318f4",
-  "hash": "59a68a40e20fe017f2d7b9d6e1194152",
+  "hash": "d41d8cd98f00b204e9800998ecf8427e",
   "slug": "starcasino-verjaardagscadeau",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/verjaardagsrad",
