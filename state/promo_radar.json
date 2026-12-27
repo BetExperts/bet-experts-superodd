@@ -1093,6 +1093,11 @@
    "name": "Starcasino: Verjaardagscadeau",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
+  "6b2ffcc7a08744133a4b6236": {
+   "slug": "starcasino-1-000-sport-toernooi-281226",
+   "name": "Starcasino: €1.000 Sport Toernooi (van 28 december t/m 3 januari)",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
   "6b1d17bba394a632266b33cb": {
    "slug": "oranje-palace-10-euro-free-bet-december",
    "name": "Oranje Palace: €10 Free Bet | Zet €1 in op sport",
@@ -4749,13 +4754,15 @@
   "datum": "2026-12-01"
  },
  "jacks.nl|december-drops-2-000-prijzenpot|1-december-t-m-26-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b0ea606ffe38962322663a5",
   "hash": null,
   "slug": "jacks-nl-december-drops-2-000-prijzenpot",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-27"
  },
  "vbet|adventskalender-2026-bij-vbet-elke-dag-een-bonus|1-december-t-m-31-december": {
   "status": "draft",
