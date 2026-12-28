@@ -885,12 +885,12 @@
  "starcasino|starcasino-s-voetbal-quiz": {
   "status": "bron-handmatig",
   "item_id": "6ab541d6c4dfb56f3fbfc8a0",
-  "hash": "b7359ebdb212c8cbd3fab9e2baf238f5"
+  "hash": "101ebbdeac37bfabc370bffddf0e3050"
  },
  "starcasino|starclub": {
   "status": "bron-handmatig",
   "item_id": "6ab541d867ea55c8a770a447",
-  "hash": "8f2d299b978d864da6f41057c577bf41"
+  "hash": "c96f6a2bbf2be4033fc005ea25d5a0c8"
  },
  "starcasino|party-wheel": {
   "status": "bron-handmatig",
@@ -1477,7 +1477,7 @@
   "item_id": "6ab53f21ed7e65c979c56788",
   "cms": "TOTO Exclusief (wekelijks, RECURRING)",
   "datum": "2026-09-28",
-  "hash": "771a2fa214aabe59650a05062a9eff95"
+  "hash": "db274a999709da24977dcca2d8a83695"
  },
  "toto|speel-ice-fishing-en-win-een-deel-van-10-000|28-september-t-m-4-oktober": {
   "status": "overgeslagen",
@@ -1487,14 +1487,14 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.69,
-  "hash": "e2faafe2e7f0a0e35454c4486f356224",
+  "hash": "9c0a0dd60e3d2a47b5d1522fac08386c",
   "datum": "2026-09-28"
  },
  "toto-acties|verdien-een-5-gratis-weddenschap": {
   "status": "bestond al",
   "cms": "TOTO: Zet €20 in op basketbal en krijg een €5 gratis weddenschap",
   "score": 0.84,
-  "hash": "117621f031a46451106dc6009baae3b1",
+  "hash": "53d6f4184a5376f1ce02984da5dcaca3",
   "datum": "2026-09-28"
  },
  "toto-acties|nfl-verdien-een-5-gratis-weddenschap": {
@@ -1522,7 +1522,7 @@
   "status": "bestond al",
   "cms": "TOTO Maandag: elke maandag gratis spins en kans op cash of extra spins",
   "score": 0.56,
-  "hash": "fdc6d5da45611dace79c87241e5883b4",
+  "hash": "533122b1526db1ddc77cfbe9aedc22b7",
   "datum": "2026-09-28"
  },
  "toto-acties|win-een-reis-naar-bayern-m-nchen-arsenal": {
@@ -1534,7 +1534,7 @@
  "toto-acties|toto-lucky-777": {
   "status": "live",
   "item_id": "6aba34893c427274f367da9a",
-  "hash": "44040e584b900642d6f5767052a4bc93",
+  "hash": "545428210e5c129de9f7ee34d40264b4",
   "slug": "toto-lucky-777",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -1543,7 +1543,7 @@
  "toto-acties|koning-toto-bij-blackjack": {
   "status": "live",
   "item_id": "6aba3491228916da38f7449a",
-  "hash": "c444e103e406997910483174ce9074db",
+  "hash": "19aab6eb0ca69b97ff9f7ec6c6d5ae34",
   "slug": "toto-koning-toto-bij-blackjack",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -1552,7 +1552,7 @@
  "toto-acties|drops-wins-van-pragmatic-play": {
   "status": "live",
   "item_id": "6aba349a228916da38f74930",
-  "hash": "442e9f5d1db5e5b42cf4bedb48fec89c",
+  "hash": "410e9d182da309bb8df7059d03694500",
   "slug": "toto-drops-en-wins-van-pragmatic-play",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -1890,7 +1890,7 @@
  "toto-acties|toto-score-6-speel-gratis-mee-en-win-tot-25-000": {
   "status": "verwijderd",
   "item_id": "6abf7c7dd436fa75cbe66931",
-  "hash": "c7b8effd3e3ae162f8e9e3520b89216c",
+  "hash": "3b6d8ab3929f62d85bf583c269e93cb5",
   "slug": "toto-score-6-speel-gratis-mee-en-win-tot-25-000",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -4800,7 +4800,7 @@
  "toto-acties|maak-kans-op-100-000-cash": {
   "status": "live",
   "item_id": "6b0ea60b1402bcae210c7279",
-  "hash": "f04d56c0730bfb157e8c4747e2319165",
+  "hash": "8b9efd0ab6fb805ff888d681d8aebcc8",
   "slug": "toto-maak-kans-op-100-000-cash",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
@@ -5242,7 +5242,7 @@
   "status": "bestond al",
   "cms": "TOTO: PDC World Darts Championship: Verdien een €5 Gratis Weddenschap",
   "score": 1.0,
-  "hash": "4eae2820cab922f71a61682f7c710c23",
+  "hash": "44c8eb86c6d9d1a4a246583f4ada38f8",
   "datum": "2026-12-11"
  },
  "toto-acties|speel-25-in-random-runner-15-en-krijg-5-cash": {
@@ -5256,7 +5256,7 @@
   "status": "bestond al",
   "cms": "TOTO December Mania: elke dag een deurtje en kans op €100.000",
   "score": 0.82,
-  "hash": "50538652496f61bcd24110d2d5ca6052",
+  "hash": "4bd9ab08e282faf3f7590c3f653268aa",
   "datum": "2026-12-13"
  },
  "starcasino-toernooi|pragmatic-play-toernooi|2026-12-14": {
@@ -5369,7 +5369,7 @@
  "starcasino|verjaardagscadeau": {
   "status": "live",
   "item_id": "6b2298915690686ce95318f4",
-  "hash": "097c4741f7e289a6de6b270193d16629",
+  "hash": "59a68a40e20fe017f2d7b9d6e1194152",
   "slug": "starcasino-verjaardagscadeau",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/verjaardagsrad",
@@ -5594,7 +5594,7 @@
   "status": "bestond al",
   "cms": "TOTO: Win een reis naar Arsenal - Real Madrid",
   "score": 0.89,
-  "hash": "e47fd2fb08db13f9b0335529add58a2e",
+  "hash": "fac46a717f1d2468b9987635ad6a144b",
   "datum": "2026-12-24"
  },
  "toto-acties|toto-december-mania-20-gratis-spins-voor-fire-joker": {
@@ -5647,7 +5647,7 @@
   "status": "bestond al",
   "cms": "TOTO: Lucky Number 7 Lightning Roulette",
   "score": 0.85,
-  "hash": "7addd141e8ecbfbf37b51f3d89b578bb",
+  "hash": "a5ccc9881db0648ca3e616c88609618a",
   "datum": "2026-12-28"
  },
  "oranje-palace|luckys-quest-bij-oranje-palace-win-free-spins|28-december-t-m-3-januari": {
