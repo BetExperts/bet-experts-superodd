@@ -1098,6 +1098,16 @@
    "name": "Starcasino: €1.000 Sport Toernooi (van 28 december t/m 3 januari)",
    "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
   },
+  "6b2fc423e03b63b3be2c3345": {
+   "slug": "starcasino-boxing-day-win-en-get",
+   "name": "Starcasino: Boxing Day Win & Get (van 27 december t/m 28 december)",
+   "reden": "niet meer in de bonuskalender, maar nog niet verlopen — nog geldig bij de bookmaker?"
+  },
+  "6b2a4706b60b1e1aaa93277a": {
+   "slug": "vbet-fifty-fifty-feest",
+   "name": "Vbet: Fifty Fifty Feest",
+   "geldig_tot": "2026-12-27"
+  },
   "6b1d17bba394a632266b33cb": {
    "slug": "oranje-palace-10-euro-free-bet-december",
    "name": "Oranje Palace: €10 Free Bet | Zet €1 in op sport",
@@ -5412,22 +5422,26 @@
   "verwijderd": "2026-12-25"
  },
  "starcasino-toernooi|hacksaw-gaming-toernooi|2026-12-21": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b25728b365d9c228e6b7f58",
   "hash": "d849978cadda8d559e71dc4099732327",
   "slug": "starcasino-5-000-hacksaw-gaming-toernooi",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
-  "datum": "2026-12-18"
+  "datum": "2026-12-18",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "starcasino-toernooi|sport-toernooi|2026-12-21": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b2572e9aa4fc533573aa710",
   "hash": "52826e318d8a0e414dfcb1aa875fd43c",
   "slug": "starcasino-1-000-sport-toernooi-dcffb",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
-  "datum": "2026-12-18"
+  "datum": "2026-12-18",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "toto-acties|speel-25-in-game-night-en-krijg-5-gratis-chips": {
   "status": "bestond al",
@@ -5473,22 +5487,26 @@
   "datum": "2026-12-21"
  },
  "toto|speel-ice-fishing-live-en-win-een-deel-van-10-000|21-december-t-m-27-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b29052fbf25ed0d227d0e65",
   "hash": null,
   "slug": "toto-speel-ice-fishing-live-en-win-een-deel-van-10-000",
   "check": "1/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-21"
+  "datum": "2026-12-21",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "oranje-palace|luckys-quest-bij-oranje-palace-win-free-spins|21-december-t-m-27-december": {
-  "status": "live",
+  "status": "verwijderd",
   "item_id": "6b290530ee9bd9291bd32364",
   "hash": null,
   "slug": "oranje-palace-luckys-quest-win-free-spins",
   "check": "1/1 kerngetallen gevonden",
   "bron": "https://www.oranjepalace.nl/nl/promoties/lucky-quest-2026-52",
-  "datum": "2026-12-21"
+  "datum": "2026-12-21",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "comeon|toernooien-bij-comeon|19-december-t-m-25-december": {
   "status": "bestond al",
@@ -5512,13 +5530,15 @@
   "datum": "2026-12-21"
  },
  "vbet|doe-mee-met-het-endorphina-slots-toernooi|21-december-t-m-27-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b292f3f864b3d128752ca8a",
   "hash": null,
   "slug": "vbet-doe-mee-met-het-endorphina-slots-toernooi",
   "check": "0/2 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-21"
+  "datum": "2026-12-21",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "bet365|verdien-tot-100-gratis-spins-bij-bet365|21-december-t-m-3-januari": {
   "status": "draft",
@@ -5539,13 +5559,15 @@
   "datum": "2026-12-22"
  },
  "vbet|krijg-6-dagen-lang-50-free-spins-per-dag-bij-vbet|22-december-t-m-27-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b2a7e1fcf05df5140914ea7",
   "hash": null,
   "slug": "vbet-krijg-6-dagen-lang-50-free-spins-per-dag",
   "check": "0/1 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-22"
+  "datum": "2026-12-22",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-28"
  },
  "jacks.nl|games-global-toernooi-win-de-hoofdprijs-van-400|22-december-t-m-28-december": {
   "status": "draft",
@@ -5589,7 +5611,7 @@
  "starcasino-toernooi|pragmatic-play-toernooi|2026-12-28": {
   "status": "live",
   "item_id": "6b2ffc6aeb4e0fa758541255",
-  "hash": "993ffe230e99de2a3421880f8345f198",
+  "hash": "4f722b151ed9a9099a1c8ad410ab541b",
   "slug": "starcasino-5-000-pragmatic-play-toernooi",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
@@ -5598,7 +5620,7 @@
  "starcasino-toernooi|sport-toernooi|2026-12-28": {
   "status": "live",
   "item_id": "6b2ffcc7a08744133a4b6236",
-  "hash": "4442b207e9c134232983ebcce54e5d59",
+  "hash": "c7a9ba8b39451f04af8a29f203b511c2",
   "slug": "starcasino-1-000-sport-toernooi-281226",
   "check": "bron: starcasino.nl",
   "bron": "https://starcasino.nl/tournaments",
