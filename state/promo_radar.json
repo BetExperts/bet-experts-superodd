@@ -5575,13 +5575,15 @@
   "verwijderd": "2026-12-28"
  },
  "jacks.nl|games-global-toernooi-win-de-hoofdprijs-van-400|22-december-t-m-28-december": {
-  "status": "draft",
+  "status": "verwijderd",
   "item_id": "6b2ab8ec1f3eb8bea36c9a30",
   "hash": null,
   "slug": "jacks-nl-games-global-toernooi-win-de-hoofdprijs-van-400",
   "check": "0/4 kerngetallen gevonden (alleen overzichtspagina)",
   "bron": null,
-  "datum": "2026-12-22"
+  "datum": "2026-12-22",
+  "reden": "verlopen",
+  "verwijderd": "2026-12-29"
  },
  "toto-acties|stort-25-en-krijg-50-gratis-spins": {
   "status": "bestond al",
