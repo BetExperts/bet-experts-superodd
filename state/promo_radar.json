@@ -1673,14 +1673,14 @@
   "status": "bestond al",
   "cms": "TOTO: Exclusief! Speel €25 en krijg 10 Gratis Spins",
   "score": 0.55,
-  "hash": "937c66856b2595ba49ff80e6feca10e0",
+  "hash": "dd26721cfe361a112862e078b1ca8d6a",
   "datum": "2026-10-01"
  },
  "toto-acties|toto-s-missies-missie-3-van-3": {
   "status": "bestond al",
   "cms": "TOTO: Exclusief! Speel €25 en krijg 10 Gratis Spins",
   "score": 0.55,
-  "hash": "462cb2786f4667eaa4476d753ec068c3",
+  "hash": "3a2b837a2e969c7178edfbf16c8046bc",
   "datum": "2026-10-01"
  },
  "jacks.nl|stortingsbonus-kies-je-favoriete-bonus|1-oktober-t-m-5-oktober": {
@@ -1751,7 +1751,7 @@
  "toto-acties|toto-s-missies-missie-1-van-3": {
   "status": "verwijderd",
   "item_id": "6abe2b2ce25f9cd71dc4292d",
-  "hash": "6c9e01e65457bf787ada2b148ab62455",
+  "hash": "9887004e065e720ec548c4d62f29f4a8",
   "slug": "toto-toto-s-missies-missie-1-van-3",
   "check": "bron: toto.nl/acties",
   "bron": "https://www.toto.nl/acties",
