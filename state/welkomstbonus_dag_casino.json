@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-31",
+  "datum": "2027-01-01",
   "gehad": [
     "68cbed5af6f10040b58ea680",
     "6909dcf78e3c22a32d06e2ad",
@@ -9,9 +9,10 @@
     "651bd6728c40de720bd8072a",
     "6aad0c21a14e9435daf42e79",
     "66a8a87062108480763b7309",
-    "67974cf05b546fe28ef78cdc"
+    "67974cf05b546fe28ef78cdc",
+    "6a7afdaa4a7453c17d31cab5"
   ],
-  "laatste_book": "67974cf05b546fe28ef78cdc",
+  "laatste_book": "6a7afdaa4a7453c17d31cab5",
   "laatste_slug": {
     "682b116bb82996896cb52d5d": "tonybet-casino-welkomstbonus-50-tot-260-26-gratis-spins",
     "67c9acaf7db0b29e5b03370d": "vbet-welkomstbonus-casino-150-free-spins",
@@ -33,11 +34,6 @@
     "6adf238ccbe229030cf45818": "winz-casino-welkomstbonus-200-gratis-spins"
   },
   "historie": [
-    {
-      "datum": "2026-10-20",
-      "book": "TOTO",
-      "slug": "welkomstbonus-toto-casino-pak-200-aan-free-spins"
-    },
     {
       "datum": "2026-10-21",
       "book": "Oranje Palace",
@@ -332,6 +328,11 @@
       "datum": "2026-12-31",
       "book": "One Casino",
       "slug": "one-casino-casino-welkomstbonus-50-bonus-tot-100"
+    },
+    {
+      "datum": "2027-01-01",
+      "book": "Starcasino",
+      "slug": "starcasino-casino-welkomstbonus-100-bonus-tot-wel-eu250-voor-nieuwe-spelers"
     }
   ]
 }
